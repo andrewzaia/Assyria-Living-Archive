@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-20",
-  "scope": "Incremental source triage for AP-0001 through AP-0021 and AP-0081 through AP-0230. The 2019 Assyrian Aid Society annex comprises 94 rows, not 94 verified separate crimes; 30 distinct named village claims are now indexed with annex row locators. Regional summary AP-0182 overlaps its village records. Some rows concern former Iraqi administrations, private claimants or multiple decades rather than KRG actions; ethnic motivations, property titles and enforcement must not be inferred. Original AP-0022 through AP-0080 still await equivalent source triage; AP-0001 through AP-0021 include partial entries where source full text was inaccessible. Verified source access does not establish all historical interpretations. 'Reviewed' versus 'partial' describes research triage, not source credibility or independent validation. New-country diaspora triage records religious harassment as an attributed allegation, not an ethnic finding; later court outcomes may exclude initially plausible persecution leads. Country geography now separates Soviet-era repression in Russia, Ukraine and Azerbaijan, linking named executions to their broader campaign. The source audit is not independent archival verification of every state action. Added individually named 1938 Leningrad cases and a 1949 Tbilisi-to-Tomsk family case from a published archival citation; their inclusion does not increase the number of Soviet campaigns. Full inspection of the original NKVD and Georgian security files remains pending. First tranche corrected the 1846 Tkhuma location, removed ungrounded location pins for regional/route reports and distinguished late-2015 execution accounts from dates of video reporting.",
+  "updated_on": "2026-11-22",
+  "scope": "Incremental source triage for AP-0001 through AP-0271. The 2019 Assyrian Aid Society annex comprises 94 rows, not 94 verified separate crimes; 30 distinct named village claims are now indexed with annex row locators. Regional summary AP-0182 overlaps its village records. Some rows concern former Iraqi administrations, private claimants or multiple decades rather than KRG actions; ethnic motivations, property titles and enforcement must not be inferred. AP-0001 through AP-0021 include partial entries where source full text was inaccessible. Verified source access does not establish all historical interpretations. 'Reviewed' versus 'partial' describes research triage, not source credibility or independent validation. New-country diaspora triage records religious harassment as an attributed allegation, not an ethnic finding; later court outcomes may exclude initially plausible persecution leads. Country geography now separates Soviet-era repression in Russia, Ukraine and Azerbaijan, linking named executions to their broader campaign. The source audit is not independent archival verification of every state action. Added individually named 1938 Leningrad cases and a 1949 Tbilisi-to-Tomsk family case from a published archival citation; their inclusion does not increase the number of Soviet campaigns. Full inspection of the original NKVD and Georgian security files remains pending. First tranche corrected the 1846 Tkhuma location, removed ungrounded location pins for regional/route reports and distinguished late-2015 execution accounts from dates of video reporting. The second original-source tranche records the school reopening agreement, attributed Ras al-Ayn property figures and the Homs cathedral archdiocese statement as reported by Fides. The third tranche adds source triage for AP-0024 through AP-0032: regional and nationwide Iraqi reporting, local Sayfo narratives, Mar Benyamin's calendar dates and the 1924-1925 Hakkari documentary bibliography. Incomplete primary-source access is explicitly retained. The fourth tranche covers AP-0033 through AP-0045, including Soriya survivor testimony, Tur Abdin migration, Georgian fond 13, Iranian church closures and sentencing outcomes, and conflicting 2004 Iraq casualty reports. Partial source access remains explicit. The fifth tranche covers AP-0046 through AP-0060, including conflicting church bombing casualty figures, identified 2013 attacks, UNITAD paragraph-level findings and cultural heritage evidence, and the API airstrike incident-count inconsistency. All 271 current records now have source-triage mappings; this is not full independent historical verification. The final tranche covers AP-0061 through AP-0079, including the 2026 Diril ruling, Swedish church investigations and attributed Syrian attacks. Partial source access remains explicit. AP-0231 to AP-0233 extend geographic coverage to Armenia and Kazakhstan with an attributed village displacement history and two named Soviet repression cases. A death sentence is not equated with a confirmed execution. AP-0234 records a contested UK administrative visa restriction, not proven religious discrimination. AP-0235 to AP-0237 introduce Lebanon: the 2011 Zahle church bombing, reported civil-war displacement and a 2023 minority-rights assessment. Broader patterns are not counted as proven distinct attacks. AP-0238 adds the 1998 Jordan refugee mistreatment allegation, distinct from persecution in Iraq. AP-0239 to AP-0250 add 12 village dossiers from annex rows 27-38, bringing the mapped village dossiers to 42. Their underlying claims and title outcomes remain unverified. AP-0251 to AP-0271 map 21 additional annex rows, including three land-rights disputes and eighteen conflict-related displacement accounts in Amadiya. A later conflict zone is not proof of original perpetrators. There are 63 mapped annex rows; possible alias or parcel overlap remains subject to research.",
   "sources": [
     {
       "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2008/nea/119116.htm",
@@ -14,6 +14,17 @@
       "notes": "Legacy State Department page returned technical difficulties in this session. Keep attribution, but not marked independently checked at passage level."
     },
     {
+      "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2009/nea/136069.htm",
+      "title": "2009 Human Rights Report: Iraq - US Department of State",
+      "captured_record_ids": [
+        "AP-0048",
+        "AP-0049",
+        "AP-0050"
+      ],
+      "review_status": "reviewed",
+      "notes": "Religious attacks paragraph records 12 July, 26 November and 15 December 2009; underlying police files not inspected."
+    },
+    {
       "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2015/nea/252947.htm",
       "title": "2015 Country Reports on Human Rights Practices: Syria - US Department of State",
       "captured_record_ids": [
@@ -22,6 +33,62 @@
       ],
       "review_status": "partial",
       "notes": "Legacy State Department page not directly re-read; corroborating Canadian government and Fides reports support the named Khabur hostages and three deaths."
+    },
+    {
+      "url": "https://2009-2017.state.gov/j/drl/rls/irf/2009/127347.htm",
+      "title": "2009 International Religious Freedom Report: Iran - US Department of State",
+      "captured_record_ids": [
+        "AP-0036"
+      ],
+      "review_status": "reviewed",
+      "notes": "Indexed report passage records late March court closure and attributed rationale; underlying court ruling not examined."
+    },
+    {
+      "url": "https://2009-2017.state.gov/j/drl/rls/irf/2010/148819.htm",
+      "title": "2010 International Religious Freedom Report: Iran - US Department of State",
+      "captured_record_ids": [
+        "AP-0036"
+      ],
+      "review_status": "partial",
+      "notes": "Earlier citation retained; the 2009 report and pastor testimony provide more direct support for the closure chronology."
+    },
+    {
+      "url": "https://2021-2025.state.gov/reports/2018-country-reports-on-human-rights-practices/syria/",
+      "title": "2018 Country Reports on Human Rights Practices: Syria - US Department of State",
+      "captured_record_ids": [
+        "AP-0022"
+      ],
+      "review_status": "reviewed",
+      "notes": "Section 6, National/Racial/Ethnic Minorities. Reports temporary school closures and the subsequent reopening agreement; different counts and reporting months must not be summed."
+    },
+    {
+      "url": "https://2021-2025.state.gov/reports/2019-country-reports-on-human-rights-practices/syria/",
+      "title": "2019 Country Reports on Human Rights Practices: Syria - US Department of State",
+      "captured_record_ids": [
+        "AP-0023"
+      ],
+      "review_status": "reviewed",
+      "notes": "Section 1.g, conflict-related abuses and property seizures. The legacy 2017-2021 archive returned technical difficulties; the official 2021-2025 archive reproduces the report and attributed figures. The original Syriac Strategic Research Center report and property documents were not inspected."
+    },
+    {
+      "url": "https://50f3ad00-5b28-4016-898f-6130d301c97a.filesusr.com/ugd/6ae567_d3c5240d7d174f769a71ed9443830a6a.pdf",
+      "title": "Caught in the Crossfire - Assyrian Policy Institute, January 2021, pp. 7, 13-14",
+      "captured_record_ids": [
+        "AP-0034",
+        "AP-0060"
+      ],
+      "review_status": "partial",
+      "notes": "Printed pp. 7, 13-14 visually inspected; main text reports 52 events, p. 13 sidebar says 53. Sites approximate; dates may group multiple separate strikes. No Assyrian deaths or confirmed injuries at report publication. The report is also cited for cross-border context for AP-0034, not direct evidence of displacement in Turkey. The API report landing page links this same publication and is not a second publication."
+    },
+    {
+      "url": "https://964media.com/storage/2024/09/ckUw29eUNofZ2m2G87gbnkntg1x7Qz9Gw.pdf",
+      "title": "Damage and destruction of cultural heritage by daesh in Iraq - UNITAD, September 2024 (published PDF copy)",
+      "captured_record_ids": [
+        "AP-0058",
+        "AP-0059"
+      ],
+      "review_status": "partial",
+      "notes": "UNITAD September 2024 report, printed pp. 13-14, paragraphs 49-61, text inspected in published PDF copy; page screenshot unavailable due to file size. ReliefWeb PDF did not load. Details are attributed to investigators."
     },
     {
       "url": "https://abkhazworld.com/aw/analysis/1885-what-are-they-doing-after-all-we-re-not-germans-by-claire-kaiser",
@@ -51,6 +118,43 @@
       "notes": "Pontifical university page could not be independently retrieved this session; HRW provides separate 3 June 2007 identification."
     },
     {
+      "url": "https://apnews.com/article/bb5d1d323329b3117a2b2b930b0f64db",
+      "title": "Axe attack on Assyrian New Year parade - Associated Press (2025)",
+      "captured_record_ids": [
+        "AP-0061"
+      ],
+      "review_status": "partial",
+      "notes": "AP original full page not accessible; indexed AP summary and primary UNAMI statement accessed."
+    },
+    {
+      "url": "https://articleeighteen.com/case-studies/4619/",
+      "title": "Hadi Asgari, Shamiram Issavi, Victor Bet-Tamraz and Amin Afshar-Naderi - Article 18 case study",
+      "captured_record_ids": [
+        "AP-0041"
+      ],
+      "review_status": "reviewed",
+      "notes": "Case chronology gives 6 January 2018 five-year sentence and August 2020 summons and departure."
+    },
+    {
+      "url": "https://articleeighteen.com/news/3042/",
+      "title": "Pastor arrested while celebrating Christmas - Article 18, 29 December 2014",
+      "captured_record_ids": [
+        "AP-0040"
+      ],
+      "review_status": "reviewed",
+      "notes": "Contemporaneous 29 December 2014 report names three detainees and Evin transfer."
+    },
+    {
+      "url": "https://articleeighteen.com/stories/24481/",
+      "title": "Victor Bet-Tamraz witness statement - Article 18, 29 June 2026, paragraphs 22-24",
+      "captured_record_ids": [
+        "AP-0036",
+        "AP-0040"
+      ],
+      "review_status": "reviewed",
+      "notes": "Published firsthand testimony, paragraphs 22-24 on closure and 28 onward on arrest; no independent judicial file inspection."
+    },
+    {
       "url": "https://assyriaparliament.com/index.php/2026/01/07/leadershipannoncement-2-2-2-2/",
       "title": "Assyrian Parliament submission naming Bakhitmeh land appropriation allegations (7 January 2026)",
       "captured_record_ids": [
@@ -69,6 +173,42 @@
       "notes": "Jette memorial defacement extracted. Its location and date are distinct from the Antwerp church incidents."
     },
     {
+      "url": "https://ccrweb.ca/en/res/assyrian-christians",
+      "title": "Canadian Council for Refugees, Assyrian Christians - resolution 7 (May 1998)",
+      "captured_record_ids": [
+        "AP-0238"
+      ],
+      "review_status": "reviewed",
+      "notes": "Original resolution inspected; reports mistreatment in Jordan and Turkey but does not identify specific incidents or actors. Advocacy statement, not a judicial finding."
+    },
+    {
+      "url": "https://churchinparliament.org/2016/12/21/bishop-of-coventry-asks-government-about-visa-applications-from-syria-and-iraq/",
+      "title": "Church of England in Parliament - written questions and government answers on visa refusals (21 December 2016)",
+      "captured_record_ids": [
+        "AP-0234"
+      ],
+      "review_status": "reviewed",
+      "notes": "Records parliamentary scrutiny and the government's general immigration-rule response; does not establish religious discrimination."
+    },
+    {
+      "url": "https://demirel.co.il/en/persons/mar-benyamin-shimun-en/",
+      "title": "Mar Benyamin Shimun - historical sources and Sinyor Demirel diary",
+      "captured_record_ids": [
+        "AP-0030"
+      ],
+      "review_status": "partial",
+      "notes": "Read the meeting and assassination section, including Gregorian/Julian dates and differing weekday in the diary tradition. This is a modern profile drawing on local testimony, not a full inspection of the original diary."
+    },
+    {
+      "url": "https://docs.wixstatic.com/ugd/6ae567_2baeeb49f5ec4fa09997290e86410902.pdf",
+      "title": "Assyrian Genocide in Modern History - Assyrian Policy Institute, 7 August 2019, p. 10",
+      "captured_record_ids": [
+        "AP-0033"
+      ],
+      "review_status": "partial",
+      "notes": "Indexed full report text inspected, printed p. 10 (PDF page 12); screenshot retrieval failed. Reports 47 dead, 22 wounded and Noah Yonan testimony. Original casualty roll not inspected. The institute's genocide-recognition landing page links this same publication."
+    },
+    {
       "url": "https://doi.org/10.1080/13530194.2023.2233218",
       "title": "Missionary involvement with the Simele massacre in 1933 - Tijmen C. Baarda",
       "captured_record_ids": [
@@ -76,6 +216,16 @@
       ],
       "review_status": "reviewed",
       "notes": "Peer-reviewed Simele study and publicly available full text/abstract corroborate more than 600 Assyrian deaths; no exact independently proven aggregate beyond author scope."
+    },
+    {
+      "url": "https://doi.org/10.3138/gsi.9.1.05",
+      "title": "The Complexity of the Assyrian Genocide - David Gaunt, Genocide Studies International",
+      "captured_record_ids": [
+        "AP-0027",
+        "AP-0029"
+      ],
+      "review_status": "partial",
+      "notes": "DOI full text returned HTTP 403; retained as bibliographic lead, not passage-level corroboration."
     },
     {
       "url": "https://doi.org/10.31648/sw.2525",
@@ -88,6 +238,25 @@
       ],
       "review_status": "partial",
       "notes": "Academic article citation, title and publication confirmed through publisher index; full text not checked for each separate Sayfo-era locality or Urmia chronology."
+    },
+    {
+      "url": "https://e-history.kz/ru/news/show/5031",
+      "title": "Electronic database of victims of political repression - e-history.kz (31 May 2017)",
+      "captured_record_ids": [
+        "AP-0232",
+        "AP-0233"
+      ],
+      "review_status": "partial",
+      "notes": "Archive-derived Russian-language register explicitly identifies both named people as Assyrian. Arrests, sentences and rehabilitation dates are transcribed from individual entries. Original security files not inspected; Abbasov's execution date and Babakhanov's later fate are not given."
+    },
+    {
+      "url": "https://en.ankawa.com/breaking-news-explosion-next-to-the-church-of-our-lady-in-zahle/",
+      "title": "Explosion next to the Church of Our Lady in Zahle - Ankawa, 27 March 2011",
+      "captured_record_ids": [
+        "AP-0235"
+      ],
+      "review_status": "reviewed",
+      "notes": "Contemporary report initially said no injuries and updated to report one glass-shrapnel injury; discrepancy with institutional and bishop accounts retained."
     },
     {
       "url": "https://english.ankawa.com/killing-of-two-christian-sisters-renews-panic-in-mosul/",
@@ -154,6 +323,56 @@
       "notes": "Source-localised historical case extracted, keeping the distinction between Soviet state responsibility and present-day national authorities, and avoiding multiplication of regional campaigns into presumed independent incidents."
     },
     {
+      "url": "https://iranhumanrights.org/2015/01/assyrian-church/",
+      "title": "Former Assyrian church leader arrested - Center for Human Rights in Iran (2015)",
+      "captured_record_ids": [
+        "AP-0040"
+      ],
+      "review_status": "partial",
+      "notes": "Indexed January 2015 report supports arrest; direct request produced redirect loop."
+    },
+    {
+      "url": "https://iraq.un.org/en/291998-unami-strongly-condemns-attack-assyrian-christians-duhok",
+      "title": "UNAMI Condemns Attack on Assyrian Christians in Duhok - United Nations (2025)",
+      "captured_record_ids": [
+        "AP-0061"
+      ],
+      "review_status": "reviewed",
+      "notes": "AP original full page not accessible; indexed AP summary and primary UNAMI statement accessed."
+    },
+    {
+      "url": "https://iraq.un.org/sites/default/files/2024-09/Case%20Assessment%20Report_Christians_Summary%20for%20Publication_FINAL_WithCover_ENG2_reduced.pdf",
+      "title": "Case Assessment Report on Christians - UN Investigative Team to Promote Accountability for Crimes Committed by daesh (2024)",
+      "captured_record_ids": [
+        "AP-0055",
+        "AP-0056",
+        "AP-0057",
+        "AP-0058",
+        "AP-0059"
+      ],
+      "review_status": "reviewed",
+      "notes": "September 2024 public assessment, printed pp. 9-12, paragraphs 27-45; relevant page images inspected. Preliminary investigative findings and missing-person status at publication; confidential evidence not inspected. Heritage sites analysed separately."
+    },
+    {
+      "url": "https://jam-news.net/a-minority-in-the-majority/",
+      "title": "A minority in the majority - JAMnews (2016)",
+      "captured_record_ids": [
+        "AP-0231"
+      ],
+      "review_status": "reviewed",
+      "notes": "Interview with Gelaysor-born community representative Razmik Khosroev attributes 1949 deportation and resettlement to Soviet authorities. Oral recollection, not an inspected deportation file or complete victim list."
+    },
+    {
+      "url": "https://lahlebanon.org/wp-content/uploads/2023/08/National-Report-on-Freedom-of-Religion-and-Belief_Lebanon_July2023-.pdf",
+      "title": "National Report on Freedom of Religion and Belief: Lebanon - National Working Group on FoRB, July 2023, pp. 113-114",
+      "captured_record_ids": [
+        "AP-0236",
+        "AP-0237"
+      ],
+      "review_status": "partial",
+      "notes": "Printed pp. 113-114, Assyrians and vulnerable groups sections, text inspected. Page 114 image inspected; page 113 screenshot returned HTTP 406. The report attributes militia targeting during the civil war and political marginalisation; no named attack or underlying testimony independently inspected."
+    },
+    {
       "url": "https://lev.mapofmemory.org/ranenyj-lev/",
       "title": "Assyrian victims of Leningrad's Great Terror - Levashovo memorial research",
       "captured_record_ids": [
@@ -182,6 +401,33 @@
       "notes": "Specific Assyrian-linked incidents indexed. Related claims, outcomes and any additional events require continued cross-source review."
     },
     {
+      "url": "https://ojs.zrs-kp.si/poligrafi/article/view/282",
+      "title": "Returning Home: The Ambivalent Assyrian Experience in Turkey - Abdulmesih BarAbraham, Poligrafi (2021)",
+      "captured_record_ids": [
+        "AP-0034"
+      ],
+      "review_status": "reviewed",
+      "notes": "Peer-reviewed journal article abstract describes migration from the 1960s, militarisation, village abandonment and 2001 return circular; full article not independently read."
+    },
+    {
+      "url": "https://persecution.org/2020/03/21/tragedy-for-family-of-missing-couple/",
+      "title": "Body of Şimuni Diril found - International Christian Concern (2020)",
+      "captured_record_ids": [
+        "AP-0079"
+      ],
+      "review_status": "partial",
+      "notes": "Historical ICC pages returned 403; September 2026 reports reproduce court outcome, official judgment not accessed."
+    },
+    {
+      "url": "https://persecution.org/2021/01/11/turkey-makes-no-progress-investigating-the-kidnapping-of-elderly-christians/",
+      "title": "Missing Assyrian couple investigation - International Christian Concern (2021)",
+      "captured_record_ids": [
+        "AP-0079"
+      ],
+      "review_status": "partial",
+      "notes": "Historical ICC pages returned 403; September 2026 reports reproduce court outcome, official judgment not accessed."
+    },
+    {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11792212/",
       "title": "Tijmen C. Baarda, Missionary involvement with the Simele massacre in 1933 - full open-access scholarly article",
       "captured_record_ids": [
@@ -189,6 +435,33 @@
       ],
       "review_status": "reviewed",
       "notes": "Open-access scholarly study describes the Simele massacre and more than 600 deaths; alternative estimates and precise village-level victim registers remain outside this review."
+    },
+    {
+      "url": "https://refugeerights.org/news-resources/irap-meets-with-christian-refugee-community",
+      "title": "International Refugee Assistance Project, meeting with Assyrian Christian refugees in Amman (2010)",
+      "captured_record_ids": [
+        "AP-0238"
+      ],
+      "review_status": "reviewed",
+      "notes": "Original organisational account describes employment and resettlement constraints; no new local violent attack established."
+    },
+    {
+      "url": "https://roadsandkingdoms.com/2015/life-and-exile-at-assyrian-lake/",
+      "title": "Life and Exile at Assyrian Lake - Roads & Kingdoms (2015)",
+      "captured_record_ids": [
+        "AP-0231"
+      ],
+      "review_status": "reviewed",
+      "notes": "Field reporting records community recollections of the village's abandonment in the late 1940s. Exact causation and administrative orders are not independently verified."
+    },
+    {
+      "url": "https://rudaw.net/english/categories/middleeast/983920",
+      "title": "Qamishli bombing eyewitness reporting - Rudaw, 30 December 2015",
+      "captured_record_ids": [
+        "AP-0063"
+      ],
+      "review_status": "reviewed",
+      "notes": "Original SOHR page returned 403; AFP reproduction and Rudaw reporting accessible."
     },
     {
       "url": "https://syriacmuseum.com/en/fraidun-bet-auraham-aturaya/",
@@ -209,6 +482,15 @@
       "notes": "Source-localised historical case extracted, keeping the distinction between Soviet state responsibility and present-day national authorities, and avoiding multiplication of regional campaigns into presumed independent incidents."
     },
     {
+      "url": "https://syriacpress.com/blog/2022/04/22/martyr-zaia-tal-tamr-of-khabur-guards-buried-in-tal-tamr/",
+      "title": "Zaia Tal Tamr of Khabur Guards buried - SyriacPress, 22 April 2022",
+      "captured_record_ids": [
+        "AP-0067"
+      ],
+      "review_status": "partial",
+      "notes": "SOHR direct page returned 403 but indexed report and additional incident and burial reporting available; no individual ethnicity or targeting motive independently established."
+    },
+    {
       "url": "https://syriacpress.com/blog/2022/05/12/iraq-syriacs-assyrians-from-bardarsh-village-illegally-detained-by-kurdish-security-forces-released/",
       "title": "Assyrian Dadersh land protest detainees released - SyriacPress (12 May 2022)",
       "captured_record_ids": [
@@ -216,6 +498,24 @@
       ],
       "review_status": "partial",
       "notes": "Relevant Assyrian land-rights allegations or documented actions extracted. Individual title documents, exact parcel boundaries, KRG replies and eventual legal outcomes may require further review."
+    },
+    {
+      "url": "https://syriacpress.com/blog/2023/11/23/syriac-orthodox-church-vandalized-in-stockholm-archbishop-aktas-initiates-investigation/",
+      "title": "Syriac Orthodox Church vandalised in Stockholm - SyriacPress (2023)",
+      "captured_record_ids": [
+        "AP-0074"
+      ],
+      "review_status": "partial",
+      "notes": "SyriacPress returned 403; accessible SVT report quotes congregation and police."
+    },
+    {
+      "url": "https://syriacpress.com/blog/2024/01/28/syriac-orthodox-church-in-zalin-qamishli-north-and-east-syria-vandalized/",
+      "title": "Mor Aphrem Church vandalised in Qamishli - SyriacPress (2024)",
+      "captured_record_ids": [
+        "AP-0070"
+      ],
+      "review_status": "partial",
+      "notes": "Direct page returned 403; indexed article body accessed."
     },
     {
       "url": "https://syriacpress.com/blog/2025/02/21/syriac-orthodox-archdiocese-releases-statement-following-vandalism-of-christian-cemetery-in-zaidal/",
@@ -290,6 +590,42 @@
       "notes": "Chaldean monastery allegations about 1,400 historic dunams and additional 60 proposed for housing. The source does not identify a Kurdish actor, so none is assigned."
     },
     {
+      "url": "https://syriacpress.com/blog/2026/09/18/ruling-in-the-case-of-missing-hurmuz-diril-a-reduced-sentence-for-apro-diril-and-two-acquittals/",
+      "title": "Ruling in the case of missing Hurmuz Diril - SyriacPress, 18 September 2026",
+      "captured_record_ids": [
+        "AP-0079"
+      ],
+      "review_status": "partial",
+      "notes": "Historical ICC pages returned 403; September 2026 reports reproduce court outcome, official judgment not accessed."
+    },
+    {
+      "url": "https://syrianarchive.org/en/investigations/attack-impacts-church-school-and-civilian-homes-in-tal-tawil-in-the-hasakah-countryside/",
+      "title": "Attack on church, school and homes in Tal Tawil - Syrian Archive (2022)",
+      "captured_record_ids": [
+        "AP-0068"
+      ],
+      "review_status": "partial",
+      "notes": "Detailed investigation body unavailable beyond contents; later Syrian Archive assessment confirms date and church."
+    },
+    {
+      "url": "https://syrianarchive.org/en/investigations/attacks-on-religious-sites-from-1-december-2024-to-31-august-2025/",
+      "title": "Attacks on religious sites - Syrian Archive, 2025 retrospective",
+      "captured_record_ids": [
+        "AP-0068"
+      ],
+      "review_status": "reviewed",
+      "notes": "Detailed investigation body unavailable beyond contents; later Syrian Archive assessment confirms date and church."
+    },
+    {
+      "url": "https://theassyrianjournal.com/assyrians-lebanon-economic-crisis/",
+      "title": "Lebanon's Assyrians confront severe economic crisis - The Assyrian Journal, 19 July 2020",
+      "captured_record_ids": [
+        "AP-0237"
+      ],
+      "review_status": "reviewed",
+      "notes": "Community meeting report attributes camp avoidance to fear of religious attacks and discrimination, not proof of a specific attack. Economic hardship alone is not classified as persecution."
+    },
+    {
       "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf",
       "title": "Assyrian Aid Society-Iraq, 2019 village land-claim annex (UN Universal Periodic Review repository)",
       "captured_record_ids": [
@@ -306,10 +642,43 @@
         "AP-0209",
         "AP-0210",
         "AP-0211",
-        "AP-0212"
+        "AP-0212",
+        "AP-0239",
+        "AP-0240",
+        "AP-0241",
+        "AP-0242",
+        "AP-0243",
+        "AP-0244",
+        "AP-0245",
+        "AP-0246",
+        "AP-0247",
+        "AP-0248",
+        "AP-0249",
+        "AP-0250",
+        "AP-0251",
+        "AP-0252",
+        "AP-0253",
+        "AP-0254",
+        "AP-0255",
+        "AP-0256",
+        "AP-0257",
+        "AP-0258",
+        "AP-0259",
+        "AP-0260",
+        "AP-0261",
+        "AP-0262",
+        "AP-0263",
+        "AP-0264",
+        "AP-0265",
+        "AP-0266",
+        "AP-0267",
+        "AP-0268",
+        "AP-0269",
+        "AP-0270",
+        "AP-0271"
       ],
       "review_status": "partial",
-      "notes": "Rows 7, 9-15, 17, 21 and 23-26 each identify a separate named village, yielding 14 new source-attributed village dossiers AP-0199 to AP-0212. Some rows bundle multiple dates and actors; group as one village record to avoid inflating unique incidents. No individual deeds or parcel coordinates independently established. Earlier annex rows are indexed from the same report via the Atour transcription."
+      "notes": "Rows 7, 9-15, 17, 21 and 23-26 each identify a separate named village, yielding 14 new source-attributed village dossiers AP-0199 to AP-0212. Some rows bundle multiple dates and actors; group as one village record to avoid inflating unique incidents. No individual deeds or parcel coordinates independently established. Earlier annex rows are indexed from the same report via the Atour transcription. Rows 27-38 were visually reviewed on PDF pages 3-4 and mapped to AP-0239 through AP-0250. Row 29 differentiates private residential construction and the municipal transfer; row 33 cites inspection minute 34. No precise coordinates, parcel ownership or enforcement independently established. Rows 39, 41 and 43-61 reviewed against the original annex page images (PDF pages 4, 5, 7-9). AP-0251 to AP-0271 distinguish three land disputes and eighteen displacement dossiers. Later pkk presence is not evidence of original displacement responsibility; the post-1988 Anfal-related accounts concern the former Iraqi regime. Potential geographic overlap is cross-linked or noted; no current status, ownership or exact coordinates independently established."
     },
     {
       "url": "https://visz.nlr.ru/person/book/t11/1/10",
@@ -376,6 +745,24 @@
       "notes": "Relevant events extracted into indexed records; source may mention other cases not yet individually assessed."
     },
     {
+      "url": "https://www.abc.net.au/news/2024-04-15/nsw-bishop-mar-mari-emmanuel-stabbed-man-arrested-wakeley/103711236",
+      "title": "Wakeley Assyrian Orthodox bishop stabbed - ABC News (2024)",
+      "captured_record_ids": [
+        "AP-0076"
+      ],
+      "review_status": "reviewed",
+      "notes": "Relevant source passage inspected; attributed claims retained and limitations recorded in catalogue. No independent judicial or forensic finding implied."
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-02-27/teenager-stabbed-sydney-bishop-schizophrenia-wakeley/106395940",
+      "title": "Wakeley case updates and legal proceedings - ABC News (2026)",
+      "captured_record_ids": [
+        "AP-0076"
+      ],
+      "review_status": "reviewed",
+      "notes": "Relevant source passage inspected; attributed claims retained and limitations recorded in catalogue. No independent judicial or forensic finding implied."
+    },
+    {
       "url": "https://www.agos.com.tr/tr/haber/isis-attacks-on-easter-assyrian-village-church-bombed-36889",
       "title": "Assyrian village church demolition reported on 6 April 2015 - Agos (2015)",
       "captured_record_ids": [
@@ -383,6 +770,15 @@
       ],
       "review_status": "partial",
       "notes": "Specific Assyrian-linked incidents indexed. Related claims, outcomes and any additional events require continued cross-source review."
+    },
+    {
+      "url": "https://www.amnesty.org/en/documents/mde13/8981/2018/en/",
+      "title": "Iran: Christians sentenced for practising their faith - Amnesty International, MDE 13/8981/2018",
+      "captured_record_ids": [
+        "AP-0041"
+      ],
+      "review_status": "partial",
+      "notes": "Urgent action landing page names four convicted Christians, including Issavi; downloadable judgement details not independently inspected."
     },
     {
       "url": "https://www.anc.org.au/news/ANC-Australia-condemns-vandalism-of-Genocide-monument",
@@ -401,6 +797,15 @@
       ],
       "review_status": "reviewed",
       "notes": "2015 Bonnyrigg memorial attack is distinct from the 2010 defacement; no perpetrator ethnicity assigned."
+    },
+    {
+      "url": "https://www.assyrianpolicy.org/_files/ugd/6ae567_41177671fb884482adfdc52d459a40b1.pdf",
+      "title": "Erasing the Legacy of Khabour - Assyrian Policy Institute (2020), p. 25",
+      "captured_record_ids": [
+        "AP-0062"
+      ],
+      "review_status": "partial",
+      "notes": "PDF text p. 25 inspected; screenshot unavailable because of file size. USCIRF direct page returned 403; retained as contextual abduction lead."
     },
     {
       "url": "https://www.assyrianpolicy.org/erasing-the-legacy-of-khabour",
@@ -539,10 +944,21 @@
       "url": "https://www.assyriapost.com/vandalism-at-assyrian-church-in-antwerp-raises-concern-among-assyrian-community/",
       "title": "Antwerp church vandalism and earlier St James incident - The Assyria Post (2026)",
       "captured_record_ids": [
-        "AP-0081"
+        "AP-0081",
+        "AP-0077"
       ],
       "review_status": "reviewed",
-      "notes": "Two distinct Antwerp church events captured, 2018 St James and 2026 Edta Dqyamta."
+      "notes": "Two distinct Antwerp church events captured, 2018 St James and 2026 Edta Dqyamta. Relevant source passage inspected; attributed claims retained and limitations recorded in catalogue. No independent judicial or forensic finding implied."
+    },
+    {
+      "url": "https://www.atour.com/library/government/20100521a.html",
+      "title": "Massacres and Deportation of Assyrians in Northern Mesopotamia, 1924-25 - Racho Donef",
+      "captured_record_ids": [
+        "AP-0031",
+        "AP-0032"
+      ],
+      "review_status": "partial",
+      "notes": "Read 2009 book contents, David Gaunt's preface and Donef's introduction on the 1924 and 1925 episodes; Document 1 cites Turkish General Staff, 1972, pp. 19-77 and 483-86. Documents 3 and 4 concern the Swedish archives. Full translated documents and archival originals not inspected."
     },
     {
       "url": "https://www.atour.com/news/assyria/20080813a.html",
@@ -595,6 +1011,15 @@
       "notes": "2019 Assyrian Aid Society-Iraq United Nations Universal Periodic Review submission includes 94 tabulated village/property claim rows. AP-0183 through AP-0198 index 16 distinguishable named village cases with source row numbers; several concern earlier 1960s or former Iraqi-regime dispossession, and many are unadjudicated claims. Treat annex and overview AP-0182 as one source, not 94 verified crimes or independent judicial validation. Survey as a whole remains partly triaged."
     },
     {
+      "url": "https://www.ca-c.org/index.php/cac/article/view/947",
+      "title": "The Assyrians of Georgia: Ethnic Specifics Should Be Preserved - Central Asia and the Caucasus",
+      "captured_record_ids": [
+        "AP-0035"
+      ],
+      "review_status": "partial",
+      "notes": "Request timed out. Retained bibliographic lead only."
+    },
+    {
       "url": "https://www.cambridge.org/core/books/assyrians-in-modern-iraq/introduction/FE37E28C79149F7881B82F2601F1960C",
       "title": "Assyrians in Modern Iraq - Introduction, Alda Benjamen (Cambridge University Press, 2022)",
       "captured_record_ids": [
@@ -645,6 +1070,26 @@
       "notes": "11 May 2022 Dadersh attempted land grab, assaults and detention are one incident; the two named detainees were released after approximately one day, corroborated by USCIRF profiles."
     },
     {
+      "url": "https://www.dagen.se/nyheter/polisen-flera-fynd-efter-sprangdadet-vid-kyrka-i-sodertalje/3603883",
+      "title": "Explosion near St Afrem Syriac Orthodox Church - Dagen (2018)",
+      "captured_record_ids": [
+        "AP-0073"
+      ],
+      "review_status": "partial",
+      "notes": "Dagen article paywalled beyond initial paragraphs; SVT quotes police directly."
+    },
+    {
+      "url": "https://www.degruyterbrill.com/document/doi/10.31826/9781463210816/html",
+      "title": "Massacres, Resistance, Protectors - David Gaunt (2006)",
+      "captured_record_ids": [
+        "AP-0026",
+        "AP-0028",
+        "AP-0030"
+      ],
+      "review_status": "partial",
+      "notes": "Publisher metadata and contents accessible; full relevant chapters not inspected, so retained as a bibliographic lead."
+    },
+    {
       "url": "https://www.ecoi.net/en/document/1067272.html",
       "title": "Situation of Christians in Iraq, 2010-2013 - Immigration and Refugee Board of Canada",
       "captured_record_ids": [
@@ -656,6 +1101,24 @@
       "notes": "IRB Canada response identifies February 2010 Mosul killings, May 2010 student convoy attack and December 2010 Baghdad home bombings, with varying injury and death totals from cited correspondents."
     },
     {
+      "url": "https://www.ecoi.net/en/document/1172957.html",
+      "title": "2011 International Religious Freedom Report: Lebanon, section III - US Department of State, ecoi.net",
+      "captured_record_ids": [
+        "AP-0235"
+      ],
+      "review_status": "reviewed",
+      "notes": "Section III of the 2011 report, accessible via ecoi.net, records the 27 March bombing, serious damage, no reported casualties and no responsibility claimed by year end. Legacy State Department PDF screenshot returned 403; the accessible text copy was read."
+    },
+    {
+      "url": "https://www.ecoi.net/en/document/1220718.html",
+      "title": "Treatment of Assyrian Christians, LBN3207 - Immigration and Refugee Board of Canada, citing World Minorities (1978)",
+      "captured_record_ids": [
+        "AP-0236"
+      ],
+      "review_status": "reviewed",
+      "notes": "LBN3207 cites 1978 World Minorities for wartime homelessness and resettlement, explicitly noting lack of detailed Assyrian-specific treatment information. Original book and individual records not inspected; not proof of targeted violence by a given faction."
+    },
+    {
       "url": "https://www.ecoi.net/en/document/1411538.html",
       "title": "Syria: Abductions and extortions (2015-July 2017) - IRB Canada",
       "captured_record_ids": [
@@ -663,6 +1126,26 @@
       ],
       "review_status": "reviewed",
       "notes": "IRB Canada response identifies 253 people abducted from Assyrian villages along Khabur on 23 February 2015 and some releases; total describes reported hostages, not a verified victim register."
+    },
+    {
+      "url": "https://www.ecoi.net/en/document/2048913.html",
+      "title": "IRN200458.E: treatment of Christians, 2017-2021 - Immigration and Refugee Board of Canada",
+      "captured_record_ids": [
+        "AP-0041",
+        "AP-0042"
+      ],
+      "review_status": "reviewed",
+      "notes": "IRB section 3.3 provides attributed sentencing figures and disputed Tabriz closure account; underlying judgements not obtained."
+    },
+    {
+      "url": "https://www.ecoi.net/en/document/2051587.html",
+      "title": "2020 Report on International Religious Freedom: Iran - US Department of State, ecoi.net",
+      "captured_record_ids": [
+        "AP-0040",
+        "AP-0041"
+      ],
+      "review_status": "reviewed",
+      "notes": "2020 State Department report describes ten- and five-year sentences, rejected appeals, 11 August summons and 15 August departure."
     },
     {
       "url": "https://www.fides.org/en/news/10521-ASIA_IRAQ_Catholic_priests_taken_hostage_in_Mosul_still_detained_Pope_Benedict_XVI_calls_for_their_release",
@@ -683,6 +1166,33 @@
       "notes": "Contemporaneous 8 October 2015 report describes the three Assyrian Khabur hostages and publicised execution video. Date of killings remains uncertain and must not be inferred solely from a video date."
     },
     {
+      "url": "https://www.fides.org/en/news/59253-ASIA_SYRIA_Attack_in_the_Christian_area_in_Qamishli_3_dead_and_10_wounded",
+      "title": "Attack in the Christian area in Qamishli - Agenzia Fides (2016)",
+      "captured_record_ids": [
+        "AP-0064"
+      ],
+      "review_status": "reviewed",
+      "notes": "Relevant source passage inspected; attributed claims retained and limitations recorded in catalogue. No independent judicial or forensic finding implied."
+    },
+    {
+      "url": "https://www.fides.org/en/news/60270-ASIA_SYRIA_Three_people_killed_in_a_suicide_attack_Patriarch_Ignatius_Ephraim_II_escapes_the_bombing",
+      "title": "Suicide attack at Sayfo commemoration - Agenzia Fides (2016)",
+      "captured_record_ids": [
+        "AP-0065"
+      ],
+      "review_status": "reviewed",
+      "notes": "Relevant source passage inspected; attributed claims retained and limitations recorded in catalogue. No independent judicial or forensic finding implied."
+    },
+    {
+      "url": "https://www.fides.org/en/news/63741-ASIA_TURKEY_A_decree_provides_for_the_complete_restitution_of_30_ecclesiastical_assets_to_the_Syriac_Orthodox_Church",
+      "title": "Restitution decree for Syriac Orthodox properties - Agenzia Fides (2018)",
+      "captured_record_ids": [
+        "AP-0078"
+      ],
+      "review_status": "reviewed",
+      "notes": "Relevant source passage inspected; attributed claims retained and limitations recorded in catalogue. No independent judicial or forensic finding implied."
+    },
+    {
       "url": "https://www.fides.org/en/news/69030",
       "title": "Dohuk appellate court reopens case of land claimed by 117 Christian farming families - Agenzia Fides (14 November 2020)",
       "captured_record_ids": [
@@ -690,6 +1200,15 @@
       ],
       "review_status": "partial",
       "notes": "November 2020 117-family case is a report of appellate review and procedural error, not a final ruling restoring all 117 plots. Land seizure dates are earlier and varied."
+    },
+    {
+      "url": "https://www.fides.org/en/news/76465-ASIA_SYRIA_Homs_shots_fired_at_the_cross_of_the_Syriac_Orthodox_cathedral",
+      "title": "Homs: shots fired at the cross of the Syriac Orthodox cathedral - Agenzia Fides (2025)",
+      "captured_record_ids": [
+        "AP-0080"
+      ],
+      "review_status": "reviewed",
+      "notes": "Fides report dated 12 June 2025 reproduces the archdiocese statement describing early Sunday gunfire, cathedral location and appeal for investigation. Original standalone statement and any later police outcome not independently inspected."
     },
     {
       "url": "https://www.geocities.ws/moscowconference2002/4.htm",
@@ -797,11 +1316,13 @@
       "url": "https://www.gov.uk/government/publications/iraq-country-policy-and-information-notes/country-policy-and-information-note-religious-minorities-iraq-september-2024-accessible",
       "title": "Iraq: Religious minorities, September 2024 - UK Home Office",
       "captured_record_ids": [
+        "AP-0024",
+        "AP-0025",
         "AP-0147",
         "AP-0148"
       ],
       "review_status": "partial",
-      "notes": "Distinguishes the Bartella family land complaint from the wider property-seizure trend and the reported March 2023 Christian regiment protest. Underlying allegations and dates are attributed."
+      "notes": "Distinguishes the Bartella family land complaint from the wider property-seizure trend and the reported March 2023 Christian regiment protest. Underlying allegations and dates are attributed. September 2024 version 4.0, sections 3.1.7-3.1.8 and 11.3-11.6 accessed. The compilation describes reported regional and nationwide mistreatment; underlying property titles and specific outcomes were not checked. AP-0024 and AP-0025 are overlapping broad patterns, not extra distinct local incidents."
     },
     {
       "url": "https://www.gutenberg.org/cache/epub/18930/pg18930-images.html",
@@ -845,6 +1366,16 @@
       "notes": "Witnesses, land complaints, official orders from 1992/1994 and the KRG response are reviewed. The 2016 Nahla protest roadblock and communal-land house allegation were already indexed; newly added Sarsink claims are a separate location, not 50 new records."
     },
     {
+      "url": "https://www.hrw.org/report/2005/10/02/face-and-name/civilian-victims-insurgent-groups-iraq",
+      "title": "A Face and a Name - Human Rights Watch (2005)",
+      "captured_record_ids": [
+        "AP-0043",
+        "AP-0045"
+      ],
+      "review_status": "reviewed",
+      "notes": "Attacks on Christians section reports 1 August five church bombings and 9 November two bombings with attributed witness testimony and casualty figures."
+    },
+    {
       "url": "https://www.hrw.org/report/2009/11/10/vulnerable-ground/violence-against-minority-communities-nineveh-provinces-disputed",
       "title": "On Vulnerable Ground: Violence against Minority Communities in Nineveh - Human Rights Watch (2009)",
       "captured_record_ids": [
@@ -873,6 +1404,42 @@
       "notes": "HRW report covers the Iraq church attack and wider persecution context; not a substitute for a victim-by-victim reconciliation."
     },
     {
+      "url": "https://www.hurriyetdailynews.com/16-dead-30-wounded-in-three-blasts-in-northeast-syria-monitor--93258",
+      "title": "AFP reporting on Qamishli blasts - Hurriyet Daily News, 31 December 2015",
+      "captured_record_ids": [
+        "AP-0063"
+      ],
+      "review_status": "reviewed",
+      "notes": "Original SOHR page returned 403; AFP reproduction and Rudaw reporting accessible."
+    },
+    {
+      "url": "https://www.idfi.ge/archive/?cat=read_topic&lang=en&topic=141",
+      "title": "Georgian security archive special-exile inventories and 29 May 1949 decree - Institute for Development of Freedom of Information",
+      "captured_record_ids": [
+        "AP-0035"
+      ],
+      "review_status": "partial",
+      "notes": "Indexed text identifies resolution 2214-856 and Assyrian families; original decree and individual records not inspected. The alternate archive path also indexes the fond 13 description and echelon lists; both URLs represent the same publication."
+    },
+    {
+      "url": "https://www.intoleranceagainstchristians.eu/cases/assyrian-christians-in-gothenburg-threatened-convert-or-die",
+      "title": "Assyrian Christians in Gothenburg threatened - Observatory on Intolerance against Christians (2015)",
+      "captured_record_ids": [
+        "AP-0071"
+      ],
+      "review_status": "reviewed",
+      "notes": "Relevant source passage inspected; attributed claims retained and limitations recorded in catalogue. No independent judicial or forensic finding implied."
+    },
+    {
+      "url": "https://www.intoleranceagainstchristians.eu/cases/christian-archbishops-from-iraq-and-syria-denied-visas-to-uk",
+      "title": "Observatory on Intolerance and Discrimination against Christians - Christian archbishops denied visas to UK (2016)",
+      "captured_record_ids": [
+        "AP-0234"
+      ],
+      "review_status": "reviewed",
+      "notes": "Incident report attributes the three refusals and criticism; underlying individual visa decisions were not inspected."
+    },
+    {
       "url": "https://www.intoleranceagainstchristians.eu/index.php?count=100&id=19&page=1&radSearchFilterType=cases&selCountry=6&selTimeFrame=&txtDateStart=&txtSearch=",
       "title": "2018 Antwerp St James church incident - Observatory on Intolerance and Discrimination against Christians in Europe",
       "captured_record_ids": [
@@ -880,6 +1447,19 @@
       ],
       "review_status": "reviewed",
       "notes": "January 2018 St James incident extracted; this country-wide index includes general church incidents not necessarily connected to Assyrians. Further entries require a demonstrated Assyrian connection."
+    },
+    {
+      "url": "https://www.iranrights.org/library/document/4085",
+      "title": "Living in the Shadows of Oppression - Abdorrahman Boroumand Center",
+      "captured_record_ids": [
+        "AP-0036",
+        "AP-0037",
+        "AP-0038",
+        "AP-0039",
+        "AP-0040"
+      ],
+      "review_status": "partial",
+      "notes": "Direct request returned 403; indexed text confirms AP-0039 and references 137-138. Remaining passages not independently verified in this session."
     },
     {
       "url": "https://www.irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=452184",
@@ -912,6 +1492,15 @@
       "notes": "Relevant events extracted into indexed records; source may mention other cases not yet individually assessed."
     },
     {
+      "url": "https://www.latimes.com/local/lanow/la-me-ln-pasadena-church-vandalism-20180120-story.html",
+      "title": "California Assyrian church vandalism context - Los Angeles Times (2018)",
+      "captured_record_ids": [
+        "AP-0075"
+      ],
+      "review_status": "reviewed",
+      "notes": "Relevant source passage inspected; attributed claims retained and limitations recorded in catalogue. No independent judicial or forensic finding implied."
+    },
+    {
       "url": "https://www.leparisien.fr/faits-divers/meurtre-dun-chretien-irakien-a-lyon-lenquete-confiee-au-pole-antiterroriste-13-10-2025-YTMNKS4SH5DNZFFUAO5WTEFDAU.php",
       "title": "Ashur Sarnaya murder investigation transferred to anti-terrorism authorities - Le Parisien/AFP (13 October 2025)",
       "captured_record_ids": [
@@ -919,6 +1508,24 @@
       ],
       "review_status": "reviewed",
       "notes": "The October 2025 transfer to anti-terror investigators does not prove motive or final guilt."
+    },
+    {
+      "url": "https://www.mecc.org/mecc/2019/7/12/mecc-condemns-terrorist-qamishli-bombing",
+      "title": "MECC Condemns Terrorist Qamishli Bombing - Middle East Council of Churches (2019)",
+      "captured_record_ids": [
+        "AP-0066"
+      ],
+      "review_status": "reviewed",
+      "notes": "Relevant source passage inspected; attributed claims retained and limitations recorded in catalogue. No independent judicial or forensic finding implied."
+    },
+    {
+      "url": "https://www.mezopotamyaajansi.net/GENCLIK/content/view/323756",
+      "title": "Hurmuz Diril case verdict - Mezopotamya Agency, 16 September 2026",
+      "captured_record_ids": [
+        "AP-0079"
+      ],
+      "review_status": "partial",
+      "notes": "Historical ICC pages returned 403; September 2026 reports reproduce court outcome, official judgment not accessed."
     },
     {
       "url": "https://www.oikoumene.org/resources/documents/statement-by-the-council-of-the-heads-of-the-christian-churches-of-iraq",
@@ -958,6 +1565,27 @@
       "notes": "Consulted for 2008 Mosul campaign and contemporaneous context; generic reports with no clear Assyrian connection were deliberately not indexed as distinct Assyrian incidents."
     },
     {
+      "url": "https://www.refworld.org/reference/annualreport/uscirf/2010/72856",
+      "title": "USCIRF Annual Report 2010 - Iran",
+      "captured_record_ids": [
+        "AP-0037",
+        "AP-0038"
+      ],
+      "review_status": "reviewed",
+      "notes": "Christian section reports January Kermanshah closure, February Isfahan arrest and late March release."
+    },
+    {
+      "url": "https://www.refworld.org/reference/annualreport/uscirf/2010/74071",
+      "title": "USCIRF Annual Report 2010 - Iraq",
+      "captured_record_ids": [
+        "AP-0048",
+        "AP-0049",
+        "AP-0050"
+      ],
+      "review_status": "reviewed",
+      "notes": "2009 church attacks passage provides alternative casualty and church counts; same attacks, not additive totals."
+    },
+    {
       "url": "https://www.refworld.org/reference/annualreport/uscirf/2015/en/104875",
       "title": "USCIRF Annual Report 2015 - Iraq",
       "captured_record_ids": [
@@ -965,6 +1593,17 @@
       ],
       "review_status": "reviewed",
       "notes": "Refworld text of USCIRF annual report covers the 2014 Nineveh persecution and refugee displacement; not a census specific to Qaraqosh."
+    },
+    {
+      "url": "https://www.refworld.org/reference/annualreport/usdos/2005/en/14415",
+      "title": "2005 International Religious Freedom Report: Iraq - US Department of State, Refworld",
+      "captured_record_ids": [
+        "AP-0043",
+        "AP-0044",
+        "AP-0045"
+      ],
+      "review_status": "reviewed",
+      "notes": "Refworld-hosted 2005 US State Department report records differing August counts and the 27 September Dora killing. Legacy state.gov URL returned technical difficulties. No separate November passage was established in this session; HRW provides event-specific support."
     },
     {
       "url": "https://www.refworld.org/reference/annualreport/usdos/2006/38902",
@@ -981,10 +1620,12 @@
       "captured_record_ids": [
         "AP-0010",
         "AP-0129",
-        "AP-0130"
+        "AP-0130",
+        "AP-0046",
+        "AP-0047"
       ],
       "review_status": "partial",
-      "notes": "18 January 2008 Tahira church bombing recorded as a child incident of the broader January church bombings; October 2007 priest abductions reviewed against direct Fides sources. Earlier record audit: Refworld page was not retrievable in this session; historical citation preserved pending direct source-access verification."
+      "notes": "18 January 2008 Tahira church bombing recorded as a child incident of the broader January church bombings; October 2007 priest abductions reviewed against direct Fides sources. Earlier record audit: Refworld page was not retrievable in this session; historical citation preserved pending direct source-access verification. January 2008 attack passages accessed through Refworld; distinguishes 6, 9 and 18 January and combined versus local casualty figures."
     },
     {
       "url": "https://www.refworld.org/reference/annualreport/usdos/2010/95021",
@@ -995,10 +1636,23 @@
         "AP-0140",
         "AP-0141",
         "AP-0142",
-        "AP-0143"
+        "AP-0143",
+        "AP-0048"
       ],
       "review_status": "partial",
-      "notes": "The 14-20 February 2010 Mosul attack narratives were split into named cases and tied to the existing pre-election summary record. No ethnicity is inferred where the official source identifies only Christians."
+      "notes": "The 14-20 February 2010 Mosul attack narratives were split into named cases and tied to the existing pre-election summary record. No ethnicity is inferred where the official source identifies only Christians. Prime minister's security response confirms July 2009 attacks on six churches."
+    },
+    {
+      "url": "https://www.refworld.org/reference/annualreport/usdos/2014/en/100816",
+      "title": "2013 International Religious Freedom Report: Iraq - US Department of State, Refworld",
+      "captured_record_ids": [
+        "AP-0051",
+        "AP-0052",
+        "AP-0053",
+        "AP-0054"
+      ],
+      "review_status": "reviewed",
+      "notes": "2013 report section III records February, June and September attacks; underlying criminal investigation records not inspected."
     },
     {
       "url": "https://www.rferl.org/a/Gunmen_Kill_Two_Christian_Sisters_In_Iraqs_Mosul/1348225.html",
@@ -1010,6 +1664,15 @@
       "notes": "Reuters' contemporary account of November 2008 sisters used to document the killings and acknowledge date differences."
     },
     {
+      "url": "https://www.rudaw.net/english/categories/syria/1075882",
+      "title": "Christian monument vandalised in northeast Syria - Rudaw (2023)",
+      "captured_record_ids": [
+        "AP-0069"
+      ],
+      "review_status": "reviewed",
+      "notes": "Relevant source passage inspected; attributed claims retained and limitations recorded in catalogue. No independent judicial or forensic finding implied."
+    },
+    {
       "url": "https://www.sbs.com.au/language/assyrian/en/podcast-episode/mayor-of-alqosh-deposed/qtu3hyrzf",
       "title": "Mayor of Alqosh Deposed - SBS Assyrian (25 July 2017)",
       "captured_record_ids": [
@@ -1017,6 +1680,15 @@
       ],
       "review_status": "partial",
       "notes": "Specific Assyrian-linked incidents indexed. Related claims, outcomes and any additional events require continued cross-source review."
+    },
+    {
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/deportation-muslims-georgia.html",
+      "title": "The Deportation of Muslims from Georgia - Sciences Po Mass Violence and Resistance",
+      "captured_record_ids": [
+        "AP-0035"
+      ],
+      "review_status": "partial",
+      "notes": "Read accessible historical context; no specific Assyrian passage located. Not direct proof of AP-0035."
     },
     {
       "url": "https://www.svt.se/nyheter/lokalt/orebro/bombhot-mot-syrisk-ortodoxa-kyrkan-i-orebro-en-person-utreds-for-brott",
@@ -1028,6 +1700,33 @@
       "notes": "A bomb threat was reported, with police investigation; no bomb and no link between all rumours and the suspect established."
     },
     {
+      "url": "https://www.svt.se/nyheter/lokalt/sodertalje/assyriska-kulturhuset-utsatt-for-angrepp?lokalmeny=1",
+      "title": "Assyrian Cultural Centre attacked after football match - Sveriges Television (2015)",
+      "captured_record_ids": [
+        "AP-0072"
+      ],
+      "review_status": "reviewed",
+      "notes": "Relevant source passage inspected; attributed claims retained and limitations recorded in catalogue. No independent judicial or forensic finding implied."
+    },
+    {
+      "url": "https://www.svt.se/nyheter/lokalt/sodertalje/explosion-vid-syrianska-foreningen-i-sodertalje",
+      "title": "Explosion at church in Sodertalje - SVT, 19 September 2018",
+      "captured_record_ids": [
+        "AP-0073"
+      ],
+      "review_status": "reviewed",
+      "notes": "Dagen article paywalled beyond initial paragraphs; SVT quotes police directly."
+    },
+    {
+      "url": "https://www.svt.se/nyheter/lokalt/stockholm/inbrott-och-skadegorelse-i-syrisk-ortodoxa-kyrkan-i-tensta--si8byb",
+      "title": "Break-in and property damage at Syriac Orthodox church in Tensta - SVT, 24 November 2023",
+      "captured_record_ids": [
+        "AP-0074"
+      ],
+      "review_status": "reviewed",
+      "notes": "SyriacPress returned 403; accessible SVT report quotes congregation and police."
+    },
+    {
       "url": "https://www.syriacheritageproject.org/home/sayfo-the-syriac-genocide/badir-khan-massacres-1842-1846",
       "title": "Badr Khan massacres of 1843 and 1846 - Syriac Heritage Project",
       "captured_record_ids": [
@@ -1036,6 +1735,36 @@
       ],
       "review_status": "reviewed",
       "notes": "Secondary community history explicitly distinguishes 1843 attacks on Tiyari from the 1846 campaign against Tkhuma; useful location correction, not an independent census or original Ottoman archive."
+    },
+    {
+      "url": "https://www.syriacheritageproject.org/home/sayfo-the-syriac-genocide/sayfo-massacres-1915-1924",
+      "title": "Sayfo Massacres, 1915-1924 - Syriac Heritage Project",
+      "captured_record_ids": [
+        "AP-0026",
+        "AP-0027",
+        "AP-0028",
+        "AP-0029"
+      ],
+      "review_status": "partial",
+      "notes": "Read Catalyst and Precedents and Massacres and Victims in the Heartland sections. Community historical synthesis provides local descriptions but underlying editions and casualty figures require separate checking; its ancestry interpretation is not adopted as independent historical proof."
+    },
+    {
+      "url": "https://www.syriahr.com/en/247581/",
+      "title": "SDF member killed in Turkish shelling on Tel Shinan - Syrian Observatory, 17 April 2022",
+      "captured_record_ids": [
+        "AP-0067"
+      ],
+      "review_status": "partial",
+      "notes": "SOHR direct page returned 403 but indexed report and additional incident and burial reporting available; no individual ethnicity or targeting motive independently established."
+    },
+    {
+      "url": "https://www.syriahr.com/en/247863/",
+      "title": "Assyrian fighter killed in Turkish shelling - Syrian Observatory (2022)",
+      "captured_record_ids": [
+        "AP-0067"
+      ],
+      "review_status": "partial",
+      "notes": "SOHR direct page returned 403 but indexed report and additional incident and burial reporting available; no individual ethnicity or targeting motive independently established."
     },
     {
       "url": "https://www.syriahr.com/en/266397/",
@@ -1055,6 +1784,15 @@
       ],
       "review_status": "reviewed",
       "notes": "One reported January 2026 church attack affecting the Assyrian village of Tel Jumaa was extracted. No independently verifiable locality coordinate, casualties or ethnic intent has been added."
+    },
+    {
+      "url": "https://www.syriahr.com/en/41805/",
+      "title": "16 dead, 30 wounded in explosions in Qamishli - Syrian Observatory (2015)",
+      "captured_record_ids": [
+        "AP-0063"
+      ],
+      "review_status": "partial",
+      "notes": "Original SOHR page returned 403; AFP reproduction and Rudaw reporting accessible."
     },
     {
       "url": "https://www.tandfonline.com/doi/full/10.1080/00263206.2018.1542595",
@@ -1084,6 +1822,15 @@
       "notes": "UNHCR briefing of 27 June 2014 identifies Qaraqosh as an Assyrian town, the mortar-threat exodus and an estimate of 10,000 displaced people. Distinct from August daesh occupation."
     },
     {
+      "url": "https://www.uscirf.gov/news-room/releases-statements/uscirf-condemns-abduction-more-200-assyrian-christians-and-urges",
+      "title": "Abduction of Assyrian Christians - USCIRF (2015)",
+      "captured_record_ids": [
+        "AP-0062"
+      ],
+      "review_status": "partial",
+      "notes": "PDF text p. 25 inspected; screenshot unavailable because of file size. USCIRF direct page returned 403; retained as contextual abduction lead."
+    },
+    {
       "url": "https://www.uscirf.gov/news-room/releases-statements/uscirf-condemns-terrorist-attack-baghdad-church",
       "title": "USCIRF Condemns Terrorist Attack on Baghdad Church - 3 November 2010",
       "captured_record_ids": [
@@ -1109,6 +1856,15 @@
       ],
       "review_status": "partial",
       "notes": "USCIRF lists Zya Minas as released in May 2022. Must not imply continued imprisonment or multiply one land protest into two separate attacks."
+    },
+    {
+      "url": "https://www.uscirf.gov/sites/default/files/2019USCIRFAnnualReport.pdf",
+      "title": "USCIRF Annual Report 2019 - Syria",
+      "captured_record_ids": [
+        "AP-0022"
+      ],
+      "review_status": "reviewed",
+      "notes": "Syria chapter, printed p. 108, Conditions in the Autonomous Northeastern Region. Retrieved indexed report text; the PDF image endpoint returned 403. The commission attributes the closure orders and school protests, not a verified total of completed closures."
     },
     {
       "url": "https://www.ushmm.org/genocide-prevention/countries/iraq/a-devastating-choice",
@@ -1137,6 +1893,15 @@
       ],
       "review_status": "partial",
       "notes": "One first-person Syriac Orthodox refugee housing complaint; wider Open Doors percentages are not separately counted or presented as Assyrian-specific data."
+    },
+    {
+      "url": "https://www.ynetnews.com/articles/0,7340,L-4048167,00.html",
+      "title": "Bomb explodes at Lebanese church, no injuries - Ynetnews, 27 March 2011, quoting Bishop Boulos Safar",
+      "captured_record_ids": [
+        "AP-0235"
+      ],
+      "review_status": "reviewed",
+      "notes": "Contemporary article quotes the bishop on the time, location, damage, absence of injuries and plans for Sunday worship."
     },
     {
       "url": "https://zowaa.org/%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%AF%D9%87%D9%88%D9%83-%D8%AA%D8%AD%D9%83%D9%85-%D8%A8%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D8%B1%D8%A7%D8%B6%D9%8A-%D9%82/",
@@ -1214,11 +1979,6 @@
       "reason": "Video published in June 2026 shows interior damage at Mar Kiryakos in Sharanish, but original date and cause of the damage were not independently verified. Do not equate publication year with date of a deliberate attack."
     },
     {
-      "url": "https://www.ecoi.net/en/document/1220718.html",
-      "status": "pending",
-      "reason": "A Canadian research directorate notes Assyrians displaced in Lebanon's civil war but lacks a named, localised attack or evidence of specific ethnic targeting; do not represent arrival of Syrian refugees in Lebanon as persecution that occurred there."
-    },
-    {
       "url": "https://www.sbs.com.au/language/assyrian/en/podcast-episode/uncertain-futures-assyrians-fear-for-family-members-living-in-ukraine/93zq1olj6",
       "status": "pending",
       "reason": "SBS confirms Assyrian families in Nova Kakhovka during Russia's 2022 invasion, but does not establish a specific attack on Assyrian people or church buildings. Further incident-specific reporting needed before indexing."
@@ -1227,6 +1987,11 @@
       "url": "https://www.assyrianfoundation.org/files/nineveh_magazine_1_2020.pdfcd073ce5.pdf",
       "status": "pending",
       "reason": "A search-indexed magazine article describes deportation from Azerbaijan, but the original PDF URL returned an error during independent access. Do not use it for an unsupported exact deportee total until a stable publication copy can be obtained."
+    },
+    {
+      "url": "https://lahlebanon.org/wp-content/uploads/2023/08/National-Report-on-Freedom-of-Religion-and-Belief_Lebanon_July2023-.pdf",
+      "status": "pending",
+      "reason": "AP-0236 records an attributed regional civil-war pattern; seek named, dated attacks and original victim or administrative records before creating narrower records."
     }
   ]
 }

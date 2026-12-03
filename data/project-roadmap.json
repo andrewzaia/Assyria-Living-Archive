@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-20",
+  "updated_on": "2026-12-03",
   "milestones": [
     {
       "id": "foundation",
@@ -146,14 +146,14 @@
       "id": "governance",
       "title": "Editorial governance and revision history",
       "status": "in-progress",
-      "delivered": "Published editorial standards, corrections policy and verifiable release history linked to GitHub merges.",
+      "delivered": "Published editorial standards, corrections policy and release history with immutable links, including the November persecution audit and land-claim expansion.",
       "next": "Record substantive releases and corrections; review accessibility and source limitations."
     },
     {
       "id": "source-accessibility",
       "title": "Source integrity and accessibility audit",
       "status": "in-progress",
-      "delivered": "Automated source-link, markup, keyboard and reduced-motion audits, including bounded monthly URL-health checks. Representative page smoke checks now include the persecution catalogue, audit hub and timeline.",
+      "delivered": "Automated source-link, markup, keyboard and reduced-motion audits, including bounded monthly URL-health checks. Smoke checks include the persecution catalogue, timeline and audit hub.",
       "next": "Review inconclusive URLs and complete real-device and screen-reader assessments."
     },
     {
@@ -174,8 +174,8 @@
       "id": "assyrian-persecution",
       "title": "Assyrian persecution map and source catalogue",
       "status": "in-progress",
-      "delivered": "230 attributed records in 15 countries; 30 land dossiers, corrected 1846 Tkhuma case, early-source triage (AP-0001 to AP-0021), 114-source audit and heat map.",
-      "next": "Audit AP-0022 to AP-0080; revisit inaccessible originals and Soviet files; extend country coverage."
+      "delivered": "271 records across 20 countries; 63 annex dossiers; all records mapped in a 191-source audit; heat map and local references.",
+      "next": "Audit partial sources and court outcomes; expand country and incident coverage; add licensed media."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-10-30",
+  "updated_on": "2026-12-03",
   "method": "This curated ledger records named changes already merged into the project, not every Git commit or a claim of historical accuracy. A feature release records software and editorial delivery, not specialist review. No public correction records have yet been documented. Zero correction records does not establish that the archive is error-free.",
   "project": "andrewzaia/Assyria-Living-Archive",
   "policy_reference": "/governance/",
@@ -31,6 +31,60 @@
     }
   ],
   "changes": [
+    {
+      "id": "REV-0026",
+      "date": "2026-11-22",
+      "kind": "feature-release",
+      "status": "merged",
+      "title": "Chamanki and Amadiya land and displacement dossiers",
+      "summary": "Added 21 attributed dossiers, bringing the catalogue to 271 records across 20 countries and mapping 63 of the 94 numbered land-claim annex rows. Related reports identify possible overlaps rather than asserting distinct events.",
+      "impact": "The merged change records source-reported claims and historical displacement, not independent findings about title, current possession or ethnic responsibility. Structured source-mapping checks were reported in the pull request; specialist review is not recorded.",
+      "commit": "a07eee24f68329bf89a80fddc60a324fbf486c84",
+      "pr": 78,
+      "sections": [
+        "/persecution/",
+        "/about/#next-chapters"
+      ],
+      "review": {
+        "level": "automated-validation-only",
+        "independent_reviewer": null,
+        "reviewed_on": null
+      },
+      "affected_files": [
+        "static/persecution-records.json",
+        "data/persecution-source-audit.json",
+        "scripts/test_persecution.py",
+        "data/project-roadmap.json",
+        "README.md",
+        "persecution_page.py"
+      ]
+    },
+    {
+      "id": "REV-0025",
+      "date": "2026-11-22",
+      "kind": "feature-release",
+      "status": "merged",
+      "title": "Complete source-triage mapping for the original 230 persecution records",
+      "summary": "Completed source-triage mapping for the then-current 230 records. The regression checks require every catalogue record to have a corresponding source-audit mapping.",
+      "impact": "The merged change distinguishes reviewed from partial source access and leaves unresolved source findings explicit. Mapping completeness is not independent historical verification or confirmation of every allegation.",
+      "commit": "2095eace6280dd4723706d3574c844556b4cd1e9",
+      "pr": 73,
+      "sections": [
+        "/persecution/",
+        "/about/#next-chapters"
+      ],
+      "review": {
+        "level": "automated-validation-only",
+        "independent_reviewer": null,
+        "reviewed_on": null
+      },
+      "affected_files": [
+        "static/persecution-records.json",
+        "data/persecution-source-audit.json",
+        "scripts/test_persecution.py",
+        "data/project-roadmap.json"
+      ]
+    },
     {
       "id": "REV-0024",
       "date": "2026-10-30",

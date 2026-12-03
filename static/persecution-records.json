@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-20",
+  "updated_on": "2026-11-22",
   "methodology": "Expanding, selected, attributed incident and regional report catalogue affecting Assyrian people and historically linked Syriac and other Christian church communities. Entries may cover distinct single events, town-level episodes, or broad campaigns, with overlapping episodes sometimes cross-referenced in their descriptions. Source evidence ranges from scholarly history and formal human-rights reports to attributed community accounts. A reported allegation is not presented as a proven finding. The heat map represents the number of catalogue entries, not victims, severity, persecution rates, or unique campaigns. Country inclusion follows the recorded location of an event, not the residence of witnesses or exiles. Place coordinates are approximate and may identify only the town or region. Unrepresented countries do not imply absence of persecution. Soviet-era reports are mapped to the present-day geographic country where the action occurred, without attributing responsibility to current independent governments or the modern ethnic populations of those states.",
   "records": [
     {
@@ -560,20 +560,24 @@
     {
       "id": "AP-0022",
       "year": 2018,
-      "date": "August 2018",
+      "date": "August-September 2018",
       "country": "Syria",
       "place": "al-Hasakah governorate",
-      "lat": 36.5,
-      "lon": 40.75,
+      "lat": null,
+      "lon": null,
       "type": "Institutional pressure",
       "evidence": "reported",
       "title": "Closure orders affecting Assyrian and Armenian schools",
-      "summary": "USCIRF described a dispute over school curricula in which Kurdish-led authorities reportedly ordered the closure of Assyrian and Armenian schools. School leaders said the required curriculum undermined their distinct identities.",
+      "summary": "USCIRF reported that in August 2018 Kurdish-led autonomous authorities ordered the closure of up to two dozen Assyrian and Armenian schools over a curriculum dispute. School administrators and Christian protesters said the mandated curriculum undermined their distinct identities. The State Department separately reported temporary closures of 14 private church schools in September in Qamishli, Hasakeh and Al-Malikiyeh, followed by an agreement permitting reopening with different curricula by grade. The two reported counts are not additive.",
       "actor": "Kurdish-led autonomous administration, in the reported curriculum dispute",
       "sources": [
         {
           "title": "USCIRF Annual Report 2019 - Syria",
           "url": "https://www.uscirf.gov/sites/default/files/2019USCIRFAnnualReport.pdf"
+        },
+        {
+          "title": "2018 Country Reports on Human Rights Practices: Syria - US Department of State",
+          "url": "https://2021-2025.state.gov/reports/2018-country-reports-on-human-rights-practices/syria/"
         }
       ],
       "scope": "Assyrian / Armenian church communities"
@@ -589,12 +593,12 @@
       "type": "Property seizure",
       "evidence": "reported",
       "title": "Seizure and looting of Christian property after offensive",
-      "summary": "The US Department of State cited Syriac researchers reporting that Turkey-supported armed groups seized and looted houses and businesses belonging to Christian families who fled Ras al-Ayn.",
+      "summary": "The US Department of State cited the Syriac Strategic Research Center's November 2019 report that Turkey-supported armed groups seized and looted 205 homes and 120 commercial or industrial premises belonging to 75 Christian families displaced from Ras al-Ayn by the Turkish offensive. These are attributed figures, not independently checked property records or a count of exclusively ethnic-Assyrian victims.",
       "actor": "Turkey-supported Syrian armed groups, as reported",
       "sources": [
         {
           "title": "2019 Country Reports on Human Rights Practices: Syria - US Department of State",
-          "url": "https://2017-2021.state.gov/reports/2019-country-reports-on-human-rights-practices/syria/"
+          "url": "https://2021-2025.state.gov/reports/2019-country-reports-on-human-rights-practices/syria/"
         }
       ],
       "scope": "Syriac and shared Christian communities"
@@ -605,12 +609,12 @@
       "date": "2023-2024 reporting",
       "country": "Iraq",
       "place": "Nineveh Plains (regional reporting)",
-      "lat": 36.42,
-      "lon": 43.24,
+      "lat": null,
+      "lon": null,
       "type": "Property seizure",
       "evidence": "reported",
       "title": "Reported militia seizure of Christian property and restrictions on return",
-      "summary": "UK government country information records allegations of property seizures, extortion, harassment and return restrictions affecting Christian minorities, among them Assyrian communities. The sources do not establish each individual property's ownership or outcome.",
+      "summary": "The September 2024 UK Home Office country assessment (sections 3.1.8 and 11.3) cites allegations involving the PMF's 30th and 50th Brigades, including taking Christian property, restricting movement and obstructing displaced families' return to parts of Nineveh. It describes alleged efforts to alter the region's demographic composition. This is a regional pattern, overlapping related local reports, rather than a single seizure or a proven tally of confiscated properties.",
       "actor": "Popular Mobilisation Forces units and other groups, as alleged in reporting",
       "sources": [
         {
@@ -635,7 +639,7 @@
       "type": "Institutional pressure",
       "evidence": "reported",
       "title": "Harassment and discrimination affecting historic Christian communities",
-      "summary": "A UK Home Office assessment reports continued intimidation and unequal treatment of Christians in Iraq, including at checkpoints and concerning property. This entry summarises a country-wide pattern and must not be read as a single Baghdad incident.",
+      "summary": "The September 2024 UK Home Office assessment (sections 3.1.7 and 11.4-11.6) records reports of checkpoint intimidation, restrictions on movement, uncompensated use of Christian homes and property confiscation. The assessment differentiates federal Iraq from the Kurdistan Region and does not determine the extent of every reported abuse. This nationwide overview is not a separate local incident.",
       "actor": "Various state and non-state actors cited in the assessment",
       "sources": [
         {
@@ -648,15 +652,15 @@
     {
       "id": "AP-0026",
       "year": 1895,
-      "date": "1894-1897",
+      "date": "1894-1896 (Diyarbekir violence in 1895)",
       "country": "Turkey",
-      "place": "Diyarbekir / Mardin",
-      "lat": 37.91,
-      "lon": 40.24,
+      "place": "Diyarbekir province / Mardin surroundings",
+      "lat": null,
+      "lon": null,
       "type": "Mass killing",
       "evidence": "historical",
       "title": "Hamidian-period violence involving Syriac Christian communities",
-      "summary": "Historical Syriac accounts record attacks against communities in Diyarbekir province during the Hamidian massacres. These episodes affected multiple Christian populations, so the catalogue does not assign every victim an Assyrian identity.",
+      "summary": "The Syriac Heritage Project describes Christian communities in Diyarbekir province suffering plunder and killings in 1895 during the Hamidian massacres. It notes that intervention by local notables and Syriac Orthodox Patriarch Ignatius Abdulmassih II helped protect Mardin itself while the surrounding areas suffered devastation. The regional account includes Armenian and Syriac victims; no Assyrian-only casualty figure is inferred.",
       "actor": "Ottoman-era forces and participating local armed groups, as described in community histories",
       "scope": "Syriac / shared Christian communities",
       "sources": [
@@ -681,7 +685,7 @@
       "type": "Mass killing",
       "evidence": "historical",
       "title": "Sayfo: killings and attacks in Midyat",
-      "summary": "Studies of the Sayfo describe the assault on the heavily Syriac Christian town of Midyat in 1915, including killings and the destruction of communal security. This is a locally scoped record within the larger Sayfo campaign.",
+      "summary": "The Syriac Heritage Project describes the July 1915 attack on Midyat's Christian quarters by Kurdish tribal forces assisted by regular soldiers, after earlier arrests and executions. It identifies the killing of community leader Hanne Safar Pasha. This is a local record within the Sayfo; the earlier victims included Protestants and Armenians.",
       "actor": "Ottoman authorities and participating local forces, as discussed in the historical literature",
       "scope": "Assyrian / Syriac community",
       "sources": [
@@ -698,15 +702,15 @@
     {
       "id": "AP-0028",
       "year": 1915,
-      "date": "June-July 1915",
+      "date": "14 June 1915 and subsequent killings",
       "country": "Turkey",
       "place": "Nusaybin / Nisibis",
-      "lat": 37.07,
-      "lon": 41.22,
+      "lat": null,
+      "lon": null,
       "type": "Mass killing",
       "evidence": "historical",
       "title": "Sayfo: arrests and killings in Nusaybin",
-      "summary": "The Syriac Heritage Project documents the arrest of Christian men and subsequent killings in the Nusaybin area. The entry represents an attributed local episode within the larger 1915 campaign, with casualty totals requiring source-by-source comparison.",
+      "summary": "The Syriac Heritage Project dates arrests of Christian men in Nisibis to 14 June 1915 and describes executions at a nearby quarry. It also reports killings of other residents at Nirbo d-Farfoshe. Exact victim numbers and the execution sites remain to be verified against original historical records.",
       "actor": "Local Ottoman officials and participating armed groups, as reported in the historical account",
       "scope": "Assyrian / Syriac community",
       "sources": [
@@ -726,12 +730,12 @@
       "date": "June-July 1915",
       "country": "Turkey",
       "place": "Mardin",
-      "lat": 37.31,
-      "lon": 40.74,
+      "lat": null,
+      "lon": null,
       "type": "Mass killing",
       "evidence": "historical",
       "title": "Sayfo: deportations and killings associated with Mardin",
-      "summary": "The historical record describes the arrest of Christian leaders and deportation or execution of Christians from Mardin, including Syriac churches and their communities. Other denominations were also affected; the record is not an Assyrian-only victim tally.",
+      "summary": "The Syriac Heritage Project describes the detention of Mardin's prominent Christian residents, including Armenian Archbishop Ignatius Maloyan, and killings of deported groups at Sheikhan and Zirzavan on the route toward Diyarbekir. This record concerns the broader Christian population, not an Assyrian-only victim count.",
       "actor": "Ottoman authorities and participating armed groups, as described by historians",
       "scope": "Syriac / shared Christian communities",
       "sources": [
@@ -756,7 +760,7 @@
       "type": "Mass killing",
       "evidence": "historical",
       "title": "Assassination of Patriarch Mar Shimun XIX Benyamin and entourage",
-      "summary": "Mar Shimun XIX Benyamin and members of his entourage were killed at a meeting with Simko Shikak in the Salmas area. Historical accounts differ on the exact number killed and retain different calendar dates.",
+      "summary": "A historical profile associated with the Sinyor Demirel diary describes Simko Shikak inviting Patriarch Mar Benyamin Shimun to Kuhnashahr to discuss cooperation, followed by an ambush as the delegation departed. The profile gives 16 March 1918 Gregorian (3 March Julian) as the accepted date while noting that the diary preserves a different weekday. The number of those killed remains uncertain.",
       "actor": "Armed followers of Simko Shikak, according to historical accounts",
       "scope": "Assyrian community",
       "sources": [
@@ -776,12 +780,12 @@
       "date": "September 1924",
       "country": "Turkey",
       "place": "Hakkari",
-      "lat": 37.57,
-      "lon": 43.73,
+      "lat": null,
+      "lon": null,
       "type": "Displacement",
       "evidence": "historical",
       "title": "Post-war Assyrian fighting and expulsion in Hakkari",
-      "summary": "A published collection of military and historical documents records fighting, forced removals and contested characterisations of the 1924 Hakkari events. The campaign is sometimes described in Turkish official accounts as an uprising.",
+      "summary": "Racho Donef's 2009 documentary collection distinguishes the September 1924 military campaign against Assyrians in Hakkari from the 1925 expulsions. Its first document translates a 1972 Turkish General Staff account, which presents the campaign as an uprising; Donef challenges that characterisation. David Gaunt's preface connects the campaign to the contested Turkey-Iraq boundary. The online extract does not reproduce the full operational records.",
       "actor": "Turkish military authorities and local forces in a disputed border conflict",
       "scope": "Assyrian community",
       "sources": [
@@ -797,12 +801,12 @@
       "date": "September 1925",
       "country": "Turkey",
       "place": "Hakkari",
-      "lat": 37.57,
-      "lon": 43.73,
+      "lat": null,
+      "lon": null,
       "type": "Displacement",
       "evidence": "historical",
       "title": "Further deportations and killings of Assyrians from Hakkari",
-      "summary": "Racho Donef's documentary collection identifies further Assyrian deportations and massacres during border consolidation in 1925, affecting survivors of the First World War.",
+      "summary": "Donef's introduction separately identifies the September 1925 deportations and massacres of Assyrians. The book's contents identify Swedish archival documents 3 and 4a-4c as relevant to these events. The full documents, routes, individual localities and casualty totals have not been inspected for this entry.",
       "actor": "Turkish state forces, as discussed in the cited documentary study",
       "scope": "Assyrian community",
       "sources": [
@@ -823,13 +827,13 @@
       "type": "Mass killing",
       "evidence": "historical",
       "title": "Soriya massacre of Assyrian villagers",
-      "summary": "The Assyrian Policy Institute's modern-genocide history documents Iraqi soldiers opening fire on civilians in the Assyrian village of Soriya, with 47 villagers reported killed. The circumstances and responsibility are described through survivor testimony.",
+      "summary": "The Assyrian Policy Institute's 2019 report (printed p. 10) identifies Lieutenant Abdul Karim al-Jahayshee as leading Iraqi soldiers in the attack on Soriya on 16 September 1969. It reports 47 deaths, including the village priest, and 22 wounded; survivor Noah Yonan described soldiers firing into houses and burning them. The report links the assault to a nearby mine explosion as a possible trigger, not an established motive or independently reconciled casualty roll.",
       "actor": "Iraqi military soldiers led by an officer identified in survivor accounts",
       "scope": "Assyrian community",
       "sources": [
         {
-          "title": "Assyrian Genocide in Modern History - Assyrian Policy Institute",
-          "url": "https://www.assyrianpolicy.org/genocide-recognition"
+          "title": "Assyrian Genocide in Modern History - Assyrian Policy Institute, 7 August 2019, p. 10",
+          "url": "https://docs.wixstatic.com/ugd/6ae567_2baeeb49f5ec4fa09997290e86410902.pdf"
         }
       ]
     },
@@ -839,18 +843,22 @@
       "date": "1980s-1990s",
       "country": "Turkey",
       "place": "Tur Abdin villages",
-      "lat": 37.48,
-      "lon": 41.2,
+      "lat": null,
+      "lon": null,
       "type": "Displacement",
       "evidence": "historical",
       "title": "Assyrian village depopulation during the Turkey-PKK conflict",
-      "summary": "Assyrian village communities in Mardin and Sirnak provinces experienced pressure, threats and forced migration while caught between Turkish state security demands and PKK activity. This is a period-level entry, not one attack.",
+      "summary": "Abdulmesih BarAbraham's study (2021) traces Assyrian migration from Tur Abdin from the early 1960s, accelerating during militarisation of southeastern Turkey and the conflict with the pkk. Many villages were abandoned. A 2001 circular from Prime Minister Bulent Ecevit encouraged diaspora Assyrians to return with assurances about security and citizenship rights. The earlier Iraq-focused API report provides cross-border context, not direct evidence for every Turkish village. This entry represents a regional pattern rather than one attack.",
       "actor": "Turkish state forces, pkk militants and wider conflict pressures, according to the cited study",
       "scope": "Assyrian / Syriac community",
       "sources": [
         {
-          "title": "Caught in the Crossfire: Assyrians and the Turkey-PKK Conflict in Iraq - Assyrian Policy Institute",
-          "url": "https://www.assyrianpolicy.org/caught-in-the-crossfire"
+          "title": "Caught in the Crossfire - Assyrian Policy Institute, January 2021, pp. 7, 13-14",
+          "url": "https://50f3ad00-5b28-4016-898f-6130d301c97a.filesusr.com/ugd/6ae567_d3c5240d7d174f769a71ed9443830a6a.pdf"
+        },
+        {
+          "title": "Returning Home: The Ambivalent Assyrian Experience in Turkey - Abdulmesih BarAbraham, Poligrafi (2021)",
+          "url": "https://ojs.zrs-kp.si/poligrafi/article/view/282"
         }
       ]
     },
@@ -860,12 +868,12 @@
       "date": "1947-1952, including Soviet deportation order of 29 May 1949",
       "country": "Georgia",
       "place": "Tbilisi and Georgian SSR",
-      "lat": 41.72,
-      "lon": 44.79,
+      "lat": null,
+      "lon": null,
       "type": "Displacement",
       "evidence": "historical",
       "title": "Soviet deportation and internal exile of Assyrian families from Georgia",
-      "summary": "Official Georgian archive descriptions identify Assyrians among ethnic groups exiled by Soviet security authorities, and list a 29 May 1949 Soviet decree covering Assyrian families. Other published accounts date additional deportations to 1947 or 1950-1952. The entry covers related operations over several years and does not claim an agreed overall death or deportee total.",
+      "summary": "The Institute for Development of Freedom of Information's Georgian archive inventory identifies Assyrians among groups in fond 13, Special Exiles, and attributes deportations of Assyrian and other families to USSR Council of Ministers Resolution 2214-856 of 29 May 1949. The inventory describes railway transport lists naming adults and recording children and family sizes. A related 1949 family petition is catalogued as AP-0230. The original decree and individual deportation lists remain to be inspected; the wider period and totals remain uncertain.",
       "actor": "Soviet security and resettlement authorities",
       "scope": "Assyrian community",
       "sources": [
@@ -885,7 +893,8 @@
       "related_ids": [
         "AP-0223",
         "AP-0225",
-        "AP-0230"
+        "AP-0230",
+        "AP-0231"
       ]
     },
     {
@@ -899,7 +908,7 @@
       "type": "Institutional pressure",
       "evidence": "documented",
       "title": "Closure of Assyrian Pentecostal church in Tehran",
-      "summary": "US government religious-freedom reporting records a court-ordered closure of the Assyrian-owned Pentecostal congregation in Shahr Ara. Authorities reportedly cited services involving people who had converted to Christianity.",
+      "summary": "US State Department reporting attributed the March 2009 closure order to a revolutionary court and cited the congregation's acceptance of converts. Former pastor Victor Bet-Tamraz's published 2026 witness statement says Persian-language services stopped on 31 March 2009 and he was removed from leadership. The building was transferred to another Assyrian church; the congregation's former Persian-language ministry did not resume. This distinguishes the closure order and language restrictions from permanent closure of the building.",
       "actor": "Iranian judicial and security authorities",
       "scope": "Assyrian-linked Protestant church",
       "sources": [
@@ -910,7 +919,19 @@
         {
           "title": "Living in the Shadows of Oppression - Abdorrahman Boroumand Center",
           "url": "https://www.iranrights.org/library/document/4085"
+        },
+        {
+          "title": "2009 International Religious Freedom Report: Iran - US Department of State",
+          "url": "https://2009-2017.state.gov/j/drl/rls/irf/2009/127347.htm"
+        },
+        {
+          "title": "Victor Bet-Tamraz witness statement - Article 18, 29 June 2026, paragraphs 22-24",
+          "url": "https://articleeighteen.com/stories/24481/"
         }
+      ],
+      "related_ids": [
+        "AP-0040",
+        "AP-0041"
       ]
     },
     {
@@ -924,7 +945,7 @@
       "type": "Institutional pressure",
       "evidence": "documented",
       "title": "Assyrian Pentecostal church closed in Kermanshah",
-      "summary": "USCIRF records the closure by authorities of an Assyrian Evangelical/Pentecostal church led by Pastor Wilson Issavi. The restrictions were associated with allegations of proselytising Muslims.",
+      "summary": "The 2010 USCIRF report names Pastor Wilson Issavi and records the January closure of his Assyrian Evangelical Church in Kermanshah. The commission describes the pastor's subsequent February arrest in Isfahan separately. The closure is documented by institutional reporting; the original closure order has not been inspected.",
       "actor": "Iranian authorities",
       "scope": "Assyrian-linked Protestant church",
       "sources": [
@@ -936,6 +957,9 @@
           "title": "Living in the Shadows of Oppression - Abdorrahman Boroumand Center",
           "url": "https://www.iranrights.org/library/document/4085"
         }
+      ],
+      "related_ids": [
+        "AP-0038"
       ]
     },
     {
@@ -943,13 +967,13 @@
       "year": 2010,
       "date": "February-March 2010",
       "country": "Iran",
-      "place": "Kermanshah / Isfahan",
-      "lat": 33.7,
-      "lon": 49.1,
+      "place": "Isfahan",
+      "lat": null,
+      "lon": null,
       "type": "Abduction",
       "evidence": "documented",
       "title": "Arrest and detention of Assyrian pastor Wilson Issavi",
-      "summary": "USCIRF and a detailed human-rights study describe the arrest of Assyrian pastor Wilson Issavi in February 2010 and subsequent release. The reporting includes allegations of threats and ill-treatment; those are attributed rather than independently adjudicated here.",
+      "summary": "USCIRF reported that Wilson Issavi was among nine Christians arrested in Isfahan in February 2010 and was released in late March, with no charges reported at the time. His Kermanshah church had been closed in January (AP-0037). The arrest location is Isfahan, not a midpoint between the two cities.",
       "actor": "Iranian security agents, as reported",
       "scope": "Assyrian community",
       "sources": [
@@ -961,6 +985,9 @@
           "title": "Living in the Shadows of Oppression - Abdorrahman Boroumand Center",
           "url": "https://www.iranrights.org/library/document/4085"
         }
+      ],
+      "related_ids": [
+        "AP-0037"
       ]
     },
     {
@@ -974,7 +1001,7 @@
       "type": "Institutional pressure",
       "evidence": "reported",
       "title": "Order to close Assyrian-pastored Persian-language congregation",
-      "summary": "A human-rights report recounts Iranian security officers ordering a Tehran congregation pastored by Robert Gagtapih, identified as Assyrian, to stop services, reportedly threatening confiscation if it did not comply.",
+      "summary": "The Iran Human Rights Documentation Center study, hosted by the Abdorrahman Boroumand Center, describes a 2012 order to stop operations at the Persian-language Assembly of God congregation in Jannat Abad. It attributes a threat to confiscate the church building to Revolutionary Guard intelligence agents speaking to Assyrian pastor Robert Gagtapih (notes 137-138). The underlying closure order and interview materials were not inspected.",
       "actor": "Iranian intelligence and security authorities, as reported",
       "scope": "Assyrian-linked Protestant church",
       "sources": [
@@ -995,7 +1022,7 @@
       "type": "Abduction",
       "evidence": "documented",
       "title": "Assyrian pastor Victor Bet-Tamraz detained during Christmas gathering",
-      "summary": "The Center for Human Rights in Iran reports that security agents detained former Assyrian church leader Victor Bet-Tamraz and two guests during a Christmas gathering at his home. Subsequent legal proceedings are documented in a separate human-rights review.",
+      "summary": "Article 18's contemporaneous report identifies Victor Bet-Tamraz and two guests, Amin Afshar-Naderi and Kavian Fallah-Mohammadi, as arrested after a raid on the pastor's Christmas gathering on 26 December 2014 and transferred to Evin Prison. Bet-Tamraz's 2026 witness statement also describes the raid. Later reporting records his ten-year sentence, rejected appeal and departure from Iran with his wife in August 2020. This is the arrest record, not an additional sentencing incident.",
       "actor": "Iranian security agents",
       "scope": "Assyrian community",
       "sources": [
@@ -1006,28 +1033,60 @@
         {
           "title": "Living in the Shadows of Oppression - Abdorrahman Boroumand Center",
           "url": "https://www.iranrights.org/library/document/4085"
+        },
+        {
+          "title": "Pastor arrested while celebrating Christmas - Article 18, 29 December 2014",
+          "url": "https://articleeighteen.com/news/3042/"
+        },
+        {
+          "title": "Victor Bet-Tamraz witness statement - Article 18, 29 June 2026",
+          "url": "https://articleeighteen.com/stories/24481/"
+        },
+        {
+          "title": "2020 Report on International Religious Freedom: Iran - US Department of State, ecoi.net",
+          "url": "https://www.ecoi.net/en/document/2051587.html"
         }
+      ],
+      "related_ids": [
+        "AP-0036",
+        "AP-0041"
       ]
     },
     {
       "id": "AP-0041",
       "year": 2018,
-      "date": "2018 court sentence",
+      "date": "6 January 2018 sentence; August 2020 appeal outcome",
       "country": "Iran",
       "place": "Tehran",
       "lat": 35.7,
       "lon": 51.42,
       "type": "Institutional pressure",
       "evidence": "reported",
-      "title": "Assyrian Christian woman reportedly sentenced for religious activity",
-      "summary": "Canada's Immigration and Refugee Board collates reports of a woman identified as an Assyrian Christian receiving a ten-year prison sentence involving church organisation and national-security charges. This is an attributed secondary report.",
+      "title": "Assyrian Christian Shamiram Issavi sentenced for religious activity",
+      "summary": "Canada's Immigration and Refugee Board cites reports that Assyrian Christian Shamiram Issavi received two five-year terms in January 2018. Article 18 and the US State Department describe a five-year prison sentence; the original judgement is unavailable here, so the differing formulations are retained rather than combined or treated as an agreed term. Her appeal was rejected and she was summoned to Evin Prison on 11 August 2020; she and her husband Victor Bet-Tamraz fled Iran on 15 August before she began serving the sentence.",
       "actor": "Iranian judiciary, according to reported case records",
       "scope": "Assyrian community",
       "sources": [
         {
           "title": "IRN200458.E: treatment of Christians, 2017-2021 - Immigration and Refugee Board of Canada",
           "url": "https://www.ecoi.net/en/document/2048913.html"
+        },
+        {
+          "title": "Iran: Christians sentenced for practising their faith - Amnesty International, MDE 13/8981/2018",
+          "url": "https://www.amnesty.org/en/documents/mde13/8981/2018/en/"
+        },
+        {
+          "title": "Hadi Asgari, Shamiram Issavi, Victor Bet-Tamraz and Amin Afshar-Naderi - Article 18 case study",
+          "url": "https://articleeighteen.com/case-studies/4619/"
+        },
+        {
+          "title": "2020 Report on International Religious Freedom: Iran - US Department of State, ecoi.net",
+          "url": "https://www.ecoi.net/en/document/2051587.html"
         }
+      ],
+      "related_ids": [
+        "AP-0036",
+        "AP-0040"
       ]
     },
     {
@@ -1041,17 +1100,13 @@
       "type": "Institutional pressure",
       "evidence": "reported",
       "title": "Assyrian church closed in Tabriz and cross temporarily removed",
-      "summary": "The Canadian research directorate records reporting that an Assyrian church in Tabriz was forcibly closed, while a government-linked source contested the closure account. The dispute about the cross's removal and restoration is disclosed rather than resolved.",
+      "summary": "The Canadian Immigration and Refugee Board's 2021 research response, section 3.3, cites reports of a May 2019 forced closure of an Assyrian church in Tabriz and removal of its cross. Article 18 reported that the cross was restored following public objections. A government-linked outlet disputed the closure and claimed the cross had fallen and was repaired. The competing accounts are retained; the restoration is not evidence that unrestricted worship resumed.",
       "actor": "Iranian authorities, according to the reporting; parts of the account disputed",
       "scope": "Assyrian-linked Protestant church",
       "sources": [
         {
           "title": "IRN200458.E: treatment of Christians, 2017-2021 - Immigration and Refugee Board of Canada",
           "url": "https://www.ecoi.net/en/document/2048913.html"
-        },
-        {
-          "title": "Iran: Christians and Christian converts - UK Home Office (June 2026)",
-          "url": "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-policy-and-information-note-christians-and-christian-converts-iran-june-2026-accessible"
         }
       ]
     },
@@ -1061,12 +1116,12 @@
       "date": "1 August 2004",
       "country": "Iraq",
       "place": "Baghdad and Mosul",
-      "lat": 33.34,
-      "lon": 44.4,
+      "lat": null,
+      "lon": null,
       "type": "Religious violence",
       "evidence": "documented",
       "title": "Coordinated bomb attacks against churches in Baghdad and Mosul",
-      "summary": "Human Rights Watch documents coordinated explosions at churches in Baghdad and Mosul, including an Assyrian church, during Sunday worship. Contemporary accounts differed on the number of locations and casualties.",
+      "summary": "Human Rights Watch records five church bombings on 1 August 2004 (four Baghdad, one Mosul), with 11 killed and more than 40 wounded. The US State Department's 2005 report instead describes six churches (four Baghdad, two Mosul) and reports 40 killed and 300 injured in Baghdad alone. These conflicting reported figures are not additive. Human Rights Watch reproduces a claim of responsibility by a group calling itself the Committee of Planning and Follow-Up in Iraq, without establishing its identity independently.",
       "actor": "Unidentified insurgent bombers",
       "scope": "Assyrian-linked and shared Christian communities",
       "sources": [
@@ -1075,8 +1130,8 @@
           "url": "https://www.hrw.org/report/2005/10/02/face-and-name/civilian-victims-insurgent-groups-iraq"
         },
         {
-          "title": "2005 International Religious Freedom Report: Iraq - US Department of State",
-          "url": "https://2009-2017.state.gov/j/drl/rls/irf/2005/51600.htm"
+          "title": "2005 International Religious Freedom Report: Iraq - US Department of State, Refworld",
+          "url": "https://www.refworld.org/reference/annualreport/usdos/2005/en/14415"
         }
       ]
     },
@@ -1091,13 +1146,13 @@
       "type": "Mass killing",
       "evidence": "documented",
       "title": "Seven Assyrian Christians killed in Dora",
-      "summary": "The US Department of State reported that four armed men killed seven Assyrian Christians in Baghdad's Dora district. A second source reports a bus attack on 26-27 September with different figures (AP-0095); whether these are separate attacks or varying descriptions of one event has not been resolved.",
+      "summary": "The US State Department's 2005 religious freedom report states that four gunmen killed seven Assyrian Christians in Dora on 27 September 2004. AP-0095 describes a bus attack on 26-27 September with different figures; the relationship between the reports remains unresolved. The source does not identify the four perpetrators or establish that the incidents were separate.",
       "actor": "Four armed men, identity not established in the cited report",
       "scope": "Assyrian community",
       "sources": [
         {
-          "title": "2005 International Religious Freedom Report: Iraq - US Department of State",
-          "url": "https://2009-2017.state.gov/j/drl/rls/irf/2005/51600.htm"
+          "title": "2005 International Religious Freedom Report: Iraq - US Department of State, Refworld",
+          "url": "https://www.refworld.org/reference/annualreport/usdos/2005/en/14415"
         }
       ],
       "related_ids": [
@@ -1115,7 +1170,7 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "Bombs near St George and St Matthew churches",
-      "summary": "Human Rights Watch records car bombs near two Christian churches in Baghdad, with fatalities and many injured near St Matthew's. The entry covers a coordinated incident distinct from the August church bombings.",
+      "summary": "Human Rights Watch documents two car bombs on 9 November 2004. The first, near St George's Church in southern Baghdad at about 6:30 pm, caused no reported casualties. About five minutes later the second exploded near St Matthew's Church, killing three and injuring more than 25. The report includes testimony from an injured resident who subsequently fled north. This is distinct from the August church bombings.",
       "actor": "Unidentified insurgent bombers",
       "scope": "Shared Christian communities",
       "sources": [
@@ -1124,8 +1179,8 @@
           "url": "https://www.hrw.org/report/2005/10/02/face-and-name/civilian-victims-insurgent-groups-iraq"
         },
         {
-          "title": "2005 International Religious Freedom Report: Iraq - US Department of State",
-          "url": "https://2009-2017.state.gov/j/drl/rls/irf/2005/51600.htm"
+          "title": "2005 International Religious Freedom Report: Iraq - US Department of State, Refworld",
+          "url": "https://www.refworld.org/reference/annualreport/usdos/2005/en/14415"
         }
       ]
     },
@@ -1140,7 +1195,7 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "January church and convent bombing wave in Mosul",
-      "summary": "US religious-freedom reporting describes multiple bombs against Christian churches and convents in Mosul, including an Assyrian church and Chaldean church buildings, as part of a wider January wave.",
+      "summary": "The 2008 US religious freedom report identifies four Mosul targets on 6 January: the Assyrian church and its convent, St Peter Church, Mosul al-Jadeedah Convent and Miskanta Church. Six injuries were reported across the combined Baghdad-Mosul attacks. A separate Tahira Church bombing in Mosul on 18 January injured two people (AP-0130). The overview overlaps that child record.",
       "actor": "Unidentified bombers",
       "scope": "Assyrian-linked and shared Christian communities",
       "sources": [
@@ -1164,7 +1219,7 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "St Ephrem Syriac Orthodox and Chaldean Cathedral bombed",
-      "summary": "Government reporting records simultaneous explosions targeting St Ephrem Syriac Orthodox Church and Kirkuk's Chaldean Cathedral. No injuries were reported in those two attacks.",
+      "summary": "The 2008 US religious freedom report records simultaneous attacks on the Chaldean Cathedral and St Ephrem Syriac Orthodox Church on 9 January 2008, with no reported injuries. These Kirkuk attacks were distinct from the 6 January Baghdad-Mosul attacks.",
       "actor": "Unidentified bombers",
       "scope": "Assyrian-linked church communities",
       "sources": [
@@ -1185,7 +1240,7 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "Coordinated bombing of six Baghdad churches",
-      "summary": "The US Department of State records six church bombings in Baghdad, resulting in deaths and injuries among Christian worshippers and other residents.",
+      "summary": "The 2009 State Department human rights report records six churches attacked on 12 July, with four deaths and more than 20 injured. USCIRF's 2010 report instead counts seven churches, four deaths and 18 wounded. The differing counts describe the same coordinated episode and are not additive.",
       "actor": "Unidentified bombers",
       "scope": "Shared Christian communities",
       "sources": [
@@ -1194,8 +1249,12 @@
           "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2009/nea/136069.htm"
         },
         {
-          "title": "2010 International Religious Freedom Report: Iraq - US Department of State",
-          "url": "https://2009-2017.state.gov/j/drl/rls/irf/2010/148821.htm"
+          "title": "2010 International Religious Freedom Report: Iraq - US Department of State, Refworld",
+          "url": "https://www.refworld.org/reference/annualreport/usdos/2010/95021"
+        },
+        {
+          "title": "USCIRF Annual Report 2010 - Iraq",
+          "url": "https://www.refworld.org/reference/annualreport/uscirf/2010/74071"
         }
       ]
     },
@@ -1210,13 +1269,17 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "St Ephrem Chaldean Church and St Theresa convent bombed",
-      "summary": "The US Department of State records damage to St Ephrem's Chaldean Church and St Theresa's Convent in Mosul during bomb attacks; no casualties were reported in this episode.",
+      "summary": "The 2009 State Department report records extensive structural damage to St Ephrem's Chaldean Church and St Theresa's Convent after the 26 November bombings. USCIRF likewise reports property damage without casualties.",
       "actor": "Unidentified bombers",
       "scope": "Assyrian-linked church communities",
       "sources": [
         {
           "title": "2009 Human Rights Report: Iraq - US Department of State",
           "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2009/nea/136069.htm"
+        },
+        {
+          "title": "USCIRF Annual Report 2010 - Iraq",
+          "url": "https://www.refworld.org/reference/annualreport/uscirf/2010/74071"
         }
       ]
     },
@@ -1231,13 +1294,17 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "Syriac Catholic and Syriac Orthodox churches targeted in Mosul",
-      "summary": "The US Department of State records fatal bombings outside two Syriac churches in Mosul, the Church of the Annunciation and the Church of the Virgin Mary.",
+      "summary": "The 2009 State Department report identifies the Annunciation and Virgin Mary churches as the targets of bombs on 15 December, reporting five deaths and 40 injured. USCIRF reports four deaths and 40 injured. The death counts differ and must not be combined.",
       "actor": "Unidentified bombers",
       "scope": "Assyrian / Syriac church communities",
       "sources": [
         {
           "title": "2009 Human Rights Report: Iraq - US Department of State",
           "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2009/nea/136069.htm"
+        },
+        {
+          "title": "USCIRF Annual Report 2010 - Iraq",
+          "url": "https://www.refworld.org/reference/annualreport/uscirf/2010/74071"
         }
       ]
     },
@@ -1252,13 +1319,13 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "Bomb attached to Christian minister Sargon Sulaywah's car",
-      "summary": "A government report documents an explosive attached to the vehicle of the Christian Minister of Environment, Sargon Sulaywah. The driver was seriously injured and the minister escaped.",
+      "summary": "The 2013 US religious freedom report states that militants attached an explosive to Environment Minister Sargon Sulaywah's vehicle on 5 February. His driver sustained serious injuries; the minister was unharmed. The report does not identify the attackers or establish their specific motive.",
       "actor": "Unidentified militants",
       "scope": "Shared Christian communities",
       "sources": [
         {
-          "title": "2013 International Religious Freedom Report: Iraq - US Department of State",
-          "url": "https://2009-2017.state.gov/j/drl/rls/irf/2013/nea/222291.htm"
+          "title": "2013 International Religious Freedom Report: Iraq - US Department of State, Refworld",
+          "url": "https://www.refworld.org/reference/annualreport/usdos/2014/en/100816"
         }
       ]
     },
@@ -1273,14 +1340,17 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "Guards attacked outside St Mary's Assyrian Church",
-      "summary": "The US Department of State reports gunmen attacking two guards outside St Mary's Assyrian Church in eastern Baghdad.",
+      "summary": "The 2013 US religious freedom report attributes to Iraq's Ministry of Interior the 15 June attack on two guards outside St Mary's Assyrian Church. Their subsequent condition is not specified in that passage.",
       "actor": "Unidentified gunmen",
       "scope": "Assyrian community",
       "sources": [
         {
-          "title": "2013 International Religious Freedom Report: Iraq - US Department of State",
-          "url": "https://2009-2017.state.gov/j/drl/rls/irf/2013/nea/222291.htm"
+          "title": "2013 International Religious Freedom Report: Iraq - US Department of State, Refworld",
+          "url": "https://www.refworld.org/reference/annualreport/usdos/2014/en/100816"
         }
+      ],
+      "related_ids": [
+        "AP-0053"
       ]
     },
     {
@@ -1294,14 +1364,17 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "Bombing of three Assyrian-owned businesses",
-      "summary": "US government reporting records bombs striking three Assyrian Christian-owned businesses in the Karrada district, killing an Assyrian owner and a Muslim employee.",
+      "summary": "The same report describes bombings of three Assyrian Christian-owned businesses in Karrada shortly after the 15 June church-guard attack (AP-0052). An Assyrian business owner and a Muslim employee died. The precise date and perpetrator identity remain unspecified.",
       "actor": "Unidentified bombers",
       "scope": "Assyrian community",
       "sources": [
         {
-          "title": "2013 International Religious Freedom Report: Iraq - US Department of State",
-          "url": "https://2009-2017.state.gov/j/drl/rls/irf/2013/nea/222291.htm"
+          "title": "2013 International Religious Freedom Report: Iraq - US Department of State, Refworld",
+          "url": "https://www.refworld.org/reference/annualreport/usdos/2014/en/100816"
         }
+      ],
+      "related_ids": [
+        "AP-0052"
       ]
     },
     {
@@ -1309,19 +1382,19 @@
       "year": 2013,
       "date": "22 September 2013",
       "country": "Iraq",
-      "place": "Rafiqayn (exact locality not verified)",
+      "place": "Rafigayn (exact locality not verified)",
       "lat": null,
       "lon": null,
       "type": "Religious violence",
       "evidence": "documented",
       "title": "Bomb attack on home of Christian MP Emad Youhanna",
-      "summary": "An official US religious-freedom report records a suicide bomb targeting the home of Christian member of parliament Emad Youhanna. People were injured, including his children; the source does not explicitly establish the ethnicity of all victims.",
-      "actor": "Unidentified suicide attacker",
+      "summary": "The 2013 US religious freedom report dates the suicide bombing at Christian MP Emad Youhanna's residence to 22 September, with 19 injured, including three of his children. Press accounts attributed the attack to al-Qaeda in Iraq; the report does not independently establish responsibility or all victims' ethnicity.",
+      "actor": "Suicide attacker; press reports attributed attack to al-Qaeda in Iraq",
       "scope": "Shared Christian communities",
       "sources": [
         {
-          "title": "2013 International Religious Freedom Report: Iraq - US Department of State",
-          "url": "https://2009-2017.state.gov/j/drl/rls/irf/2013/nea/222291.htm"
+          "title": "2013 International Religious Freedom Report: Iraq - US Department of State, Refworld",
+          "url": "https://www.refworld.org/reference/annualreport/usdos/2014/en/100816"
         }
       ]
     },
@@ -1336,7 +1409,7 @@
       "type": "Displacement",
       "evidence": "documented",
       "title": "daesh occupation of Bartella and detention of remaining Christians",
-      "summary": "UN investigative reporting describes daesh entering Bartella after many Christian residents had fled and detaining or mistreating some who remained. This is a town-level episode within the broader Nineveh Plains offensive.",
+      "summary": "UNITAD (September 2024, paragraphs 28-31) reports that daesh confined remaining Christian families in Bartella after taking the town. A man refusing forced conversion at a checkpoint was beaten and taken away; his fate was unknown. At least two dozen people appeared still missing at the report date.",
       "actor": "daesh",
       "scope": "Assyrian / Syriac church communities",
       "sources": [
@@ -1344,6 +1417,9 @@
           "title": "Case Assessment Report on Christians - UN Investigative Team to Promote Accountability for Crimes Committed by daesh (2024)",
           "url": "https://iraq.un.org/sites/default/files/2024-09/Case%20Assessment%20Report_Christians_Summary%20for%20Publication_FINAL_WithCover_ENG2_reduced.pdf"
         }
+      ],
+      "related_ids": [
+        "AP-0058"
       ]
     },
     {
@@ -1357,7 +1433,7 @@
       "type": "Displacement",
       "evidence": "documented",
       "title": "Karamlesh residents flee daesh advance",
-      "summary": "UN investigators documented the flight of most Christian residents of Karamlesh, with church transport helping people leave as the town fell to daesh. Some residents were unable to leave and their later fates remain uncertain.",
+      "summary": "UNITAD paragraphs 32-35 describe church-organised evacuation on 6-7 August 2014. Approximately 10-15 people remained, including elderly and disabled residents. Some later left; at least two men were reportedly still missing. The investigators report approximately 335 of 800 original families returned after liberation.",
       "actor": "daesh",
       "scope": "Assyrian-linked church communities",
       "sources": [
@@ -1365,6 +1441,9 @@
           "title": "Case Assessment Report on Christians - UN Investigative Team to Promote Accountability for Crimes Committed by daesh (2024)",
           "url": "https://iraq.un.org/sites/default/files/2024-09/Case%20Assessment%20Report_Christians_Summary%20for%20Publication_FINAL_WithCover_ENG2_reduced.pdf"
         }
+      ],
+      "related_ids": [
+        "AP-0059"
       ]
     },
     {
@@ -1378,7 +1457,7 @@
       "type": "Abduction",
       "evidence": "documented",
       "title": "Detention and forced conversion accounts from occupied Qaraqosh",
-      "summary": "UN investigators collected evidence that Christian men and women captured during daesh occupation were held, assaulted and subjected to forced conversion, including detainees gathered near the town's hospital. This is separate from the general expulsion record but part of the same offensive.",
+      "summary": "UNITAD paragraph 27 distinguishes detention at the Qaraqosh clinic and nearby houses during mid-August 2014. The investigators document forced conversion, mistreatment and the disappearance of some young men. The report treats its legal findings as preliminary, not court verdicts.",
       "actor": "daesh",
       "scope": "Assyrian / Syriac church communities",
       "sources": [
@@ -1399,14 +1478,21 @@
       "type": "Cultural destruction",
       "evidence": "documented",
       "title": "Destruction of Syriac church heritage in Bartella",
-      "summary": "The UN investigative team's detailed assessment records looting, damaged altars and destroyed crosses at St Shmoni and St Georgis and other churches during daesh occupation. Dates for each act of destruction vary or are unknown.",
+      "summary": "UNITAD's separate heritage report (paragraphs 49-52) identifies three damaged Bartella churches: Mart Shmoni, Mar Georgis and Mart Mariam. It describes suspected arson, looting and destruction of crosses and statues. Explosives placed at Mar Georgis did not detonate; exact dates of most damage remain unknown.",
       "actor": "daesh",
       "scope": "Assyrian / Syriac church communities",
       "sources": [
         {
           "title": "Case Assessment Report on Christians - UN Investigative Team to Promote Accountability for Crimes Committed by daesh (2024)",
           "url": "https://iraq.un.org/sites/default/files/2024-09/Case%20Assessment%20Report_Christians_Summary%20for%20Publication_FINAL_WithCover_ENG2_reduced.pdf"
+        },
+        {
+          "title": "Damage and destruction of cultural heritage by daesh in Iraq - UNITAD, September 2024 (published PDF copy)",
+          "url": "https://964media.com/storage/2024/09/ckUw29eUNofZ2m2G87gbnkntg1x7Qz9Gw.pdf"
         }
+      ],
+      "related_ids": [
+        "AP-0055"
       ]
     },
     {
@@ -1420,14 +1506,21 @@
       "type": "Cultural destruction",
       "evidence": "documented",
       "title": "Damage to Karamlesh monasteries and churches during occupation",
-      "summary": "UN investigators record damage and destruction affecting St Barbara Monastery, Mar Addai Church and the Mar Georgis complex during daesh rule. These cultural attacks overlap the town's general displacement event.",
+      "summary": "UNITAD's heritage report (paragraphs 53-61) documents damage at Mart Barbara Monastery, Mar Addai Church and Mar Georgis Church and cemetery. Daesh repurposed the monastery as a checkpoint and Mar Addai as headquarters; investigators describe damage to religious artwork and disturbance of graves.",
       "actor": "daesh",
       "scope": "Assyrian-linked church communities",
       "sources": [
         {
           "title": "Case Assessment Report on Christians - UN Investigative Team to Promote Accountability for Crimes Committed by daesh (2024)",
           "url": "https://iraq.un.org/sites/default/files/2024-09/Case%20Assessment%20Report_Christians_Summary%20for%20Publication_FINAL_WithCover_ENG2_reduced.pdf"
+        },
+        {
+          "title": "Damage and destruction of cultural heritage by daesh in Iraq - UNITAD, September 2024 (published PDF copy)",
+          "url": "https://964media.com/storage/2024/09/ckUw29eUNofZ2m2G87gbnkntg1x7Qz9Gw.pdf"
         }
+      ],
+      "related_ids": [
+        "AP-0056"
       ]
     },
     {
@@ -1436,18 +1529,18 @@
       "date": "2020 (52 incidents documented by reporting organisation)",
       "country": "Iraq",
       "place": "Duhok governorate, Assyrian villages",
-      "lat": 37.01,
-      "lon": 43.15,
+      "lat": null,
+      "lon": null,
       "type": "Airstrikes",
       "evidence": "reported",
       "title": "Turkish airstrikes near Assyrian villages in Duhok",
-      "summary": "The Assyrian Policy Institute catalogued 52 reported 2020 strikes near Assyrian-populated villages in the Barwar, Sapna, Zakho and Nahla areas and described displacement, damaged farmland and continuing fear. This single overview entry does not convert 52 underlying strikes into 52 individually mapped records; the source found no confirmed Assyrian deaths from those strikes.",
+      "summary": "The Assyrian Policy Institute's January 2021 report (pp. 7, 13-14) identifies 52 reported airstrike incidents in 2020, including 31 in Barwar. A sidebar on p. 13 instead says 53; the main text uses 52. The report distinguishes incident dates from individual strikes and did not establish Assyrian deaths or injuries from those strikes at publication. This regional overview is not 52 separately mapped attacks.",
       "actor": "Turkish military strikes against suspected pkk positions, as documented by API",
       "scope": "Assyrian community",
       "sources": [
         {
-          "title": "Caught in the Crossfire: Assyrians and the Turkey-PKK Conflict in Iraq - Assyrian Policy Institute",
-          "url": "https://www.assyrianpolicy.org/caught-in-the-crossfire"
+          "title": "Caught in the Crossfire - Assyrian Policy Institute, January 2021, pp. 7, 13-14",
+          "url": "https://50f3ad00-5b28-4016-898f-6130d301c97a.filesusr.com/ugd/6ae567_d3c5240d7d174f769a71ed9443830a6a.pdf"
         }
       ]
     },
@@ -1462,7 +1555,7 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "Attack on Assyrian New Year (Akitu) procession in Duhok",
-      "summary": "During the Assyrian New Year parade, a man wielding an axe attacked participants. The UN confirmed two seriously injured, while some media counted a third injured security officer. A suspect was detained.",
+      "summary": "UNAMI's 3 April 2025 statement confirms two serious injuries and immediate apprehension following the Akitu gathering attack on 1 April. Associated Press reported a third injured person, a security officer, and serious head injuries to a 17-year-old and a 75-year-old participant. Reported slogans and extremist imagery do not by themselves establish operational membership in daesh.",
       "actor": "Individual attacker detained by local security, reported by UNAMI",
       "scope": "Assyrian community",
       "sources": [
@@ -1482,18 +1575,18 @@
       "date": "February-May 2015",
       "country": "Syria",
       "place": "Assyrian Khabur villages",
-      "lat": 36.65,
-      "lon": 40.37,
+      "lat": null,
+      "lon": null,
       "type": "Cultural destruction",
       "evidence": "documented",
       "title": "Destruction of churches and archives in Assyrian Khabur villages",
-      "summary": "The Assyrian Policy Institute documented destruction of churches, sacred texts and records in Khabur villages during the daesh occupation. This site-specific cultural destruction is related to, but distinct from, the mass abductions already catalogued.",
+      "summary": "The Assyrian Policy Institute's 31 March 2020 report (printed p. 25) identifies eleven churches destroyed during the February-May 2015 occupation, five north and six south of the Khabur River. It reports that churches under daesh control were ransacked and archives and texts destroyed. Most exact destruction dates remain unclear; the Tel Nasri church was destroyed on Easter Sunday. This regional summary overlaps the individual village cases.",
       "actor": "daesh",
       "scope": "Assyrian community",
       "sources": [
         {
-          "title": "Erasing the Legacy of Khabour - Assyrian Policy Institute (2020)",
-          "url": "https://www.assyrianpolicy.org/reports"
+          "title": "Erasing the Legacy of Khabour - Assyrian Policy Institute (2020), p. 25",
+          "url": "https://www.assyrianpolicy.org/_files/ugd/6ae567_41177671fb884482adfdc52d459a40b1.pdf"
         },
         {
           "title": "Abduction of Assyrian Christians - USCIRF (2015)",
@@ -1520,13 +1613,21 @@
       "type": "Mass killing",
       "evidence": "documented",
       "title": "Bombings of Christian-owned restaurants in Qamishli",
-      "summary": "Suicide and other blasts struck restaurants in the predominantly Christian al-Wusta quarter during celebrations, killing Christians and Muslims. daesh reportedly claimed responsibility; published death tolls differed.",
+      "summary": "Contemporary reports differ on the number of blasts and fatalities on 30 December 2015. AFP reporting citing the Syrian Observatory gives 16 deaths and 30 injuries across three restaurants and reports a daesh claim of responsibility. Rudaw reported at least 17 dead and 30 wounded after two blasts in the Christian quarter, identifying Miami cafe and Gabriel restaurant. The reported totals describe the same evening and are not additive.",
       "actor": "daesh, according to claimed responsibility reported by the Syrian Observatory",
       "scope": "Assyrian / Syriac and shared Christian communities",
       "sources": [
         {
           "title": "16 dead, 30 wounded in explosions in Qamishli - Syrian Observatory (2015)",
           "url": "https://www.syriahr.com/en/41805/"
+        },
+        {
+          "title": "AFP reporting on Qamishli blasts - Hurriyet Daily News, 31 December 2015",
+          "url": "https://www.hurriyetdailynews.com/16-dead-30-wounded-in-three-blasts-in-northeast-syria-monitor--93258"
+        },
+        {
+          "title": "Qamishli bombing eyewitness reporting - Rudaw, 30 December 2015",
+          "url": "https://rudaw.net/english/categories/middleeast/983920"
         }
       ]
     },
@@ -1541,7 +1642,7 @@
       "type": "Mass killing",
       "evidence": "documented",
       "title": "Bombing of Christian-owned cafe in Qamishli",
-      "summary": "A blast in Qamishli's Christian quarter killed three people identified by a local bishop as members of Chaldean and Syriac church communities. Competing claims about the perpetrators were circulating and remained unresolved in the contemporary report.",
+      "summary": "Agenzia Fides reported three deaths and ten injuries after the 24 January 2016 attack. Syriac Catholic Archbishop Jacques Behnan Hindo identified the three deceased as one Chaldean Catholic and two Syriac Orthodox Christians. He described conflicting rumours about responsibility, not a confirmed perpetrator.",
       "actor": "Unknown perpetrators; conflicting attribution noted in church reporting",
       "scope": "Assyrian / Syriac church communities",
       "sources": [
@@ -1562,7 +1663,7 @@
       "type": "Mass killing",
       "evidence": "documented",
       "title": "Suicide bombing at Assyrian genocide commemoration",
-      "summary": "A suicide bomber attempted to reach a commemoration of Sayfo attended by the Syriac Orthodox patriarch. Three members of the Christian security service were killed while stopping the attacker.",
+      "summary": "Fides reported that a suicide bomber detonated among security personnel after being prevented from entering a hall during a Sayfo commemoration on 19 June 2016. Three Sotoro personnel died; Syriac Orthodox Patriarch Ignatius Ephraim II survived. Fides said no claim of responsibility had been made at publication. The monument inaugurated that day was later vandalised (AP-0069).",
       "actor": "Suicide attacker; perpetrating organisation not established by all cited contemporaneous reports",
       "scope": "Assyrian / Syriac community",
       "sources": [
@@ -1570,6 +1671,9 @@
           "title": "Suicide attack at Sayfo commemoration - Agenzia Fides (2016)",
           "url": "https://www.fides.org/en/news/60270-ASIA_SYRIA_Three_people_killed_in_a_suicide_attack_Patriarch_Ignatius_Ephraim_II_escapes_the_bombing"
         }
+      ],
+      "related_ids": [
+        "AP-0069"
       ]
     },
     {
@@ -1583,7 +1687,7 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "Car bomb outside Syriac Orthodox church in Qamishli",
-      "summary": "A vehicle-borne explosion outside St Mary's Syriac Orthodox Church injured civilians and damaged the church and neighbouring properties. Church representatives condemned the bombing; the perpetrator was not identified in their report.",
+      "summary": "The Middle East Council of Churches' statement of 12 July 2019 condemns the bombing outside the Church of Our Lady on the preceding day and records its secretary general's conversation with Patriarch Ignatius Aphrem II and prayers for the injured. That statement does not identify a perpetrator or quantify casualties.",
       "actor": "Unknown bomber",
       "scope": "Assyrian / Syriac church community",
       "sources": [
@@ -1596,21 +1700,29 @@
     {
       "id": "AP-0067",
       "year": 2022,
-      "date": "16-17 April 2022",
+      "date": "17 April 2022",
       "country": "Syria",
       "place": "Tell Shinan near Tell Tamer",
       "lat": 36.63,
       "lon": 40.34,
       "type": "Religious violence",
       "evidence": "reported",
-      "title": "Assyrian Khabur Guards fighter killed in shelling near Tell Tamer",
-      "summary": "The Syrian Observatory's reporting records the death of an Assyrian al-Khabur Guards fighter, Zia Tal Tamir, amid Turkish and aligned forces' shelling near Tell Shinan. Other nearby villages were also hit.",
+      "title": "Khabur Guards fighter Zaia Tal Tamr killed in shelling near Tell Tamer",
+      "summary": "The Syrian Observatory's 17 April 2022 report attributed the death of a Khabur Guards member affiliated with the SDF to Turkish shelling at Tel Shinan. SyriacPress later identified the fighter as Zaia Tal Tamr (Alaa al-Ahmad) in reporting on his burial. This was a combatant death in a conflict affecting Assyrian villages, not evidence by itself of an ethnically targeted civilian killing.",
       "actor": "Turkish forces and Turkey-backed armed groups, according to local reports",
-      "scope": "Assyrian community",
+      "scope": "Assyrian village community and Khabur Guards; combatant death",
       "sources": [
         {
           "title": "Assyrian fighter killed in Turkish shelling - Syrian Observatory (2022)",
           "url": "https://www.syriahr.com/en/247863/"
+        },
+        {
+          "title": "SDF member killed in Turkish shelling on Tel Shinan - Syrian Observatory, 17 April 2022",
+          "url": "https://www.syriahr.com/en/247581/"
+        },
+        {
+          "title": "Zaia Tal Tamr of Khabur Guards buried - SyriacPress, 22 April 2022",
+          "url": "https://syriacpress.com/blog/2022/04/22/martyr-zaia-tal-tamr-of-khabur-guards-buried-in-tal-tamr/"
         }
       ]
     },
@@ -1625,13 +1737,17 @@
       "type": "Cultural destruction",
       "evidence": "documented",
       "title": "Damage to Mar Sawa al-Hakim church and school in Tell Tawil",
-      "summary": "Syrian Archive investigated an attack damaging a Syriac or Assyrian Christian church, a school and civilian homes in Tell Tawil. Its open-source case assessment discusses the attack and possible responsibility without assuming intent for every impact.",
+      "summary": "Syrian Archive's 22 November 2022 investigation indexes impacts on Mar Sawa al-Hakim Church, Umm Waghfa School and civilian homes in Tal Tawil. Its later religious-sites assessment independently identifies the church shelling date as 29 May 2022. The detailed incident analysis was not fully accessible during this review; responsibility and intent remain attributed rather than independently determined.",
       "actor": "Shelling attributed to Turkish or Turkey-backed armed forces in investigation",
       "scope": "Assyrian / Syriac community",
       "sources": [
         {
           "title": "Attack on church, school and homes in Tal Tawil - Syrian Archive (2022)",
           "url": "https://syrianarchive.org/en/investigations/attack-impacts-church-school-and-civilian-homes-in-tal-tawil-in-the-hasakah-countryside/"
+        },
+        {
+          "title": "Attacks on religious sites - Syrian Archive, 2025 retrospective",
+          "url": "https://syrianarchive.org/en/investigations/attacks-on-religious-sites-from-1-december-2024-to-31-august-2025/"
         }
       ]
     },
@@ -1646,7 +1762,7 @@
       "type": "Cultural destruction",
       "evidence": "documented",
       "title": "Sayfo memorial vandalised in Qamishli",
-      "summary": "A monument commemorating the 1915 Assyrian and Syriac genocide was vandalised; a commemorative plaque and cross were damaged. The responsible individuals were not identified in the cited report.",
+      "summary": "Rudaw's 25 February 2023 report reproduces the Syriac Military Council's announcement and describes photographs of a broken plaque and apparently damaged cross. SDF commander Mazloum Abdi condemned the vandalism. The monument was inaugurated in June 2016, the date of the related commemoration bombing (AP-0065). Perpetrators were not established.",
       "actor": "Unknown vandals",
       "scope": "Assyrian / Syriac community",
       "sources": [
@@ -1654,6 +1770,9 @@
           "title": "Christian monument vandalised in northeast Syria - Rudaw (2023)",
           "url": "https://www.rudaw.net/english/categories/syria/1075882"
         }
+      ],
+      "related_ids": [
+        "AP-0065"
       ]
     },
     {
@@ -1667,7 +1786,7 @@
       "type": "Vandalism",
       "evidence": "reported",
       "title": "Anti-Christian graffiti on Mor Aphrem Syriac Orthodox Church",
-      "summary": "A Syriac community publication reported hostile religious graffiti on Mor Aphrem Church and neighbouring Christian homes. Local security forces were informed and the matter was being investigated.",
+      "summary": "SyriacPress reported that unidentified individuals sprayed hostile Arabic messages concerning Jesus and devils on Mor Aphrem Church and Christian homes on the evening of 28 January 2024. The report says the Syriac Security Forces (Sutoro) were investigating; no subsequent outcome was established in this review.",
       "actor": "Unknown vandals",
       "scope": "Assyrian / Syriac church community",
       "sources": [
@@ -1680,7 +1799,7 @@
     {
       "id": "AP-0071",
       "year": 2015,
-      "date": "October 2015",
+      "date": "13 October 2015",
       "country": "Sweden",
       "place": "Tynnered, Gothenburg",
       "lat": 57.65,
@@ -1688,13 +1807,13 @@
       "type": "Religious violence",
       "evidence": "reported",
       "title": "Assyrian-run businesses in Gothenburg marked with conversion threats",
-      "summary": "Reports describe threats sprayed on Assyrian-owned and other Christian businesses, using daesh-associated symbols and demands to convert. The graffiti was investigated; the source does not prove operational involvement by daesh.",
+      "summary": "The Observatory on Intolerance and Discrimination against Christians dates its case to 13 October 2015 and cites Dagens Nyheter reporting about threats against Markus Samuelsson's restaurant, a bakery and a neighbouring pizzeria. The reported graffiti included demands for religious conversion, jihadist imagery and death threats. Police were investigating; the report does not establish organisational involvement by daesh.",
       "actor": "Unknown perpetrators using daesh-style imagery",
       "scope": "Assyrian diaspora",
       "sources": [
         {
           "title": "Assyrian Christians in Gothenburg threatened - Observatory on Intolerance against Christians (2015)",
-          "url": "https://www.intoleranceagainstchristians.eu/index.php?case=1594&id=12"
+          "url": "https://www.intoleranceagainstchristians.eu/cases/assyrian-christians-in-gothenburg-threatened-convert-or-die"
         }
       ]
     },
@@ -1709,7 +1828,7 @@
       "type": "Vandalism",
       "evidence": "reported",
       "title": "Firecrackers thrown at Assyrian cultural centre",
-      "summary": "Swedish public broadcaster SVT reported that firecrackers were thrown towards the Assyrian Cultural Centre after a local football derby and the incident was reported to police. The report did not establish an anti-Assyrian religious motive, so it is catalogued as a reported attack on an Assyrian institution, not a proven hate crime.",
+      "summary": "SVT reported that two people allegedly threw firecrackers at the office entrance approximately 90 minutes after Assyriska FF won the 20 September 2015 local derby. Around ten people were inside; no injuries or damage to parked cars were reported. A separate police seizure of fireworks before the match was not established as connected. No anti-Assyrian or religious motive was demonstrated.",
       "actor": "Two unidentified individuals seen near the building, according to witnesses",
       "scope": "Assyrian diaspora",
       "sources": [
@@ -1730,20 +1849,24 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "Explosion at Syriac Orthodox church hall in Sodertalje",
-      "summary": "Swedish church and press reporting describes an explosion at premises belonging to St Afrem Syriac Orthodox Church in Geneta. No deaths were reported and motive was under investigation; no anti-Christian motive is presumed.",
-      "actor": "Unknown perpetrators or cause at the time of published reports",
+      "summary": "SVT quoted police confirming a homemade device exploded at the entrance of a Syriac Orthodox church-owned hall in Geneta shortly before 1 am on 19 September 2018. Police reported no injuries, suspect or known threat to the congregation at the time. Dagen reports the police classification as public-danger destruction. Motive and responsibility were not established.",
+      "actor": "Unidentified perpetrator; police confirmed homemade explosive device",
       "scope": "Syriac diaspora church community",
       "sources": [
         {
           "title": "Explosion near St Afrem Syriac Orthodox Church - Dagen (2018)",
           "url": "https://www.dagen.se/nyheter/polisen-flera-fynd-efter-sprangdadet-vid-kyrka-i-sodertalje/3603883"
+        },
+        {
+          "title": "Explosion at church in Sodertalje - SVT, 19 September 2018",
+          "url": "https://www.svt.se/nyheter/lokalt/sodertalje/explosion-vid-syrianska-foreningen-i-sodertalje"
         }
       ]
     },
     {
       "id": "AP-0074",
       "year": 2023,
-      "date": "22 November 2023",
+      "date": "22-23 November 2023",
       "country": "Sweden",
       "place": "Tensta, Stockholm",
       "lat": 59.39,
@@ -1751,13 +1874,17 @@
       "type": "Vandalism",
       "evidence": "reported",
       "title": "Syriac Orthodox Church of Mary Virgin damaged in Stockholm",
-      "summary": "A Syriac news organisation reported a break-in and property damage at a Syriac Orthodox church in Tensta. The archdiocese was investigating and no motive was established in the cited account.",
+      "summary": "SVT's 24 November 2023 report quotes the congregation confirming a break-in, theft and damaged windows during the night before Thursday 23 November. Police investigated aggravated theft and a church representative said no threat was known. The church cautioned against misleading social-media claims. Retained as a reported attack on a church institution, not a proven religious hate crime.",
       "actor": "Unidentified intruders",
       "scope": "Syriac diaspora church community",
       "sources": [
         {
           "title": "Syriac Orthodox Church vandalised in Stockholm - SyriacPress (2023)",
           "url": "https://syriacpress.com/blog/2023/11/23/syriac-orthodox-church-vandalized-in-stockholm-archbishop-aktas-initiates-investigation/"
+        },
+        {
+          "title": "Break-in and property damage at Syriac Orthodox church in Tensta - SVT, 24 November 2023",
+          "url": "https://www.svt.se/nyheter/lokalt/stockholm/inbrott-och-skadegorelse-i-syrisk-ortodoxa-kyrkan-i-tensta--si8byb"
         }
       ]
     },
@@ -1772,7 +1899,7 @@
       "type": "Vandalism",
       "evidence": "documented",
       "title": "Assyrian Mar Shaleeta church vandalised with threatening biblical reference",
-      "summary": "An Assyrian Ancient Church of the East parish in California was spray-painted with words and a biblical reference concerning the ancient Assyrian army's destruction. Assyrian representatives described it as a hate incident, and the LA Times later documented the incident in a wider church-vandalism inquiry.",
+      "summary": "The Los Angeles Times' January 2018 review identifies 2 Kings 19:35 graffiti at Mar Shaleeta Parish in November 2016 and cites the Assyrian American Association of Southern California's hate-crime assessment. The newspaper also reports similar graffiti at other churches. The motive and identity of the perpetrator in the San Fernando case were not independently established.",
       "actor": "Unknown vandal; bias motive alleged by community representatives",
       "scope": "Assyrian diaspora",
       "sources": [
@@ -1793,8 +1920,8 @@
       "type": "Religious violence",
       "evidence": "documented",
       "title": "Wakeley Assyrian church stabbing of bishop and priest",
-      "summary": "An assailant stabbed Bishop Mar Mari Emmanuel and injured a priest during a live-streamed service at an Assyrian Orthodox church in western Sydney. Police classified the event as religiously motivated terrorism; legal and mental-health proceedings continued later, so this report does not assert a final verdict.",
-      "actor": "16-year-old male defendant, with charges and motive subject to judicial proceedings",
+      "summary": "On 15 April 2024, Bishop Mar Mari Emmanuel was stabbed during a live-streamed service and a priest was wounded while intervening. NSW Police declared a terrorist incident. ABC's 27 February 2026 court reporting records charges including terrorism and attempted murder, the bishop's loss of an eye, and pending assessments of the defendant's mental state and fitness for trial. No final verdict against the alleged attacker was established in this review.",
+      "actor": "Defendant aged 16 at time of attack; charges subject to judicial proceedings",
       "scope": "Assyrian diaspora",
       "sources": [
         {
@@ -1810,7 +1937,7 @@
     {
       "id": "AP-0077",
       "year": 2026,
-      "date": "March-April 2026",
+      "date": "Reported 3 April 2026 (exact date unknown)",
       "country": "Belgium",
       "place": "Onze-Lieve-Vrouw Altijddurende Bijstandskerk, Antwerp",
       "lat": 51.23,
@@ -1818,7 +1945,7 @@
       "type": "Vandalism",
       "evidence": "reported",
       "title": "Reported vandalism at Assyrian Chaldean Catholic church in Antwerp",
-      "summary": "An Assyrian community publication reported a symbol spray-painted on the door of a church serving Assyrian Chaldean Catholics in Antwerp. The incident had not been independently established by official Belgian reporting when the account was published.",
+      "summary": "The Assyria Post's 3 April 2026 report describes graffiti on the front door of Edta Dqyamta, a Chaldean Catholic church serving Assyrians. The publication also recalls the separate 2018 St James incident (AP-0081). Exact incident date, perpetrator, motive and official investigation outcome were not established.",
       "actor": "Unidentified vandal; motive and police outcome unconfirmed",
       "scope": "Assyrian diaspora",
       "sources": [
@@ -1836,13 +1963,13 @@
       "year": 2017,
       "date": "2016-2017 administrative transfer; restitution ordered 2018",
       "country": "Turkey",
-      "place": "Mor Gabriel Monastery, Mardin",
-      "lat": 37.32,
-      "lon": 41.54,
+      "place": "Mardin region (Mor Gabriel Foundation)",
+      "lat": null,
+      "lon": null,
       "type": "Property seizure",
       "evidence": "documented",
       "title": "Syriac Orthodox monastery property transferred to state bodies",
-      "summary": "Following administrative reorganisation, multiple Syriac Orthodox church and monastery properties were transferred into Turkish public control, prompting opposition. A 2018 decree ordered restitution of 30 assets, which must be recorded to avoid implying permanent seizure.",
+      "summary": "Fides' 13 February 2018 report describes the Mor Gabriel Foundation lawyer's announcement that a decree would return 30 ecclesiastical properties transferred to public control in 2017. Named assets include Mor Melki, Mor Yakup and Mor Dimet monasteries. The foundation petitioned the Mardin civil court in June 2017; the governor's office disputed an intention to expropriate. The announcement does not demonstrate completion of every title transfer.",
       "actor": "Turkish public authorities; later restitution ordered",
       "scope": "Assyrian / Syriac church community",
       "sources": [
@@ -1855,7 +1982,7 @@
     {
       "id": "AP-0079",
       "year": 2020,
-      "date": "11 January 2020 onward",
+      "date": "11 January 2020 onward; reported ruling 16 September 2026",
       "country": "Turkey",
       "place": "Mehr / Kovankaya, Sirnak",
       "lat": 37.31,
@@ -1863,8 +1990,8 @@
       "type": "Abduction",
       "evidence": "reported",
       "title": "Disappearance of Assyrian Christian couple Hurmuz and Simoni Diril",
-      "summary": "Two elderly Assyrian-linked Chaldean Catholic villagers disappeared from their home. Simoni's body was found in March 2020; her husband's fate remained unresolved at the time of the cited report. Claims about the abductors were allegations, not established findings.",
-      "actor": "Unknown kidnappers; affiliation allegations contested or unproven",
+      "summary": "Hurmuz and Simoni Diril disappeared on 11 January 2020; Simoni's body was recovered approximately 70 days later. SyriacPress and Mezopotamya Agency reported that on 16 September 2026 the Sirnak First Heavy Penal Court sentenced Apro Diril to life imprisonment, reduced to 25 years for good conduct, in the case concerning Hurmuz. Two other defendants were acquitted. Hurmuz's remains had not been located at the time of those reports. The family lawyer disputed the single-perpetrator account; the original judgment and any subsequent appeal were not inspected.",
+      "actor": "Apro Diril convicted in Hurmuz case according to September 2026 reporting; two co-defendants acquitted",
       "scope": "Assyrian community",
       "sources": [
         {
@@ -1874,6 +2001,14 @@
         {
           "title": "Body of Şimuni Diril found - International Christian Concern (2020)",
           "url": "https://persecution.org/2020/03/21/tragedy-for-family-of-missing-couple/"
+        },
+        {
+          "title": "Ruling in the case of missing Hurmuz Diril - SyriacPress, 18 September 2026",
+          "url": "https://syriacpress.com/blog/2026/09/18/ruling-in-the-case-of-missing-hurmuz-diril-a-reduced-sentence-for-apro-diril-and-two-acquittals/"
+        },
+        {
+          "title": "Hurmuz Diril case verdict - Mezopotamya Agency, 16 September 2026",
+          "url": "https://www.mezopotamyaajansi.net/GENCLIK/content/view/323756"
         }
       ]
     },
@@ -1888,7 +2023,7 @@
       "type": "Religious violence",
       "evidence": "reported",
       "title": "Shots fired at Syriac Orthodox cathedral cross in Homs",
-      "summary": "The Syriac Orthodox Archdiocese of Homs, Hama and Tartus reported gunfire directed at a cross on the facade of its Cathedral of St Mary of the Holy Belt in the Bustan al-Diwan quarter. Clergy denounced intimidation, and the perpetrators were not identified in the report.",
+      "summary": "Agenzia Fides reported on 12 June 2025 that the Syriac Orthodox Archdiocese of Homs, Hama and Tartus said shots were fired early on 8 June at the cross on the facade of St Mary of the Holy Belt Cathedral in Bustan al-Diwan. Church leaders appealed for the authorities to identify and prosecute those responsible and protect places of worship. The report did not identify the perpetrators.",
       "actor": "Unidentified gunmen",
       "scope": "Assyrian / Syriac church community",
       "sources": [
@@ -3952,7 +4087,8 @@
       "related_ids": [
         "AP-0175",
         "AP-0179",
-        "AP-0196"
+        "AP-0196",
+        "AP-0251"
       ]
     },
     {
@@ -4429,7 +4565,40 @@
         "AP-0209",
         "AP-0210",
         "AP-0211",
-        "AP-0212"
+        "AP-0212",
+        "AP-0239",
+        "AP-0240",
+        "AP-0241",
+        "AP-0242",
+        "AP-0243",
+        "AP-0244",
+        "AP-0245",
+        "AP-0246",
+        "AP-0247",
+        "AP-0248",
+        "AP-0249",
+        "AP-0250",
+        "AP-0251",
+        "AP-0252",
+        "AP-0253",
+        "AP-0254",
+        "AP-0255",
+        "AP-0256",
+        "AP-0257",
+        "AP-0258",
+        "AP-0259",
+        "AP-0260",
+        "AP-0261",
+        "AP-0262",
+        "AP-0263",
+        "AP-0264",
+        "AP-0265",
+        "AP-0266",
+        "AP-0267",
+        "AP-0268",
+        "AP-0269",
+        "AP-0270",
+        "AP-0271"
       ]
     },
     {
@@ -4788,7 +4957,8 @@
       "related_ids": [
         "AP-0182",
         "AP-0175",
-        "AP-0165"
+        "AP-0165",
+        "AP-0251"
       ]
     },
     {
@@ -5640,6 +5810,1001 @@
       ],
       "related_ids": [
         "AP-0035"
+      ]
+    },
+    {
+      "id": "AP-0231",
+      "year": 1949,
+      "date": "Late 1940s; deportations reported in 1949",
+      "country": "Armenia",
+      "place": "Gelaysor (Gyolaysor), near Verin Dvin, Armenian SSR",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "historical",
+      "title": "Displacement and deportation of Assyrian residents of Gelaysor",
+      "summary": "In a 2016 JAMnews interview, Gelaysor-born community representative Razmik Khosroev recalled Soviet pressure against the village in 1949, with many residents sent into Siberian exile, including Barnaul, and others resettled in villages including Verin Dvin. Maxim Edwards's 2015 field report records similar community recollections of the settlement's abandonment after Soviet authorities denounced its collective farm. These accounts document community memory of displacement; individual deportation lists, victim totals and the dismissal order have not been independently inspected.",
+      "actor": "Soviet authorities in the Armenian SSR; motive and precise administrative orders remain unverified",
+      "scope": "Assyrian village community affected by Soviet repression and displacement",
+      "related_ids": [
+        "AP-0035"
+      ],
+      "sources": [
+        {
+          "title": "Gayane Mkrtchyan, A minority in the majority - JAMnews (6 November 2016)",
+          "url": "https://jam-news.net/a-minority-in-the-majority/"
+        },
+        {
+          "title": "Maxim Edwards, Life and Exile at Assyrian Lake - Roads & Kingdoms (2 September 2015)",
+          "url": "https://roadsandkingdoms.com/2015/life-and-exile-at-assyrian-lake/"
+        }
+      ]
+    },
+    {
+      "id": "AP-0232",
+      "year": 1937,
+      "date": "Arrested 22 November 1937; sentenced 8 December 1937; rehabilitated 21 August 1999",
+      "country": "Kazakhstan",
+      "place": "Akmolinsk (present-day Astana), Kazakh SSR",
+      "lat": 51.17,
+      "lon": 71.43,
+      "type": "State repression",
+      "evidence": "documented",
+      "title": "Nikolai Sergeyevich Babakhanov sentenced to ten years in a Soviet labour camp",
+      "summary": "The Kazakhstan history portal's archive-derived register identifies Babakhanov, born in Armavir in 1917, as Assyrian and employed as a labourer at an Akmolinsk furniture factory. It records his arrest by the district NKVD and a ten-year corrective-labour camp sentence under Article 58-6 imposed by the Karaganda regional NKVD troika. The Akmola regional prosecutor's office rehabilitated him on 21 August 1999 under Kazakhstan's 1993 rehabilitation law. His alleged offence is not treated as proven; the underlying security file and subsequent fate were not inspected.",
+      "actor": "Soviet district NKVD and Karaganda regional NKVD troika",
+      "scope": "Named Assyrian victim of Soviet political repression",
+      "sources": [
+        {
+          "title": "Electronic database of victims of political repression - e-history.kz (31 May 2017), Babakhanov entry",
+          "url": "https://e-history.kz/ru/news/show/5031"
+        }
+      ]
+    },
+    {
+      "id": "AP-0233",
+      "year": 1942,
+      "date": "Arrested 10 September 1941; death sentence 31 March 1942; rehabilitated 13 March 1989",
+      "country": "Kazakhstan",
+      "place": "Voznesenka, Akmola region, Kazakh SSR",
+      "lat": null,
+      "lon": null,
+      "type": "State repression",
+      "evidence": "documented",
+      "title": "Mir-Gadar Mir Kazama ogly Abbasov sentenced to death by Soviet security authorities",
+      "summary": "The Kazakhstan history portal's archive-derived register identifies Abbasov, born in Iran in 1890, as Assyrian and a shop worker in Voznesenka. It records his arrest by the Makinsk district NKVD in September 1941 and a death sentence imposed by the USSR NKVD Special Council on 31 March 1942 under Articles 58-6 and 58-10. The Tselinograd regional prosecutor's office rehabilitated him on 13 March 1989. The source records the sentence, not a confirmed execution date; the underlying security file was not independently inspected.",
+      "actor": "Soviet Makinsk district NKVD and USSR NKVD Special Council",
+      "scope": "Named Assyrian victim of Soviet political repression",
+      "sources": [
+        {
+          "title": "Electronic database of victims of political repression - e-history.kz (31 May 2017), Abbasov entry",
+          "url": "https://e-history.kz/ru/news/show/5031"
+        }
+      ]
+    },
+    {
+      "id": "AP-0234",
+      "year": 2016,
+      "date": "November 2016; parliamentary answer 21 December 2016",
+      "country": "United Kingdom",
+      "place": "United Kingdom (visa decisions concerning London cathedral consecration)",
+      "lat": null,
+      "lon": null,
+      "type": "Institutional pressure",
+      "evidence": "documented",
+      "title": "Three Syriac Orthodox archbishops refused UK visas for cathedral consecration",
+      "summary": "Three Syriac Orthodox archbishops from Mosul, St Matthew's Monastery and Homs and Hama were refused visas to attend the London cathedral consecration. The Observatory on Intolerance and Discrimination against Christians reported the refusals and the criticism of the decisions. In a written parliamentary answer on 21 December 2016, the government stated that visa applications are considered on individual merits under immigration rules and declined to comment on individual cases. This records a contested administrative restriction on church representatives, not a judicial finding of religious discrimination or proof of an anti-Assyrian motive.",
+      "actor": "United Kingdom Home Office visa decisions",
+      "scope": "Syriac Orthodox church representatives and diaspora congregation",
+      "sources": [
+        {
+          "title": "Church of England in Parliament, Bishop of Coventry questions visa refusals (21 December 2016)",
+          "url": "https://churchinparliament.org/2016/12/21/bishop-of-coventry-asks-government-about-visa-applications-from-syria-and-iraq/"
+        },
+        {
+          "title": "Observatory on Intolerance and Discrimination against Christians, Christian archbishops denied visas to UK (2016)",
+          "url": "https://www.intoleranceagainstchristians.eu/cases/christian-archbishops-from-iraq-and-syria-denied-visas-to-uk"
+        }
+      ]
+    },
+    {
+      "id": "AP-0235",
+      "year": 2011,
+      "date": "27 March 2011",
+      "country": "Lebanon",
+      "place": "St Mary's Syriac Orthodox Church, Zahle",
+      "lat": 33.85,
+      "lon": 35.9,
+      "type": "Religious violence",
+      "evidence": "documented",
+      "title": "Bombing of St Mary's Syriac Orthodox Church in Zahle",
+      "summary": "The US State Department's 2011 religious freedom report records a bombing outside the Syriac Orthodox church on 27 March, causing extensive damage. Bishop Youstinios Boulos Safar told contemporary reporters that an explosive detonated at a side entrance at approximately 4:15 am, damaging the altar, seating, door and seven nearby vehicles. The bishop and State Department reported no casualties, while Ankawa's updated report identified one person injured by flying glass. These accounts differ; the injury was not independently reconciled. The bishop intended to hold Sunday worship despite the damage. No responsibility had been claimed by the end of 2011.",
+      "actor": "Unidentified bomber; responsibility and motive not established",
+      "scope": "Syriac Orthodox church community in Lebanon",
+      "sources": [
+        {
+          "title": "2011 International Religious Freedom Report: Lebanon, section III - US Department of State, ecoi.net",
+          "url": "https://www.ecoi.net/en/document/1172957.html"
+        },
+        {
+          "title": "Bomb explodes at Lebanese church, no injuries - Ynetnews, 27 March 2011, quoting Bishop Boulos Safar",
+          "url": "https://www.ynetnews.com/articles/0,7340,L-4048167,00.html"
+        },
+        {
+          "title": "Explosion next to the Church of Our Lady in Zahle - Ankawa, 27 March 2011",
+          "url": "https://en.ankawa.com/breaking-news-explosion-next-to-the-church-of-our-lady-in-zahle/"
+        }
+      ]
+    },
+    {
+      "id": "AP-0236",
+      "year": 1975,
+      "date": "1975-1990 (Lebanese Civil War; displacement reported by 1978)",
+      "country": "Lebanon",
+      "place": "Lebanon (civil war; principally Beirut-area communities)",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported targeting and displacement of Assyrians during the Lebanese Civil War",
+      "summary": "A July 2023 national civil-society report on freedom of religion and belief states that militias and other armed factions targeted Assyrians during the civil war. A response from Canada's Immigration and Refugee Board, citing a 1978 minority reference work, separately records Assyrians made homeless by the conflict and resettlement assistance by the Assyrian Universal Alliance and World Council of Churches. The latter response expressly lacked detailed information on Assyrian-specific treatment in Lebanon. This is an attributed period-level account of violence and displacement, not a named massacre, casualty tally or finding about the motive for every displacement. Particular attacks, responsible units and victim lists remain to be researched.",
+      "actor": "Militias and other armed factions, as alleged in the civil-society report; individual units unidentified",
+      "scope": "Assyrian communities in Lebanon during the civil war",
+      "sources": [
+        {
+          "title": "National Report on Freedom of Religion and Belief: Lebanon - National Working Group on FoRB, July 2023, pp. 113-114",
+          "url": "https://lahlebanon.org/wp-content/uploads/2023/08/National-Report-on-Freedom-of-Religion-and-Belief_Lebanon_July2023-.pdf"
+        },
+        {
+          "title": "Treatment of Assyrian Christians, LBN3207 - Immigration and Refugee Board of Canada, citing World Minorities (1978)",
+          "url": "https://www.ecoi.net/en/document/1220718.html"
+        }
+      ]
+    },
+    {
+      "id": "AP-0237",
+      "year": 2023,
+      "date": "July 2023 assessment",
+      "country": "Lebanon",
+      "place": "Lebanon (nationwide assessment)",
+      "lat": null,
+      "lon": null,
+      "type": "Institutional pressure",
+      "evidence": "reported",
+      "title": "Reported political underrepresentation and marginalisation of Assyrians in Lebanon",
+      "summary": "The July 2023 National Report on Freedom of Religion and Belief describes the Church of the East Assyrian community as lacking a dedicated parliamentary seat, with representation instead grouped within Beirut's minority seat. It reports that no Assyrian from that community had occupied the seat or served in a government up to the report's publication and describes wider marginalisation. Interviews in the same chapter identify barriers to public employment and representation across several minority groups, especially Kurds; these broader findings are not all attributed specifically to Assyrians. A 2020 Assyrian Journal report separately describes refugees avoiding camps because of feared religious discrimination and violence; it does not establish a particular attack. This nationwide account records reported structural concerns rather than a judicial finding of unlawful discrimination or a distinct violent incident.",
+      "actor": "Lebanese confessional representation system and reported societal discrimination",
+      "scope": "Assyrian Church of the East community and minority-rights concerns",
+      "sources": [
+        {
+          "title": "National Report on Freedom of Religion and Belief: Lebanon - National Working Group on FoRB, July 2023, pp. 113-114",
+          "url": "https://lahlebanon.org/wp-content/uploads/2023/08/National-Report-on-Freedom-of-Religion-and-Belief_Lebanon_July2023-.pdf"
+        },
+        {
+          "title": "Lebanon's Assyrians confront severe economic crisis - The Assyrian Journal, 19 July 2020",
+          "url": "https://theassyrianjournal.com/assyrians-lebanon-economic-crisis/"
+        }
+      ]
+    },
+    {
+      "id": "AP-0238",
+      "year": 1998,
+      "date": "May 1998 resolution",
+      "country": "Jordan",
+      "place": "Jordan (nationwide refugee-treatment report)",
+      "lat": null,
+      "lon": null,
+      "type": "Institutional pressure",
+      "evidence": "reported",
+      "title": "Reported mistreatment of Assyrian Christian refugees in Jordan",
+      "summary": "In May 1998 the Canadian Council for Refugees adopted resolution 7, describing approximately 3,000 Assyrian Christian refugees in Jordan who had fled war and persecution in Iraq, and alleging further mistreatment in Jordan and Turkey. It called for UNHCR monitoring and safeguards from the host governments. The resolution does not specify the Jordanian incidents, perpetrators or outcomes. A separate 2010 International Refugee Assistance Project account of a meeting with Assyrian refugees in Amman describes employment restrictions and lengthy resettlement delays. Those difficulties are contextual evidence, not proof of targeted discrimination or a second violent incident. The record concerns reported treatment in Jordan, not the original persecution in Iraq.",
+      "actor": "Unspecified actors in a refugee advocacy resolution; government protection sought",
+      "scope": "Assyrian Christian refugees in Jordan",
+      "sources": [
+        {
+          "title": "Canadian Council for Refugees, Assyrian Christians - resolution 7 (May 1998)",
+          "url": "https://ccrweb.ca/en/res/assyrian-christians"
+        },
+        {
+          "title": "International Refugee Assistance Project, meeting with Assyrian Christian refugees in Amman (2010)",
+          "url": "https://refugeerights.org/news-resources/irap-meets-with-christian-refugee-community"
+        }
+      ]
+    },
+    {
+      "id": "AP-0239",
+      "year": 1992,
+      "date": "1992",
+      "country": "Iraq",
+      "place": "Chalik, Kani Mase subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Chalik",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 27, reports claims affecting 11 dunams of village property, including buildings and water access at Chalik. The survey names no claimant or court remedy. This is an attributed claim rather than an independently adjudicated seizure.",
+      "actor": "Residents of neighbouring villages (as attributed in the annex)",
+      "scope": "Assyrian village property and community rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 27 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0240",
+      "year": 1985,
+      "date": "1985 and 1992",
+      "country": "Iraq",
+      "place": "Mergajiya, Kani Mase subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Mergajiya",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 28, reports claims affecting 25 dunams of agricultural property at Mergajiya. The dates are recorded together at village level, rather than treated as two confirmed seizures. This is an attributed claim rather than an independently adjudicated seizure.",
+      "actor": "Residents of neighbouring villages (as attributed in the annex)",
+      "scope": "Assyrian village property and community rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 28 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0241",
+      "year": 1992,
+      "date": "1992 and 2003",
+      "country": "Iraq",
+      "place": "Kani Mase, Kani Mase subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Kani Mase",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 29, reports claims affecting 5,000 square metres reportedly used for housing in 1992 and a separate 30,000-square-metre municipal transfer in 2003 at Kani Mase. The two areas and actors are separate claims; no parcel-level overlap or legal outcome is established. This is an attributed claim rather than an independently adjudicated seizure.",
+      "actor": "Residents of neighbouring villages (1992); Kani Mase municipality (2003) (as attributed in the annex)",
+      "scope": "Assyrian village property and community rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 29 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0242",
+      "year": 1992,
+      "date": "1992",
+      "country": "Iraq",
+      "place": "Lower Chaqala, Kani Mase subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Lower Chaqala",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 30, reports claims affecting 10 dunams of village property at Lower Chaqala. The annex does not identify affected parcels or any final adjudication. This is an attributed claim rather than an independently adjudicated seizure.",
+      "actor": "Residents of neighbouring villages (as attributed in the annex)",
+      "scope": "Assyrian village property and community rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 30 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0243",
+      "year": 1991,
+      "date": "1991",
+      "country": "Iraq",
+      "place": "Hese, Kani Mase subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Hese",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 31, reports claims affecting 60 dunams involving farmland and residential development at Hese. No individual ownership instruments or remedy are reproduced. This is an attributed claim rather than an independently adjudicated seizure.",
+      "actor": "Residents of neighbouring villages (as attributed in the annex)",
+      "scope": "Assyrian village property and community rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 31 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0244",
+      "year": 1991,
+      "date": "1991",
+      "country": "Iraq",
+      "place": "Tashish, Kani Mase subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Tashish",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 32, reports claims affecting farmland and residential development, with no area stated at Tashish. The extent of the claim is unresolved. This is an attributed claim rather than an independently adjudicated seizure.",
+      "actor": "Residents of neighbouring villages (as attributed in the annex)",
+      "scope": "Assyrian village property and community rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 32 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0245",
+      "year": 1991,
+      "date": "1991; inspection minute 5 September 2005",
+      "country": "Iraq",
+      "place": "Tin, Bamerni subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Tin",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 33, reports claims affecting 50 dunams involving agricultural land and residential development at Tin. The annex cites Agricultural Committee inspection minute 34 dated 5 September 2005; the original minute and enforcement outcome were not inspected. This is an attributed claim rather than an independently adjudicated seizure.",
+      "actor": "Residents of neighbouring villages (as attributed in the annex)",
+      "scope": "Assyrian village property and community rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 33 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0246",
+      "year": 1965,
+      "date": "1965, 1988 and 2004",
+      "country": "Iraq",
+      "place": "Dehe, Bamerni subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Dehe",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 34, reports claims affecting water access, with no quantified area at Dehe. The source lists three dates without establishing separate incident sequences or naming the neighbouring settlement. This is an attributed claim rather than an independently adjudicated seizure.",
+      "actor": "A nearby village (as attributed in the annex)",
+      "scope": "Assyrian village property and community rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 34 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0247",
+      "year": 1992,
+      "date": "1992",
+      "country": "Iraq",
+      "place": "Kani Bilaveh, Bamerni subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Kani Bilaveh",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 35, reports claims affecting water access and housing development at Kani Bilaveh. No property area or judicial outcome is given. This is an attributed claim rather than an independently adjudicated seizure.",
+      "actor": "Residents of neighbouring villages (as attributed in the annex)",
+      "scope": "Assyrian village property and community rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 35 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0248",
+      "year": 2004,
+      "date": "2004",
+      "country": "Iraq",
+      "place": "Dawodiya, Bamerni subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Dawodiya",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 36, reports claims affecting agricultural and grazing land at Dawodiya. The amount and subsequent disposition of the property are not established. This is an attributed claim rather than an independently adjudicated seizure.",
+      "actor": "Residents of neighbouring villages (as attributed in the annex)",
+      "scope": "Assyrian village property and community rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 36 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0249",
+      "year": 1991,
+      "date": "1991",
+      "country": "Iraq",
+      "place": "Aradin Nasara, Bamerni subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Aradin Nasara",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 37, reports claims affecting water access and village land and orchards at Aradin Nasara. The two categories appear in one annex row and are grouped in one village dossier. This is an attributed claim rather than an independently adjudicated seizure.",
+      "actor": "Residents of neighbouring villages (as attributed in the annex)",
+      "scope": "Assyrian village property and community rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 37 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0250",
+      "year": 1993,
+      "date": "1993",
+      "country": "Iraq",
+      "place": "Mezi, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Mezi",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 38, reports claims affecting 5,255 dunams of agricultural and grazing land at Mezi. The figure is the reporting organisation's claim, not an independently verified cadastral measurement. This is an attributed claim rather than an independently adjudicated seizure.",
+      "actor": "Residents of neighbouring villages (as attributed in the annex)",
+      "scope": "Assyrian village property and community rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 38 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0251",
+      "year": 1963,
+      "date": "1963",
+      "country": "Iraq",
+      "place": "Hizaneh, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Hizaneh",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 39: A claim concerning 50 dunams of farmland is attributed to residents of adjoining settlements. The relationship to the later common-land dispute in Sholi and the Hizani/Zule/Khalilani area has not been established; do not aggregate their areas. The underlying claim has not been independently adjudicated.",
+      "actor": "Residents of neighbouring villages, as attributed in the annex",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182",
+        "AP-0196",
+        "AP-0165"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 39 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0252",
+      "year": 2019,
+      "date": "Reported in 2019; original date unspecified",
+      "country": "Iraq",
+      "place": "Safar Zeri, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Safar Zeri",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 41: The annex describes a claim affecting the entire settlement, measuring 1,000 dunams according to the submitting organisation. It does not give an incident date; 2019 refers to publication. No legal ruling or present ownership is established. The underlying claim has not been independently adjudicated.",
+      "actor": "Residents of neighbouring villages, as attributed in the annex",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 41 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0253",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Asan, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Asan",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 43: The report describes the evacuation of the entire settlement following the conflict beginning in 1961. It lists the village as deserted in the later armed-conflict zone. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 43 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0254",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Arkin, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Arkin",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 44: The report identifies cadastral area 113 and describes the settlement as depopulated after the fighting beginning in 1961. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 44 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0255",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Daweki, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Daweki",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 45: The report records village-wide displacement following the fighting beginning in 1961 and subsequent instability. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 45 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0256",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Upper Saoora (Safri Gharbiya), Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Upper Saoora (Safri Gharbiya)",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 46: The report identifies the upper settlement separately from Lower Saoora and describes it as evacuated during conflict after 1961. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 46 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0257",
+      "year": 1988,
+      "date": "After 1988 Anfal operations; status reported in 2019",
+      "country": "Iraq",
+      "place": "Lower Saoora (Safri Sharqiya), Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Lower Saoora (Safri Sharqiya)",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 47: The annex attributes expulsion of the whole lower settlement to the aftermath of the 1988 Anfal operations. It lists the locality as deserted in the subsequent conflict zone. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Former Iraqi regime's Anfal operations, as attributed in the annex; later conflict context includes pkk presence",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 47 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0258",
+      "year": 1988,
+      "date": "After 1988 Anfal operations; status reported in 2019",
+      "country": "Iraq",
+      "place": "Belmbos, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Belmbos",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 48: The report associates expulsion with the 1988 Anfal operations and identifies area 93, with a reported village area of 2,160 dunams. This is the stated extent of the village, not an adjudicated seized area. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights. Possible spelling or locality overlap with the separately listed Blimbasi account (row 55) remains unresolved.",
+      "actor": "Former Iraqi regime's Anfal operations, as attributed in the annex; later conflict context includes pkk presence",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182",
+        "AP-0265"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 48 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0259",
+      "year": 1988,
+      "date": "After 1988 Anfal operations; status reported in 2019",
+      "country": "Iraq",
+      "place": "Cham Ashret (Chami Sherti), Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Cham Ashret (Chami Sherti)",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 49: The annex links the evacuation of the whole settlement to the period following the Anfal operations in 1988. It records the village as uninhabited in the later conflict zone. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Former Iraqi regime's Anfal operations, as attributed in the annex; later conflict context includes pkk presence",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 49 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0260",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Cham Chala, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Cham Chala",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 50: The annex reports village-wide displacement following conflict after 1961 and identifies cadastral area 106. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 50 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0261",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Dezkira, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Dezkira",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 51: The source describes the entire village as depopulated following fighting after 1961 and continuing regional insecurity. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 51 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0262",
+      "year": 1974,
+      "date": "By 1974, according to the annex; status reported in 2019",
+      "country": "Iraq",
+      "place": "Naboaa, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Naboaa",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 52: The annex refers to 1974 in connection with an already displaced settlement, using an imprecise chronology. It describes the entire village as deserted, without fixing the original date of evacuation. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 52 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0263",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Birktha, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Birktha",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 53: The submitting organisation describes displacement of the whole settlement following the fighting beginning in 1961. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 53 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0264",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Alolen, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Alolen",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 54: The annex records community displacement after 1961 and describes the village as uninhabited in the later conflict zone. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 54 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0265",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Blimbasi, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Blimbasi",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 55: The source describes the whole village as evacuated after 1961 in the context of regional fighting. This entry follows the annex's separate spelling and chronology from Belmbos, whose possible relationship remains unverified. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182",
+        "AP-0258"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 55 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0266",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Like son, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Like son",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 56: The report describes displacement of the entire village in the conflict following 1961. The place name follows the English-language annex; its alternative spelling and exact location are unresolved. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 56 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0267",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Gnari, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Gnari",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 57: The submission lists the village as evacuated after 1961 and subsequently uninhabited. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 57 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0268",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Merga D Tina, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Merga D Tina",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 58: The annex records village-wide departure in the period of conflict following 1961 and classifies the locality as deserted. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 58 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0269",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Merga D Aghaye, Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Merga D Aghaye",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 59: The report describes displacement after 1961 and an uninhabited settlement, but gives neither an affected area nor an explicit whole-village measurement. The report associates the later conflict environment with pkk presence; it does not establish that the pkk caused the original displacement or confiscated the property. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict from the 1960s; later pkk presence reported; original responsible party not specified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 59 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0270",
+      "year": 1961,
+      "date": "After 1961; status reported in 2019",
+      "country": "Iraq",
+      "place": "Korava (Korawa), Chamanki subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Displacement",
+      "evidence": "reported",
+      "title": "Reported displacement of Assyrian residents of Korava (Korawa)",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 60: The submission describes displacement after 1961 and reports that farmland in area 87 was being used despite the settlement being deserted. It does not identify the users or their legal rights. The account does not independently establish the current status, exact original displacement date or individual property rights.",
+      "actor": "Regional armed conflict; later agricultural users unidentified",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 60 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "AP-0271",
+      "year": 1978,
+      "date": "1978",
+      "country": "Iraq",
+      "place": "Kowani, Amadiya subdistrict, Amadiya",
+      "lat": null,
+      "lon": null,
+      "type": "Land encroachment",
+      "evidence": "reported",
+      "title": "Reported land-rights dispute at Kowani",
+      "summary": "Assyrian Aid Society-Iraq's 2019 annex, row 61: The annex lists claims affecting farmland or agricultural resources, buildings and housing development, identifying the former Iraqi government and Amadiya municipality. No precise land area or subsequent legal disposition is given. The underlying claim has not been independently adjudicated.",
+      "actor": "Former Iraqi regime and Amadiya municipality, as attributed in the annex",
+      "scope": "Assyrian village community and land rights",
+      "related_ids": [
+        "AP-0182"
+      ],
+      "sources": [
+        {
+          "title": "Assyrian Aid Society-Iraq, 2019 land-claim annex, row 61 (UN UPR repository)",
+          "url": "https://upr-info.org/sites/default/files/documents/2019-10/aasi_upr34_irq_e_annexe1.pdf"
+        }
       ]
     }
   ]
