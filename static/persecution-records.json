@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-22",
+  "updated_on": "2026-12-03",
   "methodology": "Expanding, selected, attributed incident and regional report catalogue affecting Assyrian people and historically linked Syriac and other Christian church communities. Entries may cover distinct single events, town-level episodes, or broad campaigns, with overlapping episodes sometimes cross-referenced in their descriptions. Source evidence ranges from scholarly history and formal human-rights reports to attributed community accounts. A reported allegation is not presented as a proven finding. The heat map represents the number of catalogue entries, not victims, severity, persecution rates, or unique campaigns. Country inclusion follows the recorded location of an event, not the residence of witnesses or exiles. Place coordinates are approximate and may identify only the town or region. Unrepresented countries do not imply absence of persecution. Soviet-era reports are mapped to the present-day geographic country where the action occurred, without attributing responsibility to current independent governments or the modern ethnic populations of those states.",
   "records": [
     {
@@ -560,7 +560,7 @@
     {
       "id": "AP-0022",
       "year": 2018,
-      "date": "August-September 2018",
+      "date": "August-October 2018",
       "country": "Syria",
       "place": "al-Hasakah governorate",
       "lat": null,
@@ -568,7 +568,7 @@
       "type": "Institutional pressure",
       "evidence": "reported",
       "title": "Closure orders affecting Assyrian and Armenian schools",
-      "summary": "USCIRF reported that in August 2018 Kurdish-led autonomous authorities ordered the closure of up to two dozen Assyrian and Armenian schools over a curriculum dispute. School administrators and Christian protesters said the mandated curriculum undermined their distinct identities. The State Department separately reported temporary closures of 14 private church schools in September in Qamishli, Hasakeh and Al-Malikiyeh, followed by an agreement permitting reopening with different curricula by grade. The two reported counts are not additive.",
+      "summary": "USCIRF reported that in August 2018 Kurdish-led autonomous authorities ordered the closure of up to two dozen Assyrian and Armenian schools over a curriculum dispute. School administrators and Christian protesters said the mandated curriculum undermined their distinct identities. The State Department separately reported temporary closures of 14 private church schools in September in Qamishli, Hasakeh and Al-Malikiyeh, followed by an agreement permitting reopening with different curricula by grade. Syrians for Truth and Justice reported a 7 August closure order and approximately 17 closures, with disagreement among local community groups over licensing and curricula. Its October follow-up reported permission to reopen on 10 September, except for the al-Amal branch in Ad-Darbasiyah, and a further reported curriculum agreement on 13 October. The three reported counts measure overlapping accounts and are not additive.",
       "actor": "Kurdish-led autonomous administration, in the reported curriculum dispute",
       "sources": [
         {
@@ -578,6 +578,14 @@
         {
           "title": "2018 Country Reports on Human Rights Practices: Syria - US Department of State",
           "url": "https://2021-2025.state.gov/reports/2018-country-reports-on-human-rights-practices/syria/"
+        },
+        {
+          "title": "Autonomous Administration Closes Schools Run by Christians - Syrians for Truth and Justice (10 September 2018)",
+          "url": "https://stj-sy.org/en/731/"
+        },
+        {
+          "title": "Christian Private Schools Reopened in al-Hasakah - Syrians for Truth and Justice (17 October 2018)",
+          "url": "https://stj-sy.org/en/878/"
         }
       ],
       "scope": "Assyrian / Armenian church communities"

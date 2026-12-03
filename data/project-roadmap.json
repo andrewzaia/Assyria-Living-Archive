@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-22",
+  "updated_on": "2026-12-03",
   "milestones": [
     {
       "id": "foundation",
@@ -174,7 +174,7 @@
       "id": "assyrian-persecution",
       "title": "Assyrian persecution map and source catalogue",
       "status": "in-progress",
-      "delivered": "271 records across 20 countries; 63 annex dossiers; all records mapped in a 191-source audit; heat map and local references.",
+      "delivered": "271 records across 20 countries; 63 annex dossiers; all records mapped in a 193-source audit; heat map and local references.",
       "next": "Audit partial sources and court outcomes; expand country and incident coverage; add licensed media."
     }
   ]
