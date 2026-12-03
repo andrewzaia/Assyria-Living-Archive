@@ -44,9 +44,9 @@ class PersecutionTests(unittest.TestCase):
         self.assertGreaterEqual(len(self.records), 226)
         self.assertTrue(all(r['sources'] and r['summary'] for r in self.records))
         self.assertEqual({r['country'] for r in self.records},
-                         {'Australia', 'Azerbaijan', 'Belgium', 'France', 'Georgia',
-                          'Germany', 'Iran', 'Iraq', 'Netherlands', 'Russia',
-                          'Sweden', 'Syria', 'Turkey', 'Ukraine', 'United States'})
+                         {'Armenia', 'Australia', 'Azerbaijan', 'Belgium', 'France', 'Georgia',
+                          'Germany', 'Iran', 'Iraq', 'Jordan', 'Kazakhstan', 'Lebanon', 'Netherlands', 'Russia',
+                          'Sweden', 'Syria', 'Turkey', 'Ukraine', 'United Kingdom', 'United States'})
         self.assertLess(min(r['year'] for r in self.records), 1900)
         self.assertGreaterEqual(max(r['year'] for r in self.records), 2026)
         self.assertTrue(all(r.get('scope') for r in self.records))
@@ -108,28 +108,32 @@ class PersecutionTests(unittest.TestCase):
                 self.assertIn(id_, by_id)
                 self.assertTrue(any(ref['url'] == entry['url'] for ref in by_id[id_]['sources']))
                 captured.add(id_)
-        self.assertEqual(captured, {r['id'] for r in self.records if int(r['id'][3:]) >= 81 or int(r['id'][3:]) <= 22})
+        self.assertEqual(captured, set(by_id))
         self.assertTrue(audit['excluded_or_pending'])
         self.assertTrue(all(e['status'] in ('pending', 'excluded') and e['reason']
                             for e in audit['excluded_or_pending']))
         self.assertTrue(any(e['status'] == 'excluded' for e in audit['excluded_or_pending']))
-
-    def test_school_closure_sources_and_regional_precision(self):
-        record = next(r for r in self.records if r['id'] == 'AP-0022')
-        self.assertIsNone(record['lat'])
-        self.assertIsNone(record['lon'])
-        self.assertEqual(record['evidence'], 'reported')
-        self.assertEqual(len(record['sources']), 3)
-        self.assertIn('14 temporary closures', record['summary'])
-        self.assertIn('up to 24', record['summary'])
-        self.assertIn('reopen', record['summary'])
 
     def test_first_21_original_cases_have_audited_source_trails(self):
         by_id = {r['id']: r for r in self.records}
         audit = json.loads((ROOT / 'data/persecution-source-audit.json').read_text(encoding='utf-8'))
         indexed = {case for s in audit['sources'] for case in s['captured_record_ids']}
         self.assertTrue(all(f'AP-{i:04d}' in indexed for i in range(1, 22)))
-        self.assertTrue(all(f'AP-{i:04d}' not in indexed for i in range(23, 81)))
+        self.assertTrue({'AP-0022', 'AP-0023', 'AP-0080'}.issubset(indexed))
+        self.assertIsNone(by_id['AP-0022']['lat'])
+        self.assertIsNone(by_id['AP-0022']['lon'])
+        self.assertIn('reopening', by_id['AP-0022']['summary'])
+        school = by_id['AP-0022']
+        self.assertEqual(school['evidence'], 'reported')
+        self.assertEqual(school['date'], 'August-October 2018')
+        self.assertIn('approximately 17 closures', school['summary'])
+        self.assertIn('not additive', school['summary'])
+        self.assertIn('Ad-Darbasiyah', school['summary'])
+        self.assertIn('13 October', school['summary'])
+        self.assertTrue({'https://stj-sy.org/en/731/', 'https://stj-sy.org/en/878/'}.issubset({ref['url'] for ref in school['sources']}))
+        self.assertIn('205 homes', by_id['AP-0023']['summary'])
+        self.assertIn('75 Christian families', by_id['AP-0023']['summary'])
+        self.assertIn('did not identify', by_id['AP-0080']['summary'])
         self.assertGreaterEqual(len(audit['sources']), 112)
         tkhuma = by_id['AP-0002']
         self.assertEqual(tkhuma['year'], 1846)
@@ -147,7 +151,31 @@ class PersecutionTests(unittest.TestCase):
         self.assertIn('convicted', by_id['AP-0009']['summary'])
         self.assertIn('September-October', by_id['AP-0021']['date'])
         self.assertIn('video', by_id['AP-0021']['summary'])
-        self.assertIn('AP-0023 through AP-0080', audit['scope'])
+        self.assertIn('AP-0001 through AP-0271', audit['scope'])
+        self.assertIn('eleven churches', by_id['AP-0062']['summary'])
+        self.assertIn('aggravated theft', by_id['AP-0074']['summary'])
+        self.assertIn('25 years', by_id['AP-0079']['summary'])
+        self.assertIn('acquitted', by_id['AP-0079']['summary'])
+        self.assertIn('not additive', by_id['AP-0048']['summary'])
+        self.assertIn('19 injured', by_id['AP-0054']['summary'])
+        self.assertIn('paragraphs 28-31', by_id['AP-0055']['summary'])
+        self.assertIn('paragraphs 49-52', by_id['AP-0058']['summary'])
+        self.assertIn('sidebar on p. 13 instead says 53', by_id['AP-0060']['summary'])
+        self.assertIsNone(by_id['AP-0060']['lat'])
+        self.assertIsNone(by_id['AP-0060']['lon'])
+        self.assertIn('31 March 2009', by_id['AP-0036']['summary'])
+        self.assertIn('late March', by_id['AP-0038']['summary'])
+        self.assertIn('15 August', by_id['AP-0041']['summary'])
+        self.assertIn('not additive', by_id['AP-0043']['summary'])
+        self.assertIn('more than 25', by_id['AP-0045']['summary'])
+        for n in (24, 26, 28, 29, 31, 32):
+            record = by_id[f'AP-{n:04d}']
+            self.assertIsNone(record['lat'])
+            self.assertIsNone(record['lon'])
+        self.assertIn('30th and 50th', by_id['AP-0024']['summary'])
+        self.assertIn('3 March Julian', by_id['AP-0030']['summary'])
+        self.assertIn('1972 Turkish General Staff', by_id['AP-0031']['summary'])
+        self.assertIn('Swedish archival documents', by_id['AP-0032']['summary'])
 
     def test_new_locally_supported_cases_and_aggregation_are_preserved(self):
         by_id = {r['id']: r for r in self.records}
@@ -367,6 +395,70 @@ class PersecutionTests(unittest.TestCase):
         self.assertGreaterEqual(len(audit['sources']), 92)
         self.assertTrue(all(any(r['id'] in a['captured_record_ids'] for a in audit['sources'])
                             for r in new))
+
+    def test_armenia_and_kazakhstan_expansion(self):
+        by_id = {r['id']: r for r in self.records}
+        village = by_id['AP-0231']
+        self.assertEqual(village['country'], 'Armenia')
+        self.assertIn('Barnaul', village['summary'])
+        self.assertIn('AP-0035', village['related_ids'])
+        self.assertIn('AP-0231', by_id['AP-0035']['related_ids'])
+        self.assertIsNone(village['lat'])
+        self.assertIsNone(village['lon'])
+        self.assertEqual(by_id['AP-0232']['country'], 'Kazakhstan')
+        self.assertIn('21 August 1999', by_id['AP-0232']['date'])
+        self.assertEqual(by_id['AP-0233']['country'], 'Kazakhstan')
+        self.assertIn('not a confirmed execution date', by_id['AP-0233']['summary'])
+        self.assertIn('13 March 1989', by_id['AP-0233']['date'])
+        self.assertIn('Armenia', self.markup)
+        self.assertIn('Kazakhstan', self.markup)
+
+    def test_lebanon_expansion_preserves_evidence_boundaries(self):
+        by_id = {r['id']: r for r in self.records}
+        bombing = by_id['AP-0235']
+        self.assertEqual(bombing['country'], 'Lebanon')
+        self.assertIn('one person injured', bombing['summary'])
+        self.assertIn('no casualties', bombing['summary'])
+        for key in ('AP-0236', 'AP-0237'):
+            self.assertEqual(by_id[key]['country'], 'Lebanon')
+            self.assertEqual(by_id[key]['evidence'], 'reported')
+            self.assertIsNone(by_id[key]['lat'])
+            self.assertIsNone(by_id[key]['lon'])
+        self.assertIn('not a named massacre', by_id['AP-0236']['summary'])
+        self.assertIn('not establish a particular attack', by_id['AP-0237']['summary'])
+
+    def test_jordan_and_third_village_annex_tranche(self):
+        by_id = {r['id']: r for r in self.records}
+        self.assertEqual(by_id['AP-0238']['country'], 'Jordan')
+        self.assertIsNone(by_id['AP-0238']['lat'])
+        self.assertIn('does not specify', by_id['AP-0238']['summary'])
+        new = [by_id[f'AP-{i:04d}'] for i in range(239, 251)]
+        self.assertTrue(all(r['country'] == 'Iraq' and r['type'] == 'Land encroachment' and r['evidence'] == 'reported' for r in new))
+        self.assertTrue(all(r['lat'] is None and r['lon'] is None for r in new))
+        self.assertTrue(all(r['related_ids'] == ['AP-0182'] and r['id'] in by_id['AP-0182']['related_ids'] for r in new))
+        self.assertIn('30,000-square-metre', by_id['AP-0241']['summary'])
+        self.assertIn('municipality', by_id['AP-0241']['actor'])
+        self.assertIn('minute 34', by_id['AP-0245']['summary'])
+        all_rows = [int(s['title'].split('annex, row ')[1].split(' ')[0]) for r in self.records for s in r['sources'] if 'annex, row ' in s['title']]
+        self.assertEqual(len(all_rows), 63)
+        self.assertEqual(len(set(all_rows)), 63)
+
+    def test_chamanki_displacement_annex_tranche(self):
+        by_id = {r['id']: r for r in self.records}
+        new = [by_id[f'AP-{i:04d}'] for i in range(251, 272)]
+        self.assertEqual(sum(r['type'] == 'Displacement' for r in new), 18)
+        self.assertEqual(sum(r['type'] == 'Land encroachment' for r in new), 3)
+        self.assertTrue(all(r['country'] == 'Iraq' and r['evidence'] == 'reported' for r in new))
+        self.assertTrue(all(r['lat'] is None and r['lon'] is None for r in new))
+        self.assertTrue(all('AP-0182' in r['related_ids'] and r['id'] in by_id['AP-0182']['related_ids'] for r in new))
+        self.assertIn('AP-0196', by_id['AP-0251']['related_ids'])
+        self.assertIn('original date unspecified', by_id['AP-0252']['date'])
+        self.assertIn('Anfal', by_id['AP-0257']['actor'])
+        self.assertIn('not an adjudicated seized area', by_id['AP-0258']['summary'])
+        self.assertIn('does not identify the users', by_id['AP-0270']['summary'])
+        self.assertIn('Former Iraqi regime', by_id['AP-0271']['actor'])
+        rows = [int(s['title'].split('annex, row ')[1].split(' ')[0]) for r in new for s in r['sources']]
+        self.assertEqual(rows, [39, 41] + list(range(43, 62)))
 
     def test_world_geography_matches_catalogue_and_unlocated_cases(self):
         from persecution_page import COUNTRY_ALIASES
