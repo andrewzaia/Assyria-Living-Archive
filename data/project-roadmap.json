@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-22",
+  "updated_on": "2026-12-03",
   "milestones": [
     {
       "id": "foundation",
@@ -146,14 +146,14 @@
       "id": "governance",
       "title": "Editorial governance and revision history",
       "status": "in-progress",
-      "delivered": "Published editorial standards, corrections policy and verifiable release history linked to GitHub merges.",
+      "delivered": "Published editorial standards, corrections policy and release history with immutable links, including the November persecution audit and land-claim expansion.",
       "next": "Record substantive releases and corrections; review accessibility and source limitations."
     },
     {
       "id": "source-accessibility",
       "title": "Source integrity and accessibility audit",
       "status": "in-progress",
-      "delivered": "Automated source-link, markup, keyboard and reduced-motion audits, including bounded monthly URL-health checks.",
+      "delivered": "Automated source-link, markup, keyboard and reduced-motion audits, including bounded monthly URL-health checks. Smoke checks include the persecution catalogue, timeline and audit hub.",
       "next": "Review inconclusive URLs and complete real-device and screen-reader assessments."
     },
     {
