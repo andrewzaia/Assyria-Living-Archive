@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-22",
+  "updated_on": "2026-12-06",
   "milestones": [
     {
       "id": "foundation",
@@ -146,7 +146,7 @@
       "id": "governance",
       "title": "Editorial governance and revision history",
       "status": "in-progress",
-      "delivered": "Published editorial standards, corrections policy and verifiable release history linked to GitHub merges.",
+      "delivered": "Published editorial standards, corrections policy and verifiable release history linked to GitHub merges. Review levels and recorded specialist scope are displayed.",
       "next": "Record substantive releases and corrections; review accessibility and source limitations."
     },
     {

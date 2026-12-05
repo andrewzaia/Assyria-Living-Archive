@@ -92,6 +92,24 @@ def validate():
             raise ValueError('Missing governance worksheet: ' + filename)
     return len(changes), len(corrections)
 
+REVIEW_LABELS = {
+    'automated-validation-only': 'automated checks only',
+    'editorial-review': 'editorial review',
+    'independent-specialist-review': 'independent specialist review',
+}
+
+
+def render_review(review):
+    check_review(review, 'public review')
+    label = REVIEW_LABELS[review['level']]
+    if review['level'] == 'independent-specialist-review':
+        detail = ('Independent specialist review: ' + h(review['independent_reviewer']) +
+                  ' (' + h(review['reviewed_on']) + '). Scope: ' + h(review['review_note']))
+    else:
+        detail = 'Independent specialist review: not recorded.'
+    return '<p class="governance-limitation">' + h(label.capitalize()) + '. ' + detail + '</p>'
+
+
 def render(heading):
     releases, corrections = validate()
     role_cards = ''.join(
@@ -107,14 +125,14 @@ def render(heading):
         rows.append(
             '<li id="revision-' + h(item['id'].lower()) + '" class="governance-entry">' +
             '<details><summary><span class="governance-rev-id">' + h(item['id']) + '</span><span class="governance-rev-title"><strong>' +
-            h(item['title']) + '</strong><small>' + h(item['date']) + ' / merged feature release / automated checks only</small>' +
+            h(item['title']) + '</strong><small>' + h(item['date']) + ' / merged ' + h(item['kind'].replace('-', ' ')) + ' / ' + h(REVIEW_LABELS[item['review']['level']]) + '</small>' +
             '</span></summary><div class="governance-rev-content"><p>' + h(item['summary']) + '</p>' +
             '<p><strong>Limits:</strong> ' + h(item['impact']) + '</p><p><strong>Related pages:</strong> ' + routes + '</p>' +
             '<p><a href="' + h(github + '/commit/' + item['commit'], quote=True) +
             '" target="_blank" rel="noopener">Inspect merged commit ' + h(item['commit'][:9]) + '</a> ' +
             '<a href="' + h(github + '/pull/' + str(item['pr']), quote=True) +
             '" target="_blank" rel="noopener">View pull request #' + str(item['pr']) + '</a></p>' +
-            '<p class="governance-limitation">Independent specialist review: not recorded.</p></div></details></li>'
+            render_review(item['review']) + '</div></details></li>'
         )
     logged = []
     for correction in DATA['corrections']:
@@ -123,7 +141,7 @@ def render(heading):
             h(correction['id']) + ' / ' + h(correction['status']) + '</strong> <a href="/articles/' +
             h(correction['article_slug']) + '/">Affected article</a><p>' + h(correction['original_problem']) +
             '</p><p>' + h(correction['editorial_action']) + '</p><p>' + h(correction['evidence_note']) +
-            '</p><a href="#revision-' + h(correction['revision_id'].lower()) + '">See revision</a></li>'
+            '</p>' + render_review(correction['review']) + '<a href="#revision-' + h(correction['revision_id'].lower()) + '">See revision</a></li>'
         )
     worksheets = ''.join(
         '<li><strong>' + h(label) + '</strong><p>' + h(desc) + '</p><a href="' +
@@ -143,7 +161,7 @@ def render(heading):
         '<p>A correction is logged when a specific, documented issue in published material is addressed. A clarification adds qualification; a withdrawal warns that material should not be relied upon. An ordinary new feature is not a correction. ' +
         'Reports that are still private, unidentified or under examination do not appear here as confirmed problems.</p>' +
         '<p><strong id="governance-correction-count">' + correction_label + '.</strong> ' +
-        'This does not establish that no mistakes exist. No submitted public correction case has been independently verified or closed in this record.</p>' +
+        'This does not establish that no mistakes exist. Review status is recorded for each published correction.</p>' +
         ('<ol class="governance-corrections">' + ''.join(logged) + '</ol>' if logged else '') +
         '<a class="governance-action" href="/contribute/?type=correction">Prepare a local correction draft</a></section>' +
         '<section class="governance-section" id="review-policy"><span class="eyebrow">THE EDITORIAL PROCESS</span>' +
