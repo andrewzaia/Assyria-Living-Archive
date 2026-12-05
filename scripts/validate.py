@@ -23,7 +23,7 @@ from claim_review import build as build_claim_reviews
 from project_roadmap import DATA as ROADMAP_DATA, validate as validate_roadmap
 from language_page import DATA as LANG_DATA, validate as validate_languages
 from heritage_page import DATA as HERITAGE_DATA, validate as validate_heritage, TEMPLATES as HERITAGE_TEMPLATES
-from governance_page import DATA as GOVERNANCE_DATA, validate as validate_governance, CHECKLISTS as GOVERNANCE_CHECKLISTS
+from governance_page import DATA as GOVERNANCE_DATA, validate as validate_governance, CHECKLISTS as GOVERNANCE_CHECKLISTS, render_review as render_governance_review
 from preservation import verify_manifest
 from audit_page import AUDIT as SOURCE_AUDIT
 from scripts.audit_accessibility import run as accessibility_smoke
@@ -285,8 +285,9 @@ def main():
         for _, path, _ in GOVERNANCE_CHECKLISTS:
             if path not in html or not (OUT / path.lstrip('/')).is_file():
                 errors.append('Missing public governance worksheet: ' + path)
-        if 'Independent specialist review: not recorded.' not in html:
-            errors.append('Governance page must distinguish build checks from specialist review')
+        for event in GOVERNANCE_DATA['changes'] + GOVERNANCE_DATA['corrections']:
+            if render_governance_review(event['review']) not in html:
+                errors.append('Public governance review attribution missing: ' + event['id'])
     exported_editorial = OUT / 'editorial-revisions.json'
     if not exported_editorial.is_file():
         errors.append('Missing machine-readable editorial revision register')
