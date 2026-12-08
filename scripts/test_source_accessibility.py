@@ -1,11 +1,12 @@
 """Deterministic tests for non-destructive source and accessibility audits."""
 import json
 import tempfile
+import socket
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_sources import audit, classify, load_records, probe
+from audit_sources import audit, classify, load_records, probe, _connect_public, PublicRedirect, PublicHTTPSConnection
 from audit_accessibility import audit as inspect_page
 
 
@@ -55,6 +56,34 @@ class ExternalSourceAuditTests(unittest.TestCase):
             record = probe(self.sample[0])
         self.assertEqual(record["status"], "reachable")
         self.assertEqual(mock.call_count, 2)
+
+    def test_dns_private_and_mixed_answers_are_rejected_before_connect(self):
+        public = (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("8.8.8.8", 443))
+        for family, address in ((socket.AF_INET, "127.0.0.1"),
+                                (socket.AF_INET, "169.254.169.254"),
+                                (socket.AF_INET6, "::ffff:192.168.1.1"),
+                                (socket.AF_INET6, "ff02::1")):
+            private = (family, socket.SOCK_STREAM, 6, "", (address, 443))
+            with patch("audit_sources.socket.getaddrinfo", return_value=[public, private]):
+                with patch("audit_sources.socket.socket") as create:
+                    with self.assertRaises(ValueError):
+                        _connect_public(("example.org", 443), 8)
+                    create.assert_not_called()
+
+    def test_connection_uses_checked_numeric_address_without_second_lookup(self):
+        answer = (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("8.8.8.8", 443))
+        with patch("audit_sources.socket.getaddrinfo", return_value=[answer]) as resolve:
+            with patch("audit_sources.socket.socket") as create:
+                sock = _connect_public(("example.org", 443), 8)
+                sock.connect.assert_called_once_with(("8.8.8.8", 443))
+                resolve.assert_called_once()
+        connection = PublicHTTPSConnection("example.org")
+        self.assertEqual(connection.host, "example.org")
+        self.assertIs(connection._create_connection, _connect_public)
+
+    def test_redirect_to_private_literal_is_rejected(self):
+        with self.assertRaises(ValueError):
+            PublicRedirect().redirect_request(None, None, 302, "", {}, "http://127.0.0.1/")
 
     def test_remote_failure_never_claims_broken_source(self):
         with patch("audit_sources._request", side_effect=TimeoutError("Timed out")):

@@ -7,6 +7,7 @@ robots restrictions and other transient failures are NOT declared broken links.
 import argparse
 import concurrent.futures
 import datetime
+import http.client
 import ipaddress
 import json
 import re
@@ -39,7 +40,7 @@ def _public_host(url):
         address = ipaddress.ip_address(host)
     except ValueError:
         return "." in host and len(host) > 3
-    return address.is_global
+    return _global_address(address)
 
 
 def load_records(path=SOURCE_FILE):
@@ -62,6 +63,57 @@ def load_records(path=SOURCE_FILE):
     return data
 
 
+def _global_address(address):
+    if isinstance(address, ipaddress.IPv6Address) and address.ipv4_mapped:
+        address = address.ipv4_mapped
+    return address.is_global and not address.is_multicast and not address.is_reserved
+
+
+def _connect_public(address, timeout, source_address=None):
+    # Resolve once and connect to the validated numeric socket address.
+    # Preserve the original HTTP host and TLS server name in http.client.
+    host, port = address
+    candidates = socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)
+    if not candidates or any(not _global_address(ipaddress.ip_address(item[4][0]))
+                             for item in candidates):
+        raise ValueError("DNS returned a non-public address")
+    last_error = None
+    for family, kind, protocol, _, sockaddr in candidates:
+        sock = socket.socket(family, kind, protocol)
+        try:
+            sock.settimeout(timeout)
+            if source_address:
+                sock.bind(source_address)
+            sock.connect(sockaddr)
+            return sock
+        except OSError as exc:
+            last_error = exc
+            sock.close()
+    raise last_error or OSError("No public address could be reached")
+
+
+class PublicHTTPConnection(http.client.HTTPConnection):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._create_connection = _connect_public
+
+
+class PublicHTTPSConnection(http.client.HTTPSConnection):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._create_connection = _connect_public
+
+
+class PublicHTTPHandler(urllib.request.HTTPHandler):
+    def http_open(self, req):
+        return self.do_open(PublicHTTPConnection, req)
+
+
+class PublicHTTPSHandler(urllib.request.HTTPSHandler):
+    def https_open(self, req):
+        return self.do_open(PublicHTTPSConnection, req, context=self._context)
+
+
 class PublicRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         if not _public_host(newurl):
@@ -69,10 +121,13 @@ class PublicRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-OPENER = urllib.request.build_opener(PublicRedirect)
+OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}),
+                                    PublicHTTPHandler, PublicHTTPSHandler, PublicRedirect)
 
 
 def _request(url, method, timeout):
+    if not _public_host(url):
+        raise ValueError("Unsupported or private source address")
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT,
                                                     "Accept": "text/html,application/json,*/*;q=0.2"},
                                      method=method)
