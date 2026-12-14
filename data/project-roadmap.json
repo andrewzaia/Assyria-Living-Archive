@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-22",
+  "updated_on": "2026-12-15",
   "milestones": [
     {
       "id": "foundation",
@@ -167,7 +167,7 @@
       "id": "publication",
       "title": "Publication and long-term stewardship",
       "status": "in-progress",
-      "delivered": "Deterministic preservation manifest, tested ZIP exports, restore checks and deployment integrity safeguards.",
+      "delivered": "Deterministic preservation manifest, staged ZIP replacement that preserves previous exports on failure, restore checks and deployment integrity safeguards.",
       "next": "Arrange offsite backups, restoration drills and remaining publication-rights checks."
     },
     {
