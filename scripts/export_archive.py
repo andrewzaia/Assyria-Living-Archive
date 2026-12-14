@@ -22,8 +22,10 @@ def export(root, output, restore_check=True):
     manifest = verify_manifest(root)
     output.parent.mkdir(parents=True, exist_ok=True)
     names = [entry["path"] for entry in manifest["files"]] + [MANIFEST]
-    try:
-        with ZipFile(output, "w", ZIP_DEFLATED, compresslevel=6, allowZip64=True) as archive:
+    # Stage on the same filesystem so replacement is atomic.
+    with tempfile.TemporaryDirectory(prefix=".assyria-export-", dir=output.parent) as staging_dir:
+        candidate = Path(staging_dir) / "archive.zip"
+        with ZipFile(candidate, "w", ZIP_DEFLATED, compresslevel=6, allowZip64=True) as archive:
             for name in names:
                 info = ZipInfo(name, date_time=(2026, 1, 1, 0, 0, 0))
                 info.compress_type = ZIP_DEFLATED
@@ -35,7 +37,7 @@ def export(root, output, restore_check=True):
         if restore_check:
             with tempfile.TemporaryDirectory(prefix="assyria-restore-") as staging:
                 restored = Path(staging)
-                with ZipFile(output) as archive:
+                with ZipFile(candidate) as archive:
                     members = archive.namelist()
                     if len(members) != len(names) or set(members) != set(names):
                         raise ValueError("Export member list differs from preservation manifest")
@@ -48,9 +50,7 @@ def export(root, output, restore_check=True):
                 recovered = verify_manifest(restored)
                 if recovered != manifest:
                     raise ValueError("Restored archive manifest metadata differs")
-    except Exception:
-        output.unlink(missing_ok=True)
-        raise
+        candidate.replace(output)
     return len(names)
 
 
