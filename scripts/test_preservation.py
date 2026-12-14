@@ -3,6 +3,8 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
+from zipfile import ZipFile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -61,6 +63,33 @@ class PreservationTests(unittest.TestCase):
         self.assertTrue(output.exists())
         with self.assertRaisesRegex(ValueError, "outside"):
             export(self.root, self.root / "backup.zip")
+
+    def test_failed_replacement_preserves_previous_archive(self):
+        create_manifest(self.root, "", False)
+        output = Path(self.temporary.name, "backup.zip")
+        export(self.root, output)
+        original = output.read_bytes()
+        with patch("export_archive.ZipFile", side_effect=OSError("write failed")):
+            with self.assertRaisesRegex(OSError, "write failed"):
+                export(self.root, output)
+        self.assertEqual(output.read_bytes(), original)
+        with patch("export_archive.verify_manifest",
+                   side_effect=[verify_manifest(self.root), ValueError("restore failed")]):
+            with self.assertRaisesRegex(ValueError, "restore failed"):
+                export(self.root, output)
+        self.assertEqual(output.read_bytes(), original)
+        self.assertEqual(list(output.parent.glob(".assyria-export-*")), [])
+
+    def test_successful_replacement_contains_new_content(self):
+        create_manifest(self.root, "", False)
+        output = Path(self.temporary.name, "backup.zip")
+        export(self.root, output)
+        (self.root / "index.html").write_text("replacement", encoding="utf-8")
+        create_manifest(self.root, "", False)
+        export(self.root, output)
+        with ZipFile(output) as archive:
+            self.assertEqual(archive.read("index.html"), b"replacement")
+        self.assertEqual(list(output.parent.glob(".assyria-export-*")), [])
 
 
 if __name__ == "__main__":
