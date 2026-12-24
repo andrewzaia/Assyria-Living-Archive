@@ -78,7 +78,7 @@ Tracked site configuration:
 {
   "site_url": "https://www.assyrialivingarchive.org",
   "base_path": "",
-  "allow_indexing": true
+  "allow_indexing": false
 }
 ```
 
@@ -86,7 +86,7 @@ The origin includes `www`, and the empty base path ensures navigation, static as
 
 Set the registrar's nameservers to those assigned to the `assyrialivingarchive.org` Cloudflare zone. Cloudflare DNS should have a proxied `www` CNAME to `assyria-living-archive.pages.dev` and a proxied placeholder apex A record for the redirect. Cloudflare Pages manages the custom hostname and its TLS certificate.
 
-`SITE_URL`, `BASE_PATH` and `ALLOW_INDEXING` environment variables override the tracked build settings. Only the canonical Cloudflare site should be indexable.
+`SITE_URL`, `BASE_PATH` and `ALLOW_INDEXING` environment variables override the tracked build settings. Keep indexing disabled until deliberate editorial launch approval; if approval is later granted, only the canonical Cloudflare site may be indexable.
 
 ### Canonical hostnames and restricted alternate access
 
