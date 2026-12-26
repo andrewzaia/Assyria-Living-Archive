@@ -49,5 +49,5 @@ def prefix_html(text):
     """Prefix local root links only. Leave external URLs and fragment links intact."""
     if not BASE_PATH:
         return text
-    return re.sub(r'\b(href|src)=([' + '"\\'' + r'])/(?!/)',
+    return re.sub(r"""\b(href|src)=( ['"] )/(?!/)""".replace(" ", ""),
                   lambda match: match.group(1) + '=' + match.group(2) + BASE_PATH + '/', text)
