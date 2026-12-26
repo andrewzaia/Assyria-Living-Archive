@@ -10,15 +10,24 @@ OUT = ROOT / 'dist'
 STATIC = ROOT / 'static'
 SETTINGS = json.loads((ROOT / 'site.config.json').read_text(encoding='utf-8'))
 
+
+def resolve_indexing(configured, override=None):
+    """Allow environment configuration to disable, but never enable, indexing."""
+    if not isinstance(configured, bool):
+        raise ValueError('allow_indexing must be a boolean')
+    if override is None:
+        return configured
+    if not isinstance(override, str) or override.lower() not in ('true', 'false'):
+        raise ValueError('ALLOW_INDEXING must be true or false')
+    return configured and override.lower() == 'true'
+
+
 SITE_URL = os.environ.get('SITE_URL', SETTINGS.get('site_url', '')).strip().rstrip('/')
 BASE_PATH = os.environ.get('BASE_PATH', SETTINGS.get('base_path', '')).strip().rstrip('/')
-raw_indexing = os.environ.get('ALLOW_INDEXING', SETTINGS.get('allow_indexing', False))
-if isinstance(raw_indexing, bool):
-    ALLOW_INDEXING = raw_indexing
-elif isinstance(raw_indexing, str) and raw_indexing.lower() in ('true', 'false'):
-    ALLOW_INDEXING = raw_indexing.lower() == 'true'
-else:
-    raise ValueError('allow_indexing / ALLOW_INDEXING must be true or false')
+ALLOW_INDEXING = resolve_indexing(
+    SETTINGS.get('allow_indexing', False),
+    os.environ.get('ALLOW_INDEXING'),
+)
 
 if not re.fullmatch(r'(?:/[A-Za-z0-9][A-Za-z0-9._-]*)*', BASE_PATH):
     raise ValueError('base_path / BASE_PATH must be empty or an absolute path such as /Assyria')
@@ -31,12 +40,14 @@ if SITE_URL:
 if ALLOW_INDEXING and not SITE_URL:
     raise ValueError('Set site_url / SITE_URL before enabling indexing')
 
+
 def public_url(path):
     return SITE_URL + BASE_PATH + path if SITE_URL else ''
+
 
 def prefix_html(text):
     """Prefix local root links only. Leave external URLs and fragment links intact."""
     if not BASE_PATH:
         return text
-    return re.sub(r'\b(href|src)=([' + '"\'' + r'])/(?!/)',
+    return re.sub(r'\b(href|src)=([' + '"\\'' + r'])/(?!/)',
                   lambda match: match.group(1) + '=' + match.group(2) + BASE_PATH + '/', text)
