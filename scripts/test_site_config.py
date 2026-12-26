@@ -1,6 +1,10 @@
 """Verify indexing approval cannot be granted by an environment override."""
+import sys
 import unittest
+from pathlib import Path
 
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 from site_config import resolve_indexing
 
 
