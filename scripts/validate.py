@@ -305,6 +305,17 @@ def main():
             errors.append('Stewardship indexing state does not match this build')
         if not ALLOW_INDEXING and 'Search indexing deliberately disabled' not in html:
             errors.append('Stewardship page must show the active noindex state')
+    about_page = OUT / 'about/index.html'
+    if not about_page.is_file():
+        errors.append('Missing generated About page')
+    else:
+        about_html = about_page.read_text(encoding='utf-8')
+        expected_indexing = ('Search indexing is enabled by release configuration.' if ALLOW_INDEXING
+                             else 'The archive remains deliberately unindexed pending review.')
+        unexpected_indexing = ('The archive remains deliberately unindexed pending review.' if ALLOW_INDEXING
+                               else 'Search indexing is enabled by release configuration.')
+        if expected_indexing not in about_html or unexpected_indexing in about_html:
+            errors.append('About page indexing disclosure does not match this build configuration')
     try:
         manifest = verify_manifest(OUT)
         if manifest['base_path'] != BASE_PATH or manifest['indexing_enabled'] != ALLOW_INDEXING:
